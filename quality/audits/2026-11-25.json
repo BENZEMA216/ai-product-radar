@@ -1,0 +1,294 @@
+{
+  "date": "2026-11-25",
+  "generatedAt": "2026-11-24T16:10:37.972Z",
+  "reportPath": "reports/2026-11-25-0010-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 68,
+    "top20Sources": [
+      "HN Algolia",
+      "YC Launch",
+      "Product Hunt",
+      "AIHOT"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 31,
+      "keptCount": 14,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-11-23；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 31 条，AI 相关候选 14 条；实际 fallback：hunted_space。；历史去重移除 6 条已报道或已处理日榜 Product Hunt 信号，最终发布 8 条。"
+    },
+    "yc_launch": {
+      "status": "ok",
+      "rawCount": 3,
+      "keptCount": 3,
+      "note": "YC Launch 正常返回窗口内候选。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 26,
+      "keptCount": 18,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 12,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 15,
+      "keptCount": 15,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 24,
+      "keptCount": 24,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Horus – Turn an old Android phone into a box for coding agents",
+      "productKey": "https://github.com/scarif-labs/horus",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把闲置 Android 手机改造成编码智能体的执行盒子，值得验证移动硬件能否成为低成本、可持续在线的本地 agent 节点。"
+    },
+    {
+      "rank": 2,
+      "product": "Daydream – AI video editor for your agents",
+      "productKey": "https://www.daydreamvideo.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "把视频编辑能力开放给智能体，真正的产品问题是自然语言任务能否可靠落到剪辑、素材管理与交付结果，而不只是生成片段。"
+    },
+    {
+      "rank": 3,
+      "product": "Harny – AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+      "productKey": "https://harny.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它针对小型本地模型优化编码智能体，值得看有限算力下的上下文管理和工具调用能否换来更可控的私有开发体验。"
+    },
+    {
+      "rank": 4,
+      "product": "Boat",
+      "productKey": "https://www.ycombinator.com/launches/xib-boat-most-powerful-affordable-cloud-vms-for-agents",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它为智能体提供带持久文件、浏览器、桌面和嵌套虚拟化的云电脑舰队，核心价值在于把开放式任务所需环境变成可按需调度的基础设施。"
+    },
+    {
+      "rank": 5,
+      "product": "FigmaMCP",
+      "productKey": "https://www.producthunt.com/products/figmamcp",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "让 Claude Code 或 Codex 直接编辑当前 Figma 文件，把设计从“生成建议”推进到可执行操作；关键是权限、可逆性和设计上下文是否保真。"
+    },
+    {
+      "rank": 6,
+      "product": "Lightweight Agentic CMS on Cloudflare – API, MCP, CLI, Web",
+      "productKey": "https://docs.microfeed.org",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "同一 CMS 同时提供 API、MCP、CLI 与网页入口，值得观察内容资产能否被人和智能体用一致接口共同维护。"
+    },
+    {
+      "rank": 7,
+      "product": "Aisma – edit footage you shot from a text brief, via REST API or MCP",
+      "productKey": "https://aisma.ai/developers",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把已有实拍素材的剪辑暴露为文本 brief、REST API 与 MCP，适合验证视频后期能否真正嵌入自动化内容流水线。"
+    },
+    {
+      "rank": 8,
+      "product": "Replit Missions",
+      "productKey": "https://www.producthunt.com/products/replit",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "用预算约束协调多支智能体团队，比单个 coding agent 更接近项目交付；重点是成本上限、任务分解和失败回收是否透明。"
+    },
+    {
+      "rank": 9,
+      "product": "Merget – Merge queue using deep static analysis to resolve GitHub PRs",
+      "productKey": "https://merget.ai",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把深度静态分析放进合并队列并尝试解决 PR 冲突，值得看是否能减少排队等待，同时避免自动修复扩大变更风险。"
+    },
+    {
+      "rank": 10,
+      "product": "Truce – a neutral mediator that AI agents can call to settle disputes",
+      "productKey": "https://trucehq.com/agents",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "给智能体冲突提供中立调解入口，暴露了多 agent 协作中的决策仲裁问题；价值取决于规则是否可解释、结果能否被人覆核。"
+    },
+    {
+      "rank": 11,
+      "product": "A free creative suite, built in Rust, for AI collaboration",
+      "productKey": "https://codeyam.com/apps/cadyam",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "面向 AI 协作的免费创作套件值得看人机共同编辑如何处理版本、归属和交接，而不只是把生成按钮塞进传统工具。"
+    },
+    {
+      "rank": 12,
+      "product": "Mobile Agent Testers",
+      "productKey": "https://www.producthunt.com/products/mobile-agent-testers",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "让开源智能体在真实手机上做 beta 测试，可能把设备覆盖、复现步骤和缺陷证据自动化；关键是结果能否稳定复现。"
+    },
+    {
+      "rank": 13,
+      "product": "Orpheus",
+      "productKey": "https://www.producthunt.com/products/orpheus-2",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "统一管理多个 Claude 订阅，切中额度分散和会话切换的实际摩擦，但产品深度取决于它是否提供清晰的账户边界与使用治理。"
+    },
+    {
+      "rank": 14,
+      "product": "Light Anchor",
+      "productKey": "https://www.ycombinator.com/launches/y0u-light-anchor-the-ai-native-p-g",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "“AI-native P&G”把智能体用于自驱消费品牌运营，值得观察从选品到营销的决策链能否被指标约束并形成复购飞轮。"
+    },
+    {
+      "rank": 15,
+      "product": "Sessions Pro for Codex – two ChatGPT desktop accounts open at once",
+      "productKey": "https://multiplecodex.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "同时打开两个 ChatGPT 桌面账户解决的是账户切换痛点，值得确认隔离与登录状态是否可靠；当前证据显示的产品深度仍较窄。"
+    },
+    {
+      "rank": 16,
+      "product": "Vestris",
+      "productKey": "https://www.ycombinator.com/launches/xwk-vestris-the-fico-score-for-homes-order-yours-at-vestris-ai",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "用类似信用分的方式呈现房产产权问题，产品 wedge 清楚；关键是评分依据、纠错流程和对业主决策的实际帮助。"
+    },
+    {
+      "rank": 17,
+      "product": "Google Gemini 前端设计技能发布",
+      "productKey": "https://aihot.news/items/fn4l9qf50w2s2dz5sahnpz85r",
+      "source": "AIHOT",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 4,
+      "rankingIssue": null,
+      "reason": "可安装的 Gemini 前端设计技能把审美和实现偏好沉淀为复用资产，值得看团队能否共享、审查并持续改进这套设计指令。"
+    },
+    {
+      "rank": 18,
+      "product": "LLM API cost and carbon calculator for your own token mix",
+      "productKey": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "按自己的 token 组合估算 API 成本与碳影响，有助于在模型选择前显性比较运营代价；价值取决于参数假设是否清楚可校验。"
+    },
+    {
+      "rank": 19,
+      "product": "Juncts, one DM inbox for five apps that Claude and ChatGPT can work in",
+      "productKey": "https://juncts.com/app?demo=1",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "把五个应用的私信汇入一个可供 Claude 与 ChatGPT 操作的收件箱，适合验证跨渠道上下文和代办闭环能否统一。"
+    },
+    {
+      "rank": 20,
+      "product": "FLEY AI-Voce – Open-source PC control via voice and commands",
+      "productKey": "https://news.ycombinator.com/item?id=50618582",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "开源语音与命令控制 PC，把智能体入口扩到免手操作；重点应验证误触发防护、可撤销性和连续任务完成率。"
+    }
+  ]
+}

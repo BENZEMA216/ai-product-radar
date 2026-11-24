@@ -1,0 +1,430 @@
+{
+  "generatedAt": "2026-11-24T16:16:20.230Z",
+  "date": "2026-11-25",
+  "items": [
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "New AI agent observability and governance across BigQuery and Looker",
+      "link": "https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker",
+      "publishedAt": "2026-11-13T17:00:00.000Z",
+      "author": "Kate Grinevskaja Product Manager",
+      "summary": "As enterprises move AI agents from experimental prototypes into production, data and platform teams are discovering that deploying an agent is only half the battle — you also need to see how it reasons, which data it touches, and what it costs to run. Today, we are announcing expanded AI agent observability and evaluation capabilities across Google Data Cloud, giving you unified visibility into your first-party (1P) data agents in BigQuery and Looker as well as custom third-party (3P) agents built with agent development frameworks such as Agent Development Kit (ADK) or LangGraph. Putting conversational and autonomous agents into production requires solving three operational challenges: tracing multi-step reasoning while protecting sensitive data, controlling token consumption and query spend, and evaluating answer accuracy before prompt or schema changes reach users. Let’s explore how our new agent observability and evaluation capabilities help you do this. What's new: Agent observability across Data Cloud Running agents at scale means you need to see how they perform, what they cost, and what actions they take. We're rolling out a unified telemetry framework across Google's Agentic Data Cloud that works the same way for every agent: Capture telemetry from the agent, land it in BigQuery tables you own, and analyze it wherever your teams already work. Unified agent observability framework capturing logging telemetry across 1P and 3P agents into BigQuery to surface performance and usage insights across developer and admin tools. 1. Capture telemetry from every first-party and custom agent First-party data agents: Out-of-the-box Conversational Analytics agents emit telemetry automatically with no setup required. Queries routed to BigQuery data agents in Gemini Enterprise through agent-to-agent (A2A) workflows (now GA) send Cloud Monitoring metrics, Cloud Trace spans, and BigQuery conversation logs straight into your agent's project. Custom agents: Agents built with ADK or LangGraph stream the same structured telemetry into BigQuery through single-line SDK instrumentation. 2. Land telemetry in one governed home in BigQuery Conversation logging in BigQuery (GA): Managed 1P conversation logging writes to BigQuery tables you own, so you can inspect Conversational Analytics traces, including prompts and responses, directly in your data warehouse. Governed by default: The Conversational Analytics API , now GA, includes always-on admin audit logs and optional data-read audit logs in Cloud Audit Logs , and supports VPC Service Controls, customer-managed encryption keys (CMEK), and regional and multi-regional data residency . 3. Analyze with dashboards wherever your teams work In BigQuery (GA): Agent monitoring provides prebuilt dashboards in BigQuery Studio to track usage, active sessions, top knowledge sources, and latency across BigQuery Conversational Analytics agents. BigQuery Conversational Analytics dashboard in BigQuery Studio, giving admins visibility into usage, active sessions, top knowledge sources, and latency. In Looker (GA): System Activity dashboards for Conversational Analytics, now GA in Looker (Google Cloud core) and Looker (original), track engagement and token usage, while user ratings and query review in the Responses &amp; feedback tab are in preview. Looker Conversational Analytics dashboard in System Activity, giving admins visibility into usage, token consumption, and user feedback. Build your own: Create interactive reports with the open-source Data Studio template or deploy the ready-made Looker Block for Agent Analytics for real-time custom agent monitoring. Custom Data Studio dashboard built on BigQuery Agent Analytics logs to track token consumption, latency, and user engagement. Looker Block dashboard built on BigQuery Agent Analytics telemetry to monitor session volumes, tool execution latency, and token cost distribution. Tracing agent reasoning and protecting privacy Enterprise observability requires balancing diagnostic telemetry with strict data privacy boundaries. Because tracking features involve ingestion and storage costs, Google Data Cloud separates operational telemetry from conversation content so admins and agent owners can govern each layer independently. At the project or organization level, admins can enable Cloud Monitoring (aggregate metrics such as request volume, latency, and token usage) and Cloud Trace (step-by-step spans for each request) across their environment, using Cloud Trace observability scopes to consolidate telemetry across multiple agent projects. To protect sensitive data, these operational metrics and sanitized first-party trace spans exclude customer core content (such as user prompts, model responses, internal thoughts, and generated SQL). When you need deeper transcript auditing, agent owners and editors can opt in to conversation logging on a per-agent basis: Governed conversation logging in BigQuery: When enabled, a Google-managed service agent streams user prompts, responses, and turn-level telemetry into a customer-owned BigQuery table ( agent_events ) via the BigQuery Storage Write API, inheriting your dataset's IAM permissions, CMEK, and VPC Service Controls. Built-in privacy guardrails enforce a fail-closed check before each turn — skipping logging whenever a knowledge source uses row-level security, column-level policy tags, or dynamic data masking — while fail-open execution keeps your users' chat sessions uninterrupted if a logging error occurs. Full trace trees for custom 3P agents: While 1P conversation logging intentionally strips low-level tool arguments and internal SQL, developers building custom agents on ADK or LangGraph can instrument their code with the open-source ADK plugin ( BigQueryAgentAnalyticsPlugin ). With a single-line setup, the SDK streams full tool-invocation execution trees, time-series telemetry, and multimodal payloads straight into BigQuery. In-warehouse root cause and drift analysis: Because conversation logs land natively in your agent_events table, you don't need separate export pipelines to diagnose failures. You can run BigQuery AI functions (such as AI.GENERATE to summarize error patterns and AI.EMBED with VECTOR_SEARCH to cluster recurring issues) or use the open-source bigquery-agent-analytics Python SDK and Colab starter notebook for post-hoc semantic drift clustering and LLM-as-a-judge sentiment analysis. Controlling token costs with FinOps guardrails As agent adoption grows, FinOps and platform teams need clear visibility into consumption alongside active controls to prevent runaway spend. With promotional trial pricing currently available for Conversational Analytics, now is a good time to establish baseline usage and cost guardrails: Granular token and latency tracking: In BigQuery conversation logs, each turn records input, output, thought, cached, and total token counts alongside total turn latency, while Looker System Activity reports estimated input and output tokens across your business intelligence (BI) workloads. Turnkey observability dashboards: You can track projected token usage and engagement in the BigQuery Studio Monitoring tab and native Looker System Activity dashboards, or query agent_events log data via BigQuery SQL using the open-source seven-page Data Studio report template and self-hosted Streamlit app in the BigQuery Agent Analytics GitHub repository . Active query and token spend caps: To prevent unexpected charges before they happen, you can configure per-query BigQuery byte scan caps ( big_query_max_billed_bytes ) on your agent, which use dry-run estimates to block oversized queries without incurring on-demand scan charges. For BigQuery and the Conversational Analytics API, you can also enforce daily input and output token quotas (in preview) per project, user, or agent in the Google Cloud console and gcloud CLI. Evaluating and benchmarking your AI agents Runtime observability works alongside systematic evaluation. While logs and traces tell you how an agent behaved in production, evaluation benchmarks verify whether updates to your prompts, models, or data schemas improve SQL accuracy and answer quality before users experience a regression: Benchmarking with Prism: Our open-source evaluation tool, Prism , lets you test Conversational Analytics agents grounded in BigQuery tables or Looker Explores via the Conversational Analytics API using reusable test suites, regex assertions, and multi-region agent discovery (deployed behind an access layer such as Cloud IAP). Unified evaluation and production analytics: Prism can stream completed evaluation runs directly into day-partitioned BigQuery tables in your project, placing your pre-deployment benchmark scores right alongside your production agent_events logs for side-by-side analysis in BigQuery and Looker. Native BigQuery evaluations: First-party agent evaluations in BigQuery (built on the Gemini Enterprise Agent Platform evaluation service with bring-your-own-service-account support) are available in preview via API and a guided Colab notebook. Getting started Ready to bring visibility, governance, and cost control to your AI agents? Here is how to get started in three steps: Enable first-party agent observability. Turn on Cloud Monitoring and Cloud Trace in your project and opt in to per-agent conversation logging using the BigQuery agent monitoring guide , and track BI token consumption with the Looker Conversational Analytics overview and Looker System Activity documentation . Instrument custom agents and deploy analytics dashboards. Add the BigQuery Agent Analytics SDK to your ADK or LangGraph agents, launch the open-source Data Studio report template or Streamlit app, and explore in-warehouse log analysis with the Colab starter notebook . Benchmark your agents and set cost guardrails. Run automated accuracy suites with Prism , and configure BigQuery byte scan caps and daily token quotas via Manage BigQuery costs for agents .",
+      "evidenceLink": "",
+      "score": 104,
+      "core": "Google 将一方数据智能体与 ADK、LangGraph 等第三方智能体的遥测统一写入客户自有 BigQuery，并在 BigQuery 与 Looker 中提供成本、延迟、行为和评估视图。",
+      "why": "这篇把可观测性、隐私边界、成本上限和上线前评测放进同一治理框架，适合用来设计生产级 agent 的运维责任面。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "Introducing object enrichments: Transform unstructured data into agent-ready context",
+      "link": "https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data",
+      "publishedAt": "2026-11-19T17:00:00.000Z",
+      "author": "Himanshu Kohli Product Manager",
+      "summary": "The vast majority of enterprise information is unstructured, locked away in object storage as petabytes of images, PDFs, videos, and audio files. This data holds the institutional knowledge AI agents need to do business-critical work. But to an agent, a raw object is just bytes it can't reason over. As enterprises start to deploy agents in production, the focus has shifted toward transforming these raw objects into rich, agent-ready context. Today, we are introducing object enrichments , a new Google Cloud Storage capability that uses AI models to automatically extract rich contextual metadata from Cloud Storage objects and saves it in-place as object context , enabling agents to acquire the information needed to make complex business decisions. Object enrichments gives customers access to the AI models used by internal Google services such as Google Photos, offering image annotations like object detection and image labeling at 75% cost savings when compared to similar services from other cloud providers . Available in preview, this fully managed service also includes high-quality PDF classification model, enabling customers to seamlessly turn their object store into an intelligent, AI-ready foundation. “L'Oreal is the 4th largest advertiser in the world, and managing media assets at that scale is complex. Cloud Storage object enrichments’s high quality and cost-effective annotations enable us to discover, understand, and govern our content at scale, accelerating marketing and advertising operations while remaining compliant in all markets. Object enrichments enables L'Oreal to label its extensive creative asset repository 100x faster at a fraction of the cost of existing pipelines and processes. ” – Antoine Castex, Principal Data &amp; AI Architect, L’Oreal Agents need context, not raw bytes To operate efficiently, agents need grounded knowledge; however, reading every raw file at scale is cost- and performance-prohibitive. For example, if an operations agent needs to pinpoint a specific event—such as a doorstep package delivery or a roadway hazard—streaming thousands of smart-camera or vehicle frames into the AI model on every user prompt would burn through expensive tokens and add minutes of delay. To bridge this gap, teams must pre-process raw data and extract rich, contextual metadata, which agents can then leverage at runtime. Historically, achieving this meant dealing with three challenges: Cost: Running models over millions to billions of objects is expensive, pushing organizations to compromise and process only a fraction of their data, creating blind spots that lessen agents’ accuracy. Operational toil: A self-managed pipeline means stitching together multiple services — from event triggers and queues to custom infrastructure built on Cloud Run or Google Kubernetes Engine (GKE) — along with scalable retry/error logic and job scheduling. Once deployed, that infrastructure still requires continuous upgrades and capacity management. Teams sometimes spend months on this plumbing rather than focusing on building agents that solve actual business problems. Fragmented metadata: Extracted metadata often lands in a separate data store, decoupling context from the bytes it describes. Teams must pay for and maintain a second storage system, govern access policies across disconnected permission models, and run custom cleanup jobs to keep metadata in sync when source objects are copied, moved, or deleted. This is why we built object enrichments: to natively provide agent-ready context for your unstructured data, equipping your agents with complete, grounded knowledge without prohibitive costs, custom pipeline plumbing, or fragmented metadata. Key benefits of object enrichments 1. Reduce costs with Google models Object enrichments offers dramatic savings at scale: enriching 10 million images or PDFs costs just $700 (according to published pricing). You can use Google’s high-quality AI models for image annotations—including object detection, face detection, image labeling, and explicit content detection—at one of the industry’s best price points. In addition, the PDF classification model lets you categorize documents into standard business and industry categories like Finance, Games, News, and Health. \"Even with a highly accurate baseline, Hyperscience leveraged object enrichments to drive a 50%+ lift in document classification accuracy, while simultaneously reducing classification inference costs by 2-3x. ” – Mayur Pillay, VP Partnerships, Hyperscience 2. Generate richer context with Gemini For complex multimodal reasoning across text, PDFs, images, audio, and video, you can leverage Gemini natively with object enrichments, unlocking advanced use cases such as summarization, entity extraction, transcription, and translation. Please reach out to us at storage-ai@google.com to learn more and request access to this upcoming functionality. 3. No pipeline, low toil setup Skip the brittle, multi-component DIY pipelines. Setting up an enrichment job just takes three simple steps, with no code required in the Google Cloud console, or programmatically via the Cloud Storage API, following these steps: Define your scope: Provide a set of buckets containing the objects to process and specify the processing location. Object enrichments can scale to millions or billions of objects. Choose your models: Pick one or more of the five first-party Cloud Storage models for images and PDFs. Grant permissions: Grant the necessary IAM permissions to the object enrichments service to access your Cloud Storage buckets. Object enrichments handles the rest: It orchestrates model inference, parses the responses, and writes the results to each object's object context, with built-in retries and throttling. There are no queues to manage, workers to scale, or glue code to maintain. \"Cloud Storage object enrichments and BigQuery, slashes AI development from 6 months to 1 month while rapidly improving our models.\" - Brandon Bunker, VP of Product AI, Vivint 4. Context lives where the bytes live Instead of parking metadata in a separate data store, object enrichments writes model outputs directly to object context , a specialized Cloud Storage metadata construct that’s purpose-built for storing contextual information as structured key-value pairs alongside the object itself. Because context is stored alongside object’s actual bytes, you get enterprise-grade data management out of the box, with: Cloud Storage durability and simplified lifecycle management: Object context shares the same durability and consistency properties as the underlying Cloud Storage object. It travels automatically with the object during copy, move, and replication operations and is automatically removed when the object is deleted — no more cleanup jobs! Fine-grained IAM governance: Using IAM, administrators can control who can read, add, update, or remove object context. Fast object filtering and serving: Applications can filter object listings directly by object context key-value pairs or read context metadata alongside objects, in order to serve richer experiences. Turnkey multimodal analytics in BigQuery : You can easily configure your object context to natively flow into BigQuery via Storage Insights datasets , allowing data teams to run SQL analytics, build dashboards, and join unstructured file insights with structured enterprise tables, without writing a single line of ETL code. What customers are building Early customers are already putting object enrichments to work across key business scenarios: Creative asset search and media archives: Marketing, retail, and media organizations manage petabytes of creative image assets, where finding a specific asset, e.g., \"a red car driving at sunset\" or \"a vintage convertible in the desert during golden hour\", requires rich semantic metadata. Object enrichments automatically generates descriptive labels in object context, which can then be indexed into a vector database or BigQuery to power accurate retrieval-augmented generation (RAG) applications and asset-discovery agents. Automated trust, safety, and content moderation: Social platforms, marketplaces, and digital media pipelines scan millions of user uploads and supplier catalogs every day for explicit content. Historically, scaling this for every single upload has been cost-prohibitive, but not anymore. With object enrichments, you can process 10 million images for just $700. Training data curation for frontier AI: Autonomous driving, smart home, and robotics companies capture hundreds of millions of raw camera and sensor files. They often need targeted data samples for specific fine-tuning scenarios, which make up only a tiny fraction of their corpus. By enriching raw captures in place with object detection and image labeling models and then querying the resulting metadata in BigQuery, ML engineers can pinpoint exact training cohorts in minutes rather than months. Multimodal analytics : Combine insights from images and documents with structured business data to drive personalization, fraud detection, and trend discovery — for example, analyzing customer uploaded images of the product alongside their comments and recent sales data. Get started with object enrichments Object enrichments is available in preview today in the Cloud Storage console and through the Cloud Storage API. To get started, check out the following resources Read the documentation: Learn how to configure an enrichments job and use object contexts . Analyze in BigQuery: Set up Storage Insights datasets and query your enrichments alongside your BigQuery business data. Connect your agents: Pair object enrichments and object context with the Cloud Storage MCP server to give agents secure, IAM-scoped access to your data and its context. Review pricing: See Cloud Storage pricing for details. Gemini enrichments : Reach out to us at storage-ai@google.com to learn more and request access to this upcoming functionality. Start building: Head to the Cloud Storage console to enrich your first bucket in just three clicks.",
+      "evidenceLink": "",
+      "score": 99.48055099206348,
+      "core": "Google Cloud 的 object enrichments 把对象存储中的图片、PDF、视频和音频转成智能体可检索、可推理的上下文，目标是减少独立抽取流水线。",
+      "why": "它直面企业知识仍锁在非结构化文件里的问题，值得关注抽取成本、权限继承和上下文新鲜度如何共同影响 agent 质量。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Workflow SDK 5: built for production",
+      "link": "https://vercel.com/blog/workflow-sdk-5",
+      "publishedAt": "2026-11-12T13:00:00.000Z",
+      "author": "Pranay Prakash",
+      "summary": "When we first launched Workflow SDK, the goal was simple: write regular async JavaScript, and let the SDK keep it running through crashes, deployments, and long waits. Last year, we shipped just that , with the world-class developer experience Vercel is known for. Then we watched what our customers built with it. More than 4 billion steps and 700 million runs later, two clear patterns have emerged. The first is automation : Traditional workflows that move data, process orders, coordinate background jobs, manage subscriptions, and run ETL and data pipelines. The second is agents and harnesses : Agents are expensive and long running, so they naturally require durability too. As those workloads matured, Workflow matured with them. Our priorities have always been security, reliability, and performance. Here’s how Workflow SDK 5 delivers on all three. More secure workflows The Workflow event log stores step arguments and return values so a run can recover after a crash or deployment. That data can include sensitive customer information, model context, credentials, and tool-call results. Persisting it requires strong protection. Workflow SDK encrypts every payload end to end , before it leaves your code. Workflow and step inputs and outputs, hook payloads, and stream data are encrypted with AES-256-GCM, using a unique key for each run. With encryption enabled, any Workflow SDK backend, including Vercel, only sees and stores ciphertext. Plaintext is decrypted in your deployment or in authorized observability tools. Encryption with zero configuration on Vercel On Vercel, encryption needs no setup and no code changes. Each run’s key is derived from a key scoped to the deployment that created it, so a run can only decrypt its own data. Your workflow code doesn’t change: Because Vercel manages the keys by default, observability keeps working. Names, timings, and statuses are always visible, and when you need to see a payload, you can decrypt it in the dashboard or the CLI. Decryption happens in your browser or terminal, follows the same permissions as the project’s environment variables, and every request is recorded in your team’s audit log. Encryption on self-hosted Worlds Encryption is implemented in the SDK, so it can also protect payloads on self-hosted Worlds before they reach storage, queues, or streams. A custom World enables encryption by implementing getEncryptionKeyForRun() with your key management . Return the same 32-byte key for each run on every call so the SDK can encrypt new payloads and decrypt them during replay: More security work in v5 Cross-run writes are sealed too. When code resumes another run’s hook, starts a run in another deployment, or writes into a stream forwarded from another run, the payload is encrypted to the target run’s public key. The writer can encrypt for that run without reading its existing payloads. You can also limit how long sensitive data is stored. With payload retention set to experimental_retention: 0 , inputs, outputs, and stream contents are deleted as soon as a run completes or fails. The run’s metadata stays visible in observability. A redesigned trace viewer The redesigned trace viewer makes runs easier to navigate, with span search, zoom, a minimap, and local inspection during development. Run attributes are new in v5. They let you attach searchable context to a run, such as an order ID, and then find runs by it. Attributes are plaintext, so they should not contain secrets. Workflows in every region In Workflow SDK 4, every run lived in iad1 . Even when a project was deployed to several regions, each run’s event log, queue, and streams were only stored in one region, so a step running anywhere else made cross-region requests to record its progress. For v5, we deployed Workflow infrastructure to every Vercel Function region . Each run has its own home region: its state, queue dispatch, and streams are served from the region where it started, without cross-region round trips on the hot path. By default, a run starts in the region of the function that starts it. Deploy to several regions, and each run stays close to the user who triggered it, with no configuration: To place a run somewhere else, pass a region to start() . That lets a workflow run next to the database it reads and writes, or keep a customer’s data in the region where it has to stay: The region option decides where a run’s data lives. Your steps run where your app is deployed, so deploy to that region too if you want them to execute there. Existing v4 runs stay in iad1 . Infrastructure reliability Regional isolation also improves reliability. A disruption in one region does not have to stop new runs in healthy regions. For projects with Vercel Function failover configured, steps can execute in a fallback region while continuing to use the run’s original home region for state. That state remains pinned to its home region; it does not migrate during failover. With the help of anonymized telemetry and close collaboration with many customers, we found and fixed dozens of rare bugs and race conditions in the Workflow runtime. Workflow SDK also recovers on its own from more kinds of intermittent network errors. As a result, with Workflow SDK 5, we’ve seen almost no runs fail or stall because of a platform or runtime bug. Agent-ready performance In Workflow SDK 4, every step invocation involved a queue hop to start the step and another to continue the workflow. That is acceptable for slow background automations, but adds latency to the AI workloads developers are building today. Agent loops and harnesses can contain thousands of sequential events, high-throughput token streams, tool chains, and dynamic subagents. At that scale, the networking and CPU work around every step became a limit. In Workflow SDK 5, we rewrote large parts of the engine to minimize extra queue hops, unnecessary networking, and CPU work. Across the measured workloads, we saw 1.6× to 25× improvements in measured latency and overhead, while preserving the same developer experience and introducing no major breaking changes. The benchmarks below compare v5.2.0 with v4.8.12 on Vercel. Pick a measurement to see how v5 compares with v4, then play or scrub through the explainer to see exactly what each benchmark measures. Workflow SDK 5 includes hundreds of performance improvements to achieve this. Here are some of the major changes behind these numbers: Fewer queue hops In v4, each step handed execution back through the queue. In v5, an invocation can execute several steps inline, including parallel steps, before yielding for a wait, a hook, or an approaching timeout. The runtime also avoids unnecessary persistence round trips and folds step creation into execution. Fewer queue and network requests mean less CPU work and lower runtime overhead. In a five-step benchmark, p75 step-to-step overhead fell from 618 ms to 109 ms . Incremental replay Over a 1,020-step benchmark, v4’s p75 overhead grew with the event log : replaying the full event history took time proportional to its size. In the final sampled range, overhead reached 1,748 ms. On v5.2.0, it was 70 ms . The median time to finish all 1,020 steps fell from 21.0 minutes to 3.0 minutes. WebSocket streaming Durability should not make a streamed response fall behind its producer. On the Vercel World, v5.2.0 writes streams over WebSockets by default . In a benchmark replaying a 52.4-second agent response, median delivery dropped from 226.1 seconds to 53.5 seconds . Payload compression reduces the data stored and transferred. AI token streams average around 80% smaller after compression. These measurements describe one workload, in one region, against the Vercel World. They are a useful view of runtime overhead, rather than a prediction for every application. Benchmark results and methodology Measured October 8, 2026, on Vercel production in iad1 , against the managed Vercel World . Each version uses a separate deployment of the same app. Steps take 1 KB of JSON in and out. Selected results · v4.8.12 compared with v5.2.0 Measurement v4.8.12 v5.2.0 Change First step, p75 418 ms 172 ms 2.4× faster Between steps, p75 618 ms 109 ms 5.7× faster Late-run overhead, p75 1,748 ms 70 ms 25× lower 1,020 steps, median 21.0 min 3.0 min 7× faster Resume, p75 699 ms 425 ms 1.6× faster Stream delivery, median 226.1 s 53.5 s 4.2× faster Chunk trip time, p75 172 ms 102 ms 1.7× faster Runs with a chunk delayed >1 s 6 / 10 0 / 10 100% fewer The full results, including tails, are in the performance documentation . Worlds: the shared durability primitive Workflow SDK’s durable functions sit on a World : the interface for storing progress, dispatching work, and delivering streams. That same foundation also now supports fx and durable-harness , which adds durability to existing agent harnesses. Improvements to the shared storage, queue, and streaming infrastructure can benefit any consumer of a World. Optimizations inside the Workflow replay runtime apply to Workflow SDK; they do not automatically apply to every harness. Choose the integration around how you want to build: Workflow SDK : write durable application logic with use workflow and use step . WorkflowAgent : use @ai-sdk/workflow for an AI SDK agent loop inside a workflow. fx : embed and extend a native coding agent with libfx. durable-harness : keep an existing supported harness and add durability beneath it. Supports Pi and OpenCode , with experimental integrations for Claude Code and Codex in Vercel Sandbox. eve : build agents with durable sessions powered natively by Workflow SDK and Worlds. We’ll soon be adding more offerings to our catalog of SDKs and frameworks backed by Worlds for durability. Build with Workflow SDK 5 Besides the improvements above, Workflow SDK 5 also adds: In-flight cancellation with AbortController Searchable run attributes More framework integrations And more The v5 upgrade docs cover what changed. To start building a new workflow, install the SDK: Workflow SDK also has a Python SDK , now in beta, with the same durable workflows, steps, sleeps, and hooks. Read more",
+      "evidenceLink": "",
+      "score": 97,
+      "core": "Vercel Workflow SDK 5 继续用普通异步 JavaScript 表达可持久运行的流程，使任务能跨崩溃、部署和长时间等待继续执行，并据大规模运行经验调整生产能力。",
+      "why": "文章可帮助判断长任务编排何时应交给持久工作流，而不是依赖一次模型会话；关键是重试、状态和人工介入如何落地。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Vercel completes ISO/IEC 42001:2023 certification",
+      "link": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+      "publishedAt": "2026-11-20T05:00:00.000Z",
+      "author": "Kacee Taylor",
+      "summary": "Vercel has completed its ISO/IEC 42001:2023 certification, meeting the international standard for AI management systems. This certification gives our customers confidence to ship fast with agents on Vercel, demonstrating how Vercel designs, builds, operates, and governs our AI products. Our AI management system covers Vercel’s underlying infrastructure and core AI products, including AI Gateway, Vercel Agent, v0, AI-based open source software and frameworks, as well as the people and processes behind them. Vercel’s certificate is available here , and additional audit documentation is available through our Trust Center . What is ISO 42001? ISO/IEC 42001:2023 is the international standard for AI management systems and applies to any organization that develops, provides, or uses AI. An AI management system is the set of policies, roles, processes, and controls through which an organization consistently governs AI activities. The standard includes requirements for leadership accountability, AI risk assessment, lifecycle management, data governance, transparency, and continual improvement. The requirement that makes ISO 42001 distinct from security standards is the AI system impact assessment. Security frameworks cover how an organization protects information, but ISO 42001 covers how it builds and uses AI, including the assessment of how an AI system impacts the people it touches, and the benefits and harms that would result when that system materially changes. To obtain the certification, we underwent a two-stage audit performed by an independent, accredited certification body, which evaluated whether our AI management system is designed correctly and operates effectively. The certificate is valid for three years, with annual surveillance audits in between. “Enterprises want agents in production, but no one should have to choose between moving fast with AI and governing it well,” said Talha Tariq, CTO for Security. “We built our AI governance to run as continuously as we ship, and ISO 42001 is the independent check that it works.” What this means for customers AI moved into the critical path of how software gets built faster than the governance around it did. Teams are shipping agents, assistants, and model-backed features on Vercel every day, and the questions that follow are no longer hypothetical: Who is accountable when a model behaves unexpectedly? What data reached a model? How is the system monitored once it’s live? Who decided the system was ready? We pursued ISO 42001 because we are committed to providing enterprise-grade AI products. This certification attests that we run deliberate, auditable AI systems. How we govern AI at Vercel There are three primary ways AI is governed at Vercel. Impact assessments Vercel conducts AI system impact assessments which cover foreseeable benefits, harms, failures, and misuse. We reassess these risks and benefits when the system materially changes. Evaluations before release We maintain evals for our AI systems covering performance, safety, and security, with human review for material changes. Clear data commitments Where it is not the default option based on pricing plan, we provide customers the ability to set their data handling preferences ranging from zero data retention (ZDR) to training opt-out. Our AI policy is available at v0.app/policy. Ship fast, with confidence We are committed to helping teams ship fast with confidence in the way AI is built and governed at Vercel. ISO 42001 is proof of that commitment, giving our customers: Confidence in agentic infrastructure: Vercel’s AI systems have been audited, which means customers using our AI products start from a reviewed foundation instead of an unexamined one. Governance can ship at the speed of the product: Agents now drive the development and deployment of applications. Governance and oversight that occurs quarterly can’t govern software that changes hourly, so we built a system that reviews AI as continuously as we ship it. Simplified and accelerated assurance: Customers and partners can rely on this certification, alongside our other compliance attestations, to meet AI governance diligence requirements for faster third-party vendor onboarding. Clear lines of responsibility: ISO 42001 requires that responsibilities be allocated across the AI supply chain. Our documentation outlines what Vercel is accountable for and what remains yours, the same shared-responsibility model we use for security. Discipline that holds over time: Annual surveillance audits mean this isn’t a one-time claim. As our AI products change, the system that governs them stays under independent review. AI is changing what people build on Vercel, and we intend for the governance around it to keep pace. We’ll continue to expand the scope of our certifications as our products grow. Read more",
+      "evidenceLink": "",
+      "score": 85.33769384920635,
+      "core": "Vercel 完成 ISO/IEC 42001:2023 AI 管理体系认证，覆盖其基础设施与 AI Gateway、Vercel Agent、v0 等核心 AI 产品的设计、运行和治理。",
+      "why": "它提供了 AI 产品从功能建设转向组织治理的实例，适合核对认证范围是否真正覆盖模型风险、变更控制和责任分工。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "gitlab_ai_engineering",
+      "source": "GitLab Blog",
+      "title": "Java4Shell: GitLab helps find and remediate a critical Java flaw",
+      "link": "https://about.gitlab.com/blog/java4shell-critical-java-flaw-how-gitlab-helps",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "author": "Dinesh Bolkensteyn https://about.gitlab.com/blog/authors/dinesh-bolkensteyn/",
+      "summary": "GitLab has internally assessed the impact of Java4Shell, and concluded it is not exploitable in GitLab-managed infrastructure. Exploitation requires a specific combination of conditions, which we confirmed are not present in our production environment. A single component was found to contain the impacted bundle in its runtime environment, which we are proactively upgrading as a hardening measure. On November 17, 2026, OpenJDK, the project that most Java runtimes are built from, fixed a memory corruption flaw known as Java4Shell ( CVE-2026-114938 , CVSS 8.1) in the optimized java.util.Base64 decoding used on recent x86-64 CPUs. Web servers and frameworks routinely decode Base64 values from users, such as authentication headers and cookies, before the application sees the request. Researchers have demonstrated unauthenticated remote code execution in the default configurations of several widely used Java products. Upgrade Java to a fixed version now To mitigate this issue, upgrade every Java runtime from 17.0.6 onward, including unsupported releases such as Java 18 and 24, to a build based on OpenJDK 17.0.21.1, 21.0.13.1, 25.0.5.1, or 27.0.1.1, or to your distribution’s patched package. If you can’t upgrade right away, turn off the vulnerable optimization with the -XX:-UseBASE64Intrinsics JVM option. Here are fixed builds and packages as of November 19: Vendor or distribution Fixed build or package OpenJDK 17.0.21.1, 21.0.13.1, 25.0.5.1, 27.0.1.1 Eclipse Temurin 17.0.21.1+2, 21.0.13.1+2, 25.0.5.1+2, 27.0.1.1+4 Amazon Corretto 17.0.21.1.2, 21.0.13.1.2, 25.0.5.1.2, 27.0.1.1.4 Azul Zulu 17.0.21.1, 21.0.13.1, 25.0.5.1, 27.0.1.1 BellSoft Liberica 17.0.21.1+5, 21.0.13.1+5, 25.0.5.1+5, 27.0.1.1+5 SapMachine 17.0.21.1, 21.0.13.1, 25.0.5.1, 27.0.1.1 Microsoft Build of OpenJDK 17.0.21.1, 21.0.13.1, 25.0.5.1 Oracle Java SE 8 Performance Pack 8u513-perf . Other Java 8 builds aren’t affected Ubuntu 26.10, 26.04, 24.04, 22.04 openjdk-17 17.0.21.1, openjdk-21 21.0.13.1, openjdk-25 25.0.5.1, and on 26.10 openjdk-27 27.0.1.1 Ubuntu 20.04 and 18.04 (ESM) openjdk-17 17.0.21.1, and on 20.04 openjdk-21 21.0.13.1 Debian 13 and 12 Fixed only in unstable for now Alpine 3.24 and 3.23 openjdk17 17.0.21.1, openjdk21 21.0.13.1, openjdk25 25.0.5.1 Alpine 3.22 No fix, as its openjdk packages are no longer supported Amazon Linux 2023 The Corretto versions above, as java-17, java-21, java-25, and java-27-amazon-corretto RHEL 10, 9, and 8 No fix yet Sources: the OpenJDK advisory, vendors’ release pages, and the Ubuntu , Debian , Alpine , and Red Hat security trackers, as of November 19, 2026. How you apply the upgrade depends on where Java runs: Containers with a floating tag, such as amazoncorretto:21: Rebuild the image so it pulls the latest base image, then redeploy. Containers with a pinned tag: Change the tag to a fixed version, then redeploy. Hosts: Upgrade the package, then restart every Java process. For containers, check that the new base image ships a fixed version. As of November 19, eclipse-temurin:21 and the images built on it, such as tomcat, still don't, so they need the workaround below until they do. If you can’t upgrade yet, turn off the vulnerable optimization Set the -XX:-UseBASE64Intrinsics JVM option, and restart every Java process for it to take effect. Base64 decoding will then use the regular version, which doesn’t have the flaw, and is only slightly slower. To apply it to every JVM a container starts, add it to the JAVA_TOOL_OPTIONS environment variable, keeping any value already set. In a shell script, such as the container’s entrypoint, add this line of code: export JAVA_TOOL_OPTIONS=\"${JAVA_TOOL_OPTIONS:+$JAVA_TOOL_OPTIONS }-XX:-UseBASE64Intrinsics\" To confirm the option is set, run java -XX:+PrintFlagsFinal -version | grep UseBASE64Intrinsics in the container, which should print false . Locate Java projects across your GitLab groups Any project that runs Java needs a fixed version, including the ones that are easy to forget, such as a CI tool, a build server, or a product that bundles its own JDK. Finding them takes two views: a static search of what your repositories declare and your images contain, and a runtime inventory of what actually runs. GitLab covers the static view with three features: container scanning, GitLab Orbit, and a language filter. Use them in this order. 1. Container scanning Container scanning reports vulnerabilities in operating system packages, so it finds Java installed with apt, apk, or dnf. It reports the CVE once the CVE reaches the advisories in the scanner’s vulnerability database. To turn it on for a project, add the template to .gitlab-ci.yml : include : - template : Security/Container-Scanning.gitlab-ci.yml container_scanning : variables : # Experimental, Ultimate only: also reports runtimes not installed by a package manager CS_BINARY_SCAN : \"true\" You can also use a group-level scan execution policy to turn container scanning on for every project in a group at once. Once the policy is on, the next pipeline in each project runs container scanning. After the scan completes, review the default branch’s results in the Vulnerability Report . You can also set up merge request approval policies with container scanning. If a code change contains Java4Shell, the policy blocks the merge until the selected approvers approve it. In addition, turn on CS_BINARY_SCAN to find Java runtimes that no package manager installed, such as the JDK archive the eclipse-temurin images unpack or a JDK bundled in an application. The default scan can’t see them because they have no package record. The binary scan identifies them and reports Java4Shell. 2. GitLab Orbit GitLab Orbit indexes your projects, pipelines, security findings, and source code, including Java, into a context graph you can query. You can ask an agent to review an entire group. With Orbit enabled on the top-level group, an agent can list every project that contains Java code, including the projects that JDK container scanning misses. You can also ask Orbit which projects have open findings for CVE-2026-114938 once scans have run. Orbit indexes the default branch only and is generally available to Premium and Ultimate tiers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. 3. Projects by language GitLab detects the languages in each project’s default branch, so a language filter lists every project that contains Java or Kotlin code, one row per project, whatever build tool it uses. Open Explore > Projects and filter by language, then again for Kotlin. Alternatively, you can get the list through the REST API: /projects?with_programming_language=Java&include_subgroups=true \" language=\"unset\" meta=\"\" style=\"\"> GET /groups/ /projects?with_programming_language=Java&include_subgroups=true 4. Compare with your runtime inventory Container scanning, Orbit, and the language filter show what your projects declare and build, but Java can also run outside your GitLab projects. It often runs in application servers and products installed on hosts by hand, in CI runners and build servers, or in containers that still run in clusters without an active pipeline. Compare the static results with an inventory of your running workloads from your configuration management (Ansible, Puppet, Chef, etc.), cloud, or VM inventory tools. Note which hosts run on affected x86-64 CPUs. For Kubernetes, operational container scanning scans the images that run in your clusters. It uses the same package-only detection as the container scanning in Step 1. Treat every Java runtime that appears in only one of the two views as a gap to investigate. Remediate at scale with GitLab Duo Agent Platform GitLab Duo can run the discovery steps above for you: pass it the list of projects filtered by language, or ask it to find them through Orbit. From there, let agents do the repetitive work, while keeping humans in the loop to review and merge. To have agents open the fixes for every affected project: Set up a flow trigger on the Assign event, so the Developer Flow starts when someone assigns an issue. Turn on automatic reviews with the Code Review Flow to get a first review that follows your custom review instructions . Use Agentic Chat to create an epic with one issue per affected project, and assign the Developer Flow to each. The flow opens a merge request that updates the base image tag or package to a fixed version, or, where no fixed image exists yet, sets -XX:-UseBASE64Intrinsics in JAVA_TOOL_OPTIONS . Review and merge each merge request, then close the issue once the fixed version is deployed. The merge request approval policy you set up with container scanning blocks any change that reintroduces a vulnerable Java version without approval. The scan execution policy keeps container scanning on in every project, so a regression appears in the vulnerability report. Timeline Date What happened November 17, 21:00 UTC OpenJDK publishes its advisory and fixed releases, and Calif publishes its write-up . November 17, 21:32 UTC CVE-2026-114938 is published.",
+      "evidenceLink": "",
+      "score": 84.98055099206348,
+      "core": "GitLab 评估 Java4Shell 后确认其托管基础设施不满足可利用条件，同时发现一个运行环境包含受影响组件并主动升级加固。",
+      "why": "这篇的价值在于展示如何区分“组件存在”与“可被利用”，可借鉴到安全公告、影响范围和修复优先级的对外沟通。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "gitlab_ai_engineering",
+      "source": "GitLab Blog",
+      "title": "The best way to use your coding agents with GitLab",
+      "link": "https://about.gitlab.com/blog/coding-agents-with-gitlab",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "author": "Manav Khurana https://about.gitlab.com/blog/authors/manav-khurana/",
+      "summary": "Say you and your team already use Claude Code, Codex, Cursor, Devin, or OpenCode to write code. Maybe even more than one of them. What happens next depends on everyone’s personal setup. Some have their agent review changes, watch CI pipelines and security checks, with a different approach to follow up when something breaks. Others do it by hand. When those steps depend on each engineer’s setup, skill, or time to follow up, even changes in the same project move at different speeds and get different levels of scrutiny. We paired each one of these coding agents to create a recommended configuration that makes your best engineering practices the default for the whole team . One bar for every change . You set security, architecture, and engineering standards once in GitLab. Duo reviews changes against your review instructions, and GitLab enforces required pipelines, security checks, and approvals before merge, whether a coding agent or a person wrote the change. Give agents the context they need. Duo can work from the repository, merge request discussion, CI logs, and scanner results. Your team doesn’t have to piece that context back together every time work moves between tools or people. Delegation without handing over keys . Composite identity ties every agent action to the agent and the person who started it, and limits access to what both are allowed to do. Leave a record the next engineer can use. Reviews, pipeline results, and approvals stay with the merge request. A pipeline fix can link back to its Duo session. Anyone picking up the work can see what ran and what still needs attention without reconstructing someone else’s agent conversation. Your models, your cloud . Pick the model for each agentic flow from Anthropic, OpenAI, Google or open-weight providers, and change it when a better one ships. What’s new Your coding agent writes the code. GitLab Duo does the work that starts at the merge request and follows through to deployment. You can now set up code review, pipeline repair, and security triage together from your coding session. The GitLab Duo setup skill connects your agent to GitLab and configures automatic review and failed-pipeline repair. On the Ultimate tier, you can also opt in to security triage and remediation. The skill tells you what, if anything, still needs your attention. Once configured, the work keeps running in GitLab even if you close your editor. When you come back, the optional MR follow-up skill checks what’s already running and brings review and pipeline feedback back into your coding session. For a deep dive on how to use our new skills, please see our detailed guide here . What you and your team get Give every eligible MR a separate review for 25¢ Your coding agent can check its own work before it pushes. Duo gives the change a second look when the MR is marked ready and posts feedback on the diff. A review costs a flat $0.25 at list price , so 1,000 reviews cost $250. Anthropic's Code Review averages $15–$25 a review , so the same volume would cost $15,000 or more. That makes a first pass practical even for routine changes. Then ask your agent to read the comments, fix the ones you agree with, and reply on each thread. Turn security findings into fixes you can verify On Ultimate, Duo flags likely false positives from static application security testing and secret detection and opens MRs with fixes for eligible SAST findings, usually about 10 minutes after a scan. Your team gets a proposed change it can test, scan, and review under the same rules as any other change. Start investigating when CI goes red When a pipeline fails, an automation starts Fix CI/CD Pipeline while you're on to something else, and links the session on the MR. Duo suggests a change, opens a fix MR, or explains what it found if it can't propose a reliable fix. The fix still has to pass CI. While Duo works on the fix on GitLab, your coding harness can also collaborate with Duo to review the proposed fix, commit a change to the MR, and watch for the pipeline to pass. Take an MR to merge, with policy-based approvals The MR follow-up skill checks the review threads, failed jobs, and conflicts on an MR, and works through them from your agent. Your agent can resolve a merge conflict in your checkout, or hand it to the Developer flow to resolve in GitLab. The skill stops when only approvals are left. Then your approval rules decide what merges, for agent changes and people alike. Approval policies can require a person to approve every MR, or add approvers when a scan finds a vulnerability. Pipeline execution policies make required jobs run. Tool approval guardrails can make an agent ask a person before a sensitive action. Tool calls that go through GitLab’s MCP server can be viewed in Audit events when storage is enabled. If you let Duo approve MRs, its approval doesn't count toward required approvals . Hand an issue to GitLab Duo and get back a merge request Ask your agent to hand an assigned issue to the Developer flow . The flow runs in GitLab, reads the issue and the repository, writes the change, and opens an MR in your name. You keep working locally, and nobody has to copy the issue and the code history into a prompt. How to get started Paste this into your coding agent: Install the skills from https://gitlab.com/gitlab-da/projects/agentic-eng-config and run gitlab-duo-setup for my GitLab group. Show me the plan before you change anything. Your agent checks what's already on and shows one plan. Nothing changes until you approve it. Someone with the Owner role can set up the whole GitLab group. A person with a Maintainer role can start with one GitLab project. Then try it on real work: \"Summarize the Duo feedback on MR !42. Which findings would you address, and what would you change?\" \"Did Duo propose a fix for the failed pipeline on MR !42? Show me the diff and why it should fix the failure.\" \"Take MR !42 through to merge.\" \"Find my assigned issues in . Hand the best-scoped one to the Duo Developer flow.\" If you are new to Duo Agent Platform and GitLab Ultimate, you can start a free trial .",
+      "evidenceLink": "",
+      "score": 82.26626527777778,
+      "core": "GitLab 将编码智能体接入 MR 复审、CI 失败修复、安全发现处理和合并前跟进，并用审批策略与审计事件保留人工控制。",
+      "why": "它给出了多种 coding agent 在团队仓库中协作的完整路径，值得看自动修复与最终批准之间的边界如何制度化。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "LiveMedBench: A Contamination-Limited Medical Benchmark for LLMs with Automated Rubric Evaluation",
+      "link": "https://doi.org/10.1145/3770855.3817579",
+      "evidenceLink": "https://www.semanticscholar.org/paper/f3ade4a0d3cf085ea694b5c663b27695329900ed",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Zhiling Yan, D. Song, Zhen Fang, Yi-Sheng Ji, Xiang Li",
+      "summary": "The deployment of Large Language Models (LLMs) in high-stakes clinical settings demands rigorous and reliable evaluation. However, existing medical benchmarks remain static, suffering from two critical limitations: (1) data contamination, where test sets inadvertently leak into training corpora, leading to inflated performance estimates; and (2) temporal misalignment, failing to capture the rapid evolution of medical knowledge. Furthermore, current evaluation metrics for open-ended clinical reasoning often rely on either shallow lexical overlap (e.g., ROUGE) or subjective LLM-as-a-Judge scoring, both inadequate for verifying clinical correctness. % To bridge these gaps, we introduce LiveMedBench, a continuously updated, contamination-limited, and rubric-based benchmark that weekly harvests real-world clinical cases from online medical communities, ensuring strict temporal separation from model training data. We propose a Multi-Agent Clinical Curation Framework that filters raw data noise and validates clinical integrity against evidence-based medical principles. For evaluation, we develop an Automated Rubric-based Evaluation Framework that decomposes physician responses into granular, case-specific criteria, achieving substantially stronger alignment with expert physicians than LLM-as-a-Judge. % To date, LiveMedBench comprises 2,756 real-world cases spanning 38 medical specialties and two languages, paired with 16,702 unique evaluation criteria. Extensive evaluation of 38 LLMs reveals that even the best-performing model achieves only 39.2%, and 84% of models exhibit performance degradation on post-cutoff cases, confirming pervasive data contamination risks. Error analysis further identifies contextual application---not factual knowledge---as the dominant bottleneck, with 35-48% of failures stemming from the inability to tailor medical knowledge to patient-specific constraints. The code and data are available at https://github.com/ZhilingYan/LiveMedBench/ LiveMedBench.",
+      "citationCount": 13,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 65.58451214271295,
+      "core": "LiveMedBench 持续采集真实临床案例以限制训练污染，并用多智能体筛选与病例级细粒度 rubric 评估开放式医学推理。",
+      "why": "医疗场景对时效、污染和评分可靠性要求极高；这篇适合用来审视动态基准能否比静态题库更真实地暴露模型退化。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "salesforce_engineering",
+      "source": "Salesforce Engineering",
+      "title": "5 Lessons in AI Context Engineering: Why More Context Is Not Better",
+      "link": "https://engineering.salesforce.com/5-lessons-in-ai-context-engineering-why-more-context-is-not-better",
+      "publishedAt": "2026-11-23T19:27:48.000Z",
+      "author": "Akshay Sharma",
+      "summary": "Your AI agent needs to identify what a customer owns, determine which services they are entitled to, and retrieve only the records they’re authorized to see. Now imagine doing all that while keeping production customer-context lookups below 200 milliseconds at the median. That is the AI context engineering challenge: delivering exact answers from fragmented enterprise […] The post 5 Lessons in AI Context Engineering: Why More Context Is Not Better appeared first on Salesforce Engineering Blog .",
+      "evidenceLink": "",
+      "score": 65.28586845238095,
+      "core": "Salesforce 用客户资产、服务权益与授权记录的生产查询说明上下文工程：目标不是塞入更多信息，而是在低延迟下返回精确且有权限的数据。",
+      "why": "它把上下文选择与授权、延迟绑在一起，能帮助产品团队从“窗口够不够大”转向“哪段信息应在何时给谁”。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "microsoft_azure_ai",
+      "source": "Microsoft Azure Blog",
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+      "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations",
+      "publishedAt": "2026-11-17T18:35:00.000Z",
+      "author": "Jeremy Winter",
+      "summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’re fundamentally improving agent speed, security, and unit economics. The post Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations appeared first on Microsoft Azure Blog .",
+      "evidenceLink": "",
+      "score": 63.97063035714286,
+      "core": "Azure Catalyst 将模型、芯片和云基础设施协同设计，并围绕隔离执行、网络、上下文管理与推理效率改进 agent 的速度、安全和单位成本。",
+      "why": "文章适合判断企业 agent 的瓶颈何时已经不在模型本身，而在执行环境、上下文供给和基础设施经济性。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Recipes for Agents: Understanding Skills and Their Open Questions",
+      "link": "https://doi.org/10.1145/3770855.3818652",
+      "evidenceLink": "https://www.semanticscholar.org/paper/eea511d73c45c8a27d64769ff6911ae0d745d839",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Han-Wen Xing, Hao-Min Zhuang, Xuandong Zhao, Yue Huang, Zhen-Heng Tang",
+      "summary": "As Large Language Model (LLM) agents have demonstrated broad competence, but they still struggle in specialized, real-world workflows. Existing approaches such as RAG, fine-tuning and tool integration improve knowledge access, model adaptation, and external functionality, yet they do not fully address a central gap: the absence of reusable procedural knowledge for carrying out domain tasks reliably. This paper examines the emerging notion of agent skills as a possible abstraction for addressing that gap. Agent Skills are modular packages of domain-specific procedural knowledge that can be injected at inference time. Intuitively, a skill is like a cooking recipe for an agent: it does not provide new ingredients or tools, but specifies how available resources should be combined to achieve a desired outcome. A community-driven skills ecosystem is already emerging at remarkable speed, with early evidence of meaningful performance gains across multiple domains. However, their value and limits remain open questions. We examine how skills may help address bottlenecks of current agents and how they may expand agent capabilities through reusable domain procedures loaded at inference time. We then outline open questions in skill construction, composition, evaluation, portability, governance, and security, and conclude with a call for contribution. Our goal is not to present skills as a settled solution, but to clarify their promise, limits, and the questions that must be answered before they can become a principled foundation for future agent systems.",
+      "citationCount": 8,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 63.8169700377573,
+      "core": "论文把 Agent Skills 定义为推理时注入的模块化程序性知识，并系统列出构建、组合、评估、可移植性、治理和安全等未决问题。",
+      "why": "它没有把 skill 当成既定答案，而是提供一套检验清单；对设计可复用技能生态、版本兼容和可信分发尤其有用。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+      "link": "https://signal.org/blog/protecting-your-privacy",
+      "publishedAt": "2026-11-20T09:42:16.000Z",
+      "author": "dotcoma https://news.ycombinator.com/user?id=dotcoma",
+      "summary": "Privacy is our mission; it’s why we exist, and we do everything we can to protect it. This means that we are restricting the latest AI agents built into mobile operating systems from potentially capturing and storing your Signal data.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50572348",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 583,
+        "comments": 349
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 62.893925919500646,
+      "core": "Signal 表示将限制移动操作系统中的新型 AI agent 捕获并存储 Signal 数据，以维护通信隐私边界。",
+      "why": "这是平台级 agent 与端到端隐私发生冲突的直接案例，值得产品团队提前设计可见授权、数据排除和系统能力降级。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Yes, 17M lines of Lean is a lot",
+      "link": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot",
+      "publishedAt": "2026-11-23T05:00:49.000Z",
+      "author": "seizethecheese https://news.ycombinator.com/user?id=seizethecheese",
+      "summary": "AI disclosure: I wrote all text here, but used Agent Duel (an open source battle system on top of OpenCode) to research sources of Lean proofs and generate charts. The recent proof of the Riemann hypothesis came with a statistic attached: the proof is 17 million lines of Lean. Beyond the philosophical questions of what it means to have a proof longer than any human could comprehend, I’m left with a simpler question: is that as large as it sounds?",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50607668",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 269,
+        "comments": 348
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 62.223992888999014,
+      "core": "作者围绕一份长达 1700 万行 Lean 的形式化证明讨论规模意味着什么，并披露使用 Agent Duel 辅助资料研究和图表生成。",
+      "why": "它提醒团队“机器可验证”不等于“人类可理解”，适合思考超大证明或代码产物需要怎样的摘要、分层审查和信任机制。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Enterprise AI Agents: From Prototypes to Production",
+      "link": "https://doi.org/10.1145/3770855.3818266",
+      "evidenceLink": "https://www.semanticscholar.org/paper/cbfaa234828ff15214e5462ccd0f3746f70a9162",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Min Du, Anbang Xu, Jasmine Jaksic, Xinyun Chen, Yufan Guo",
+      "summary": "Large language models (LLMs) have evolved from standalone generative systems into agentic AI systems capable of planning, reasoning, tool use, and multi-agent collaboration. Enterprises are increasingly adopting AI agents to automate and orchestrate complex workflows, from IT operations to employee productivity. While early deployments focused on proof-of-concept prototypes, the past year has marked a clear shift toward production-grade enterprise AI agents. This transition has been enabled by a wave of new technologies, including multi-agent orchestration, memory and state management, skill-based and modular agent architectures, and deeper integration with enterprise data and workflow platforms, which together make scalable, reliable agent systems feasible in practice. At the same time, moving agents into production introduces new technical and organizational challenges, such as rigorous evaluation and benchmarking, security and governance, and system design for long-running, autonomous operation. Building on the success of our two prior highly attended editions: ''Agentic AI for Enterprise'' workshop at KDD 2025 and ''Enterprise RAG'' workshop at CIKM 2024, this workshop aims to bring together researchers and practitioners to examine how enterprise AI agents can successfully move from prototypes to production. We focus on three pillars: 1) Agent architectures and systems; 2) Enterprise applications and deployments; 3) Evaluation and governance.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 62,
+      "core": "这篇 KDD workshop 综述把企业 agent 生产化归纳为架构与系统、企业应用部署、评估与治理三类议题，并强调长期运行与多智能体协作。",
+      "why": "它更像研究议程而非实证报告，适合用来建立问题地图，但不能替代真实部署数据和效果验证。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "PILA'26: Personal Intelligence in Agentic AI Era",
+      "link": "https://doi.org/10.1145/3770855.3818258",
+      "evidenceLink": "https://www.semanticscholar.org/paper/bdad197b37b0b9d64ea94581dce2901e94c24c9e",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Xiaoyan Zhao, Yang Zhang, Mo-Xin Li, Chong-Ming Gao, Pengyang Shao",
+      "summary": "Large language models (LLMs) and agentic AI systems are rapidly moving into user-facing applications, yet most remain fundamentally generic, optimized for population-level objectives under the assumption that one model can serve all users. This assumption is increasingly misaligned with real-world deployment, where AI systems interact continuously with individuals whose preferences, knowledge, goals, and values evolve over time. PILA'26 is motivated by the need to move beyond static general models toward personal intelligence ---AI systems that explicitly model users and dynamically adapt their reasoning, behavior, and decisions through memory, interaction, and lifelong learning. The workshop brings together researchers and practitioners from data mining, LLMs, NLP, IR, human-centered AI, and AI safety to position personalization as a central research direction for next-generation AI systems at KDD. Topics include user memory and personalized alignment, self-evolving and lifelong learning, datasets and evaluation, real-world applications, and trustworthiness in user-adaptive AI. Workshop website: https://pila26-workshop.github.io.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 62,
+      "core": "PILA'26 workshop 主张从统一通用模型转向能通过记忆、交互和终身学习持续适应个人偏好、知识、目标与价值的个人智能。",
+      "why": "文章清楚列出个性化 agent 的研究边界，适合识别用户建模、长期记忆与可信适应之间尚未解决的产品风险。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "shopify_engineering",
+      "source": "Shopify Engineering",
+      "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
+      "link": "https://shopify.engineering/cyber-chaos-monkey",
+      "publishedAt": "2026-11-12T14:57:16.000Z",
+      "author": "",
+      "summary": "How we pair AI agents with our knowledge of Shopify’s systems to safely attack our production infrastructure, find bugs, and reduce risks.",
+      "evidenceLink": "",
+      "score": 58.766666666666666,
+      "core": "Shopify 将 AI agent 与内部系统知识结合，在受控条件下主动攻击生产基础设施、发现漏洞并降低安全风险。",
+      "why": "这是把 agent 用于持续攻防而非一次扫描的案例，重点值得看安全护栏、影响隔离和发现结果如何进入修复流程。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "pydantic_ai_engineering",
+      "source": "Pydantic AI Engineering",
+      "title": "Coding agent tracing in Logfire: cost, skills and evals",
+      "link": "https://pydantic.dev/articles/coding-harness-tracing",
+      "publishedAt": "2026-11-13T09:00:00.000Z",
+      "author": "",
+      "summary": "Trace Claude Code, Codex and Cursor in Logfire to see where time and tokens go, reuse past sessions, turn failures into skills and compare harnesses with evals.",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "sitemap_live_http"
+      },
+      "score": 56.888888888888886,
+      "core": "Pydantic 用 Logfire 追踪 Claude Code、Codex 和 Cursor 的时间与 token 消耗，复用历史会话，把失败转为技能，并比较不同 harness 的评测表现。",
+      "why": "它把编码 agent 的成本、轨迹和学习闭环放在同一观测面，适合建立团队级选型与失败复盘，而不是只比较主观体验。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "salesforce_engineering",
+      "source": "Salesforce Engineering",
+      "title": "How an AI Agent Cut Production Change Reviews From 24 Hours to 12 Seconds",
+      "link": "https://engineering.salesforce.com/how-an-ai-agent-cut-production-change-reviews-from-24-hours-to-12-seconds",
+      "publishedAt": "2026-11-20T23:26:58.000Z",
+      "author": "Kamalnath Devarakonda",
+      "summary": "In our Engineering Energizers Q&A series, we highlight the engineering minds driving innovation across Salesforce. Today, we spotlight Kamal Devarakonda, Senior Director of Software Engineering at Salesforce, whose team faced a dangerous question: what happens when an AI approves a production change because it assumes QA and an architect signed off, but never verifies either […] The post How an AI Agent Cut Production Change Reviews From 24 Hours to 12 Seconds appeared first on Salesforce Engineering Blog .",
+      "evidenceLink": "",
+      "score": 56.49995575396825,
+      "core": "Salesforce 案例称 AI 将生产变更审查从 24 小时缩短到 12 秒，同时直面 agent 可能错误假定 QA 和架构师已批准的风险。",
+      "why": "速度提升很吸引人，但文章真正有用的是审批证据校验问题；可借此设计自动审查必须满足的人类签核与追溯条件。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "anthropic",
+      "source": "Anthropic Research & Engineering",
+      "title": "Building strong safety evaluations",
+      "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "author": "",
+      "summary": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "sitemap_live_http"
+      },
+      "score": 54.57222222222222,
+      "core": "Anthropic 总结安全评测的设计、执行与报告建议，内容来自其自身构建和使用安全评估的经验。",
+      "why": "这篇可作为评测流程检查表，帮助团队审视任务定义、报告透明度和结论边界，而不只追逐单一分数。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "meta_engineering",
+      "source": "Meta Engineering",
+      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
+      "link": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml",
+      "publishedAt": "2026-11-10T16:59:31.000Z",
+      "author": "",
+      "summary": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model. TLX introduces explicit warp-group and cluster-level orchestration, letting developers adopt new hardware capabilities without sacrificing velocity. TLX has demonstrated performance improvements in RecSys training, RecSys inference, and large-scale LLM pretraining. Modern GPU architectures increasingly [...] Read More... The post How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale appeared first on Engineering at Meta .",
+      "evidenceLink": "",
+      "score": 53.388888888888886,
+      "core": "Meta 的 Triton Low-Level Extensions 为 Triton 增加显式 warp-group 与 cluster 级编排，在保留开发效率的同时利用新 GPU 硬件能力。",
+      "why": "它展示编译器抽象如何在可编程性与硬件性能间取舍，适合评估大规模训练和推理优化是否值得引入更低层控制。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "figma_ai_design",
+      "source": "Figma Blog",
+      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
+      "link": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent",
+      "publishedAt": "2026-11-20T22:17:00.000Z",
+      "author": "",
+      "summary": "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place. This workflow shows how Specs and the Figma agent provide a container for that context so implementation is easy.",
+      "evidenceLink": "",
+      "score": 53.02221765873016,
+      "core": "Figma 将分散的图示、设计和技术决策收拢到画布，用 Specs 与 Figma agent 把这些上下文组织成可执行计划。",
+      "why": "它提供设计上下文到实施计划的具体协作路径，值得观察 agent 能否减少跨角色交接损耗而不抹平关键决策。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-24T16:16:20.230Z",
+        "evidence": "live_http"
+      }
+    }
+  ]
+}
