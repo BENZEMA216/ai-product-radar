@@ -1,0 +1,432 @@
+{
+  "generatedAt": "2026-11-25T16:09:00.489Z",
+  "date": "2026-11-26",
+  "items": [
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
+      "link": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise",
+      "publishedAt": "2026-11-24T17:00:00.000Z",
+      "author": "Chandu Thota VP, Engineering, Workspace",
+      "summary": "For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud. From personal and financial records to board materials, regulated workloads, applications, and AI models, those safeguards protect what matters most. Blocking >99.9% of spam, phishing, and malware, alongside encryption and data residency, follows one principle: your data is yours, and you should always know and decide who can access it. That trust has powered one of the world’s largest developer ecosystems. Workspace APIs now handle more than 2.8 trillion calls a month, and public Google Drive API traffic alone is more than two-and-a-half times the volume of 2022. More than 18 billion reads from Drive each day come from API callers. Traditional REST APIs were built for human-paced apps where a valid OAuth token implied user intent. As AI agents shift from reading information to acting autonomously at machine speed across email, documents, datasets, and cloud infrastructure, a valid token is no longer enough. Policy checks, data boundaries, and human confirmation have to live in the request path. Today, Workspace MCP servers and the Workspace CLI are generally available alongside Google Cloud Agent Gateway and unified protections across Workspace and Google Cloud. Builders get modern, agent-ready interfaces, and organizations get the visibility and control to adopt AI agents with confidence. Purpose-built interfaces: Workspace MCP servers, Workspace CLI, and Cloud Agent Gateway To help developers build reliable agents faster without forcing security teams to compromise, we are bringing agent-native interfaces to Workspace and Google Cloud: Workspace MCP servers : Now generally available, dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. Builders get one standard interface with built-in permission and DLP checks, and native human-in-the-loop (HITL) confirmations for sensitive actions. They also reject non-agent OAuth clients and work with Model Armor, Google Cloud’s prompt-injection screening service. Workspace CLI : Now generally available for local agents, terminal workflows, and automation, providing structured JSON outputs and scoped OAuth sign-in across Workspace services. Google Cloud Agent Gateway : A protocol-native gateway for LLM, MCP, and Agent2Agent (A2A) traffic on Google Cloud. It verifies Agent Identities against Agent Registry, enforces IAM policies and default-deny outbound rules, and screens requests with Model Armor. Together, these interfaces give AI agents open, protocol-native paths built on standards like MCP and A2A. Permissions, confirmations, prompt screening, and audit logging happen automatically, while traditional apps continue to run on existing REST APIs. Consistent controls across every agent workflow Those interfaces sit on a unified security model across Workspace and Google Cloud, with core controls shipping today: Policy checks on every request: Under our new Workspace AI Tools Addendum , AI agents must use Workspace MCP servers or the Workspace CLI rather than existing REST APIs. Technical enforcement begins on February 1, 2027, giving builders time to transition. Every call is checked against your organization’s Workspace permissions, DLP rules, and classification labels. On Google Cloud, Agent Gateway enforces IAM and default-deny outbound rules at the protocol layer and routes custom checks through Service Extensions to Identity-Aware Proxy, your own policy engine, or third-party security tools. Separate agent identities and limits: Admins and users need to tell an AI agent apart from a traditional app or a person, and cap what it can do. Agents connecting to Workspace must use dedicated OAuth client IDs , paired with least-privilege scopes, time-limited approvals (coming soon), and usage quotas (billing begins on April 1, 2027). On Google Cloud, agents receive their own Agent Identity in Agent Registry with no shared or long-lived keys, bounded by IAM policies and organization, folder, and project quotas. Those identities can also carry user-delegated authorization into Workspace when accessing mail or files. People stay in charge of high-impact actions: Routine work like creating drafts or summarizing documents runs autonomously, while critical changes require a person to sign off. In Workspace, MCP servers and the CLI enforce explicit user confirmation before agents send email, change Drive sharing permissions, or make bulk edits. On Google Cloud, policy can require multi-factor authentication or human approval before reading sensitive Cloud Storage buckets, changing IAM permissions, or modifying production infrastructure. Clear visibility and revocation: A one-time consent screen is not enough when agents run continuously. Workspace administrators can view, audit, and revoke AI agents in the admin console , and users will soon be able to view agent activity and revoke access to their emails and files. On Google Cloud, Security Command Center, Agent Observability, Cloud Audit Logs, and Wiz surface unusual behavior. Revoking a Cloud Agent Identity or OAuth grant stops access immediately. Boundaries for your most sensitive data: Coming soon in Workspace, AI access restrictions extend Workspace DLP and client-side encryption protections to agents. This will allow admins and users to block agents from accessing messages in Gmail and specific files and folders in Drive. On Google Cloud, VPC Service Controls, Principal Access Boundaries, and Context-Aware Access keep sensitive data inside designated perimeters and verified devices. Strict rules on your data afterward: Our new Workspace AI Tools Addendum sets clear boundaries for AI tools using Workspace APIs. It does not allow permanent raw storage, model training, extended retention of derived data, or API scraping. Derived and user data are removed within a defined window and when a user disconnects. On Google Cloud, Sensitive Data Protection masks sensitive fields before data leaves, and customer-managed or external encryption keys let you cut off access to Cloud agent memory stores immediately. Getting started Workspace developers: Start building with the Workspace MCP and CLI configuration guide , implement user confirmations via MCP and prompt-injection protection such as Model Armor, and review the Workspace AI Tools Addendum . Workspace administrators: Review connected apps and agents, configure DLP policies for your users, and monitor OAuth activity logs in the admin console . Google Cloud customers: Register Agent Identities in Agent Registry, place Agent Gateway and Model Armor in front of agents and MCP servers, configure MFA or human approval for sensitive actions, and review IAM, VPC Service Controls, and quota limits. With Workspace MCP servers and the Workspace CLI generally available alongside Google Cloud’s agent protections, developers have an open, modern platform to build on. Organizations get the visibility and control to scale AI agents with confidence.",
+      "evidenceLink": "",
+      "score": 99.34641886904762,
+      "core": "For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud. From personal and financial records to board materials, regulated workloads, applications, and AI models, those safeguards protect what matters most. Blocking >99.9% of spam, phishing, and malware, alongside encryption and data residency, follows one principl…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "The Blueprint: How Kult built a gaming companion that actually knows your game",
+      "link": "https://cloud.google.com/blog/products/gaming/kult-built-a-gaming-companion-with-gemini-that-actually-knows-your-game",
+      "publishedAt": "2026-11-19T23:00:00.000Z",
+      "author": "Omid Ashtari Founder & CEO, Kult",
+      "summary": "Welcome to The Blueprint , our ongoing series where we highlight how Google Cloud customers are tackling unique and common challenges across industries using the latest AI and cloud technologies. We hope to inspire others looking to innovate in their work. Kult is a London-based startup building a companion experience for games. It sits alongside your session, understands the game you are playing and where you are in it, and answers by voice and on a second screen. The more you play with it, the better it knows how you like to play. The challenge Traditionally, getting help in the middle of a game meant alt-tabbing, opening a video, scrolling a forum, and hoping you find the answer before you forget why you looked. Information should come to the player instead. As gamers ourselves, our team wanted a way for someone to be able to ask a question out loud, hands on the keyboard or controller, hear an answer, and consult a second screen if needed, without interrupting their immersion in the game. Three things decide whether that works: latency, accuracy and cost. Latency: Games are time-sensitive. The answer has to be fast, and the interaction should feel like asking a friend who’s an expert on the game, sitting on the couch next to you and watching you play. Accuracy: General-purpose models have training cutoffs. They can be months out of date and are often wrong about a specific game, patch, or build — and a wrong answer can be costly in the game and a waste of the player's time. Every game also has its own items, systems, and vocabulary, so accuracy has to hold across hundreds of games. The right answer also depends on the player: The same question deserves a different answer 10 minutes into a game than a 100 hours in. Cost: An always-on companion handles many turns per session, so every turn has to be inexpensive enough for a consumer product. Covering hundreds of games is only possible if adding one is cheap and takes no manual work. The solution Given these needs, we knew we would want a range of models to build Kult. Fortunately, Google’s Gemini models have some of the greatest variety in terms of balancing performance and especially cost, and with the Model Garden in Gemini platform, we have access to hundreds of models beyond Gemini. Gemini models have became the default family on both sides of the system: the live conversation, and the knowledge behind it, dynamically match the right model for every task. aside_block ), (&#x27;btn_text&#x27;, &#x27;Read it now.&#x27;), (&#x27;href&#x27;, &#x27;https://cloud.google.com/transform/in-the-clouds-omid-ashtari-kult-gg-interview-ai-companion-for-gamers&#x27;), (&#x27;image&#x27;, )])]> The lightest Gemini Flash tier handles high-volume, repetitive work, where we make thousands of small calls for every game we add. Gemini Flash runs every conversational turn. It works out what the player is asking and writes an answer grounded in our knowledge of that game, fast enough to keep up with play. The latest and most advanced Gemini models handle the rare, heavy reasoning we do once per game. Having that range on one API surface matters to a small team. The latest Gemini Flash models in particular sit at a point of price, speed, and quality that we have not found elsewhere, and they are the reason an always-on gaming companion works as a consumer product. We reach the models through both the Gemini platform and the Gemini Developer API , with a routing layer that picks the backend for each model. Our backend runs on Google Kubernetes Engine . Every answer comes in two parts. The voice gives the short version. At the same moment, a visual answer lands in a feed on the player's second screen: images, embedded video, maps, builds, interactive tools made for that game, and links to the guides and creators behind the answer. We build that feed with Google's open standard for agent-generated interfaces. The model does not write code. It describes the interface it wants using a catalog of components we designed, and the app renders it natively in Kult's own style. That keeps the feed safe and consistent, and lets us add new kinds of visual answers, and new devices, without rebuilding the front end. The architecture The outcome Kult now covers more than 100 games, and adding a game is an automated process, not a manual project. That’s a key part of what lets a small team aim at any game a player picks up, including new releases, where most of the playing happens in the first weeks. We are in alpha with our first players and opening up to more over the coming months. As we have grown, we have built a close working relationship with the Google Cloud team, with direct access to their engineers when we need it. That matters when every model generation raises the ceiling of what a gaming companion product can do. This expertise, both within the models and our supportive partners, allows us to focus on our passion: building the features gamers want, faster and better than any possible competition. The details Five principles shape how Kult works. Answers come from knowledge we build, not from what a model happens to remember. A game can change with every patch. For each game we cover, Kult builds a structured knowledge base automatically and keeps it current, and the model's job is to reason over that knowledge. The answer depends on who is asking. Kult keeps track of your session: the game, what you have been doing, and what you asked a moment ago. \"What is he weak to?\" needs no further explanation, because Kult already knows which boss you’re facing. Over time it learns from how you play, what you ask about and what you ignore, and shapes its answers around you. A player who wants the fastest route and one who wants to find everything should not get the same replies. The player is never left in silence. Kult responds straight away and carries the conversation while the deeper reasoning runs behind it. The spoken answer is short, and the visual feed carries everything the voice cannot. The smallest model that can do the job does the job. Much of the work in a system like ours is a decision, not a piece of writing. It needs to understand which game the query is about, does the question need a lookup, did the answer cover the point. For decisions like these we use Jev , a decision-only model that returns a choice with a calibrated confidence score. Confident cases are settled in a fraction of a second at a fraction of the cost, and uncertain ones escalate to a larger Gemini model. Every model sits behind a registry, so when a new generation ships, we benchmark it against reference answers written by people who know the games, and swap it in if it wins. Every question makes Kult better. Taken together, the questions players ask about a game show us where its knowledge is thin and what to build next. We are designing Kult so that this loop tightens with every session. The more people play, the richer the knowledge becomes for everyone. Every session teaches a player something, as well as the entire Kult system, and Kult helps them keep it. We think the companion that sits beside the game is only the start. Next is computer vision. In the coming months, Kult will start to see what is happening in your game, so the companion can be aware of the moment without being asked. We’re using Google's Live models as part of that work, for video understanding and more. If you are a gamer, try it for yourself www.joinkult.gg",
+      "evidenceLink": "",
+      "score": 97.20356172619047,
+      "core": "Welcome to The Blueprint , our ongoing series where we highlight how Google Cloud customers are tackling unique and common challenges across industries using the latest AI and cloud technologies. We hope to inspire others looking to innovate in their work. Kult is a London-based startup building a companion experience for games. It sits alongside your session, understands the game you are playing and where you are i…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "simon_willison",
+      "source": "Simon Willison",
+      "title": "Ladybird's first alpha release",
+      "link": "https://simonwillison.net/2026/Nov/23/ladybird",
+      "publishedAt": "2026-11-23T21:46:35.000Z",
+      "author": "",
+      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird's even more ambitious predecessor project SerenityOS . This morning the Ladybird project released their first alpha , which means you can now install the browser (on macOS or Linux) without having to compile it yourself! I've been trying it out today, and it's very impressive. It feels fast, the UI is lightweight and intuitive, and most of the websites I've tried to load in it have worked as they should. It looks like this (showing my video-compressor tool): Here's the process tree after I opened six tabs in one window and another tab in a second window (generated by this script , thanks Claude): Ladybird (72925) [240 MB] └── Hub (72926) [61 MB] ├── RequestServer (72927) [29 MB] ├── ProcessReaper (72928) [1 MB] ├── Compositor (72930) [123 MB] ├── RequestServer (72953) [36 MB] ├── WebContent (72984) [819 MB] ├── MediaServer (73006) [118 MB] ├── VideoDecoderServer (73007) [20 MB] ├── WebContent (73052) [144 MB] ├── WebContent (73057) [73 MB] ├── WebContent (73073) [166 MB] ├── WebContent (73094) [70 MB] ├── WebContent (73112) [116 MB] ├── RequestServer (73113) [27 MB] └── WebContent (73185) [60 MB] Ladybird runs different tabs in different processes, an isolation mechanism used by most browsers (well, technically Chrome uses a process-per-site). I tried Ladybird against several of my more advanced tool examples - like the video-compressor shown above, which runs ffmpeg compiled to WebAssembly. I had it resize its own screenshot using my image-resize tool . It happily runs my Pyodide REPL (Python compiled to WebAssembly) too. The one thing I tried that didn't work was Datasette Lite , which runs Pyodide in a complicated arrangement of service workers and web workers. Attempting to start Datasette Lite displays this error: undefined is not a function (evaluated from 'navigator.serviceWorker.startMessages') I filed an issue about this , then found a FIXME annotation in the source code. The October explosion The project has been leaning heavily into coding agents this year. On February 23, 2026 Andreas Kling published Ladybird adopts Rust, with help from AI , describing how they ported parts of their LibJS JavaScript engine from C++ to 25,000 lines of Rust in two weeks using Claude Code and Codex. Here's the GitHub contributions chart for Ladybird over the past twelve months: That uptick in October corresponds to the landing of a wealth of big improvements. This Month in Ladybird — October 2026 describes what happened. In addition to moving style and layout to their own thread, landing a new JavaScript JIT, and replacing their C++ with Cranelift WebAssembly engine with new code that achieved a 7x boost on the JetStream 3 WASM benchmark , they gained 75,650 new passes on the ~2.25 million subtest web-platform-tests suite, beating Safari! How did they do that? Coding agents: Most of that gain came in five days, from about 2.12 million on October 22 to about 2.18 million on October 27. We pointed AI coding agents at WPT and asked them to fill in missing functionality. They made lots of small fixes, and those added up. Our biggest gains for the month were about 30,000 in /css and 10,000 in /editing . I'm interested in what models they are using here - I know Andreas uses Codex and Claude Code, but I haven't seen him talk about specific model versions. Claude Opus 5.5 came out on September 22, 2026 and Claude Fable 5.2 on November 9, 2026 (after that window). I'd love to know what they were using for that huge leap in the last week of October. Should you use Ladybird? Here's what Andreas says about Ladybird's suitability for use as a daily browser: This is an alpha, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. After a crash, you can read the crash report and decide whether to send it. Our privacy policy has the details. We want security nerds to hack it! A new browser gets hacked, over and over, and that’s part of the process, so we make no promises about security today. When you pwn us, please tell us how so we can harden Ladybird! Given how hard it is to secure a web browser, and the hostility of the environment they operate in, I won't be using Ladybird to sign into GitHub or Gmail or any of my other sensitive accounts. I'm going to keep it around for anonymous browsing though, partly to participate in the testing efforts but mainly because it gives me a glimmer of optimism to see a promising new entrant in the stagnant browser engine market start to grow its wings. You are only seeing the long-form articles from my blog. Subscribe to /atom/everything/ to get all of my posts, or take a look at my other subscription options .",
+      "evidenceLink": "",
+      "score": 91.97330378968255,
+      "core": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in …",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "gitlab_ai_engineering",
+      "source": "GitLab Blog",
+      "title": "Take on complex coding changes with Gemini 4 Neon on GitLab",
+      "link": "https://about.gitlab.com/blog/gemini-4-neon-on-gitlab",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "author": "Brittany Lutz https://about.gitlab.com/blog/authors/brittany-lutz/",
+      "summary": "Google's Gemini 4 Neon is now available on GitLab Duo Agent Platform , offering engineers a versatile model for agentic work, with particular strength in coding. Gemini 4 Neon is the latest addition to a growing Gemini 4 lineup on GitLab Duo Agent Platform, joining Argon, Hydrogen, and Carbon. Each model brings its own balance of speed, reasoning, and cost, giving your team a broad selection of Gemini models to power everything from quick fixes to large, cross-codebase refactors. Neon handles the mix of tasks an agent takes on in a day, such as planning an issue, reading a long spec, answering questions about a codebase in Agentic Chat, and then making the change. It performs best on agentic coding, where an agent has to read, run, and edit its way to a change ready for review. Carry complex coding work through to a merge request On GitLab's software engineering benchmark, Neon completed 100% of tasks, returning a merge request each time, and resolved 76.7% of those tasks, with changes that passed the benchmark's tests. Neon executes well on tasks that take many steps and require judgement before they're ready for review. That makes this model a good choice for changes that reach across a codebase, like a feature that needs a new option carried from configuration through to the UI, a bug whose fix spans several modules, or a refactor that has to land in every package that depends on it. Your engineers can hand off that work and come back to a merge request they can review. Choose your model across the Gemini 4 lineup Across the Gemini 4 models in GitLab, your team has a range of strengths to draw on. Neon balances reasoning and efficiency, and does especially well carrying out coding changes that touch multiple files. Hydrogen, Google’s model for everyday use, keeps high-volume, routine work fast and economical. Carbon takes on the most difficult long-horizon projects, where extra reasoning is worth the cost. Argon works through long-running jobs methodically and pauses for confirmation before carrying out anything irreversible. Running everyday work on Hydrogen and saving Neon for work that takes sustained coding effort helps your GitLab Credits go further. Your admins can assign a different model to different features in GitLab Duo Agent Platform, and change them as often as needed. The same context, policy checks, and audit trail apply to every model, so your team can adopt new ones with your guardrails intact. Bring Neon into your workflow Try Gemini 4 Neon in GitLab Duo Agent Platform on your next feature, fix, or refactor. Like all models on GitLab, Gemini 4 Neon runs on GitLab Credits . New to GitLab Duo Agent Platform? Start a free trial to explore it, and add GitLab Credits when you’re ready to use premium models like Neon and Carbon. Already a GitLab Premium or Ultimate subscriber? Turn on Duo Agent Platform and use the GitLab Credits included with your subscription .",
+      "evidenceLink": "",
+      "score": 90.84641886904762,
+      "core": "Google's Gemini 4 Neon is now available on GitLab Duo Agent Platform , offering engineers a versatile model for agentic work, with particular strength in coding. Gemini 4 Neon is the latest addition to a growing Gemini 4 lineup on GitLab Duo Agent Platform, joining Argon, Hydrogen, and Carbon. Each model brings its own balance of speed, reasoning, and cost, giving your team a broad selection of Gemini models to powe…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "simon_willison",
+      "source": "Simon Willison",
+      "title": "Three LLM inflection points in twelve months",
+      "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
+      "publishedAt": "2026-11-24T23:02:07.000Z",
+      "author": "",
+      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5 . With hindsight, this was a consequential model. In the Opus 4.5 announcement, Anthropic said: Testers noted that Claude Opus 4.5 handles ambiguity and reasons about tradeoffs without hand-holding. They told us that, when pointed at a complex, multi-system bug, Opus 4.5 figures out the fix. They said that tasks that were near-impossible for Sonnet 4.5 just a few weeks ago are now within reach. This held up. Claude Code was 9 months old at that point, having been introduced alongside Claude 3.7 Sonnet on February 24th, 2025. Opus 4.5 was the first model I had used with Claude Code where the default result was generally the right thing. I hadn't been using Claude Code as a daily driver because it didn't feel reliable enough - I had to correct it often enough that it didn't feel like a clear accelerant. The new Opus changed that. For most of the coding problems I faced on a daily basis, Opus would get them right . It was clearly faster than working through the problems myself. Also in November, OpenAI released GPT-5.1 Instant, GPT-5.1 Thinking, GPT-5.1-Codex, and GPT-5.1-Codex-Max. These had a similar effect on their Codex coding agent: it became reliably useful for many of my coding tasks. The timing was convenient, because the December holidays were upon us. A lot of people, myself included, spent December tinkering with these new tools to see what they could do. By January we were ready to use them for our actual work. Fable class models in June/July We got our first hint of Claude Fable in April, when Anthropic announced Claude Mythos and said that it was too dangerous to release , due to its improved cybersecurity capabilities. Mythos was a model that could not just find security vulnerabilities, it could also figure out how to exploit them. In June we got to see how good that model was for ourselves, with the release of Claude Fable 5 - a defanged Mythos, that would solve most problems but would actively block you from using it for security work. After three glorious days... the US government took it away from us. Fable 5 was placed under export controls that effectively banned the model. We wouldn't get it back until July 1st. For me, Fable was an inflection point because it introduced us to what I now think of as Fable class models . My definition of these: In June I wrote about how Claude Fable is relentlessly proactive , after I asked it to help fix a display glitch in Safari and it spun up its own pyobjc-framework-Quartz screenshot mechanism and a CORS-enabled localhost logging server to help resolve the bug. A more recent example of the power of Fable class models is my mysterious beep finder from a couple of weeks ago. I gave Opus 5.5 and then Fable 5.2 access to five WebAudio microphones in a room full of boxes and it was able to triangulate the source of an infuriating mysterious beep to within about 40cm. Give it a goal, give it the right tools, and watch it cook. I'd currently class Claude Fable 5, 5.1, 5.2 and Claude Opus 5.5 as Fable class (I think of Opus 5.5 as \"cheap Fable\"). GPT-6 Astra got there for me too, and I think the new Gemini 4 Neon may count as well. These now represent the baseline for what I expect from a frontier model. 3D modeling and game development in September/October Something interesting happened with frontier LLMs over just the past four months: they got really good at 3D modeling. Set them up with Blender or ask them to write Three.js code and they'll produce credible models of almost anything you ask for. I first noticed this with Claude Fable 5, but it really kicked into gear with Opus 5.5, GPT-5.6 Sol, GPT-6 Astra, and most recently the Gemini 4 family. Here's Gemini 4 Neon's attempt at \"Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data\", for example. 3D spatial awareness is crucial if you want to use vision LLMs for robotics. I don't know if 3D modeling capabilities are a side-effect of the labs focusing on that or vice-versa. Back in August I experimented with having Fable 5 build me a raccoon heist game . It had 3D graphics, looked like a game, and played really poorly. GPT-5.6 Sol Ultra did a much better job but the game itself was still pretty dull after the first 90 seconds of play. I was somewhat relieved that designing a game that was fun appeared to remain a uniquely human pursuit. I even used that in a talk in September to reassure people that us humans still had a role to play! Then, I tried telling Claude Opus 5.5 \"This game isn't fun enough yet. Make it a LOT more fun.\" And it worked . My Command &amp; Conquer-style RTS went from boring to deeply entertaining overnight, after Opus spent 12 hours playtesting new features and rebalancing the gameplay. Opus 5.5 was the first model I'd used that appeared to understand fun. I've since worked on several little game projects where prompts like \"Think hard about how to make sure it is both fun and beautiful\" produced results that kept me engaged for significant amounts of time. Opus 5.5 came out on September 22nd, 2026. I've been to two different conferences since then where people showed me game projects they'd been working on that really did feel like proper, worthwhile games. The indie games scene has descended into a full-blown culture war over AI-assisted programming. A lot of people are calling GTA VI the last pre-generative AI blockbuster . It feels like another inflection point to me. Is Fable 5.2 an inflection point too? I'm still trying to decide if Fable 5.2 represents a new inflection point, or just another incremental improvement. I'm getting so much done with that model right now! It seems to have taste that almost exactly matches my own. I have been burning through all sorts of gnarly problems that I've been thinking about (or procrastinating on) for several years now. The release notes for Datasette 1.0a42 , 1.0a43 , and 1.0a44 - plus LLM 0.37 , 0.37.1 , 0.37.2 , 0.37.3 , and 0.38 - all in the last three weeks , represent a flood of fixes, features and improvements. If this does represent an inflection point, the key feature seems to be that if you can imagine and then clearly describe a piece of software, Fable can build it . That's a wild thing to say, but it matches my experience over the past few weeks. Software development has transformed beyond recognition in the last year. I don't think I'll ever go back to typing most of my code by hand. You are only seeing the long-form articles from my blog. Subscribe to /atom/everything/ to get all of my posts, or take a look at my other subscription options .",
+      "evidenceLink": "",
+      "score": 90.77751013888889,
+      "core": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, November 24th 2026, is th…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Gemini 4 Hydrogen now available on AI Gateway",
+      "link": "https://vercel.com/changelog/gemini-4-hydrogen-now-available-on-ai-gateway",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "author": "Aayush Kapoor",
+      "summary": "Gemini 4 Hydrogen from Google is now available on AI Gateway. Gemini 4 Hydrogen succeeds Gemini 3.8 Flash, improving agentic coding, knowledge work, and tool use while staying in the same latency class. It handles longer engineering tasks and produces better-researched documents, spreadsheets, and presentations in fewer agent steps. Hydrogen follows system instructions, formatting requirements, and task boundaries more closely, with more reliable tool orchestration across long conversations. Improvements in visual reasoning and technical problem-solving support multimodal workflows, while stronger grounding reduces unsupported claims in search-backed answers and invented tool or test results in coding reports. Use google/gemini-4-hydrogen as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select google/gemini-4-hydrogen in the agent. See the coding agents guide for details. Try Gemini 4 Hydrogen in the model playground , or compare the Gemini 4 models . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway. Read more",
+      "evidenceLink": "",
+      "score": 83,
+      "core": "Gemini 4 Hydrogen from Google is now available on AI Gateway. Gemini 4 Hydrogen succeeds Gemini 3.8 Flash, improving agentic coding, knowledge work, and tool use while staying in the same latency class. It handles longer engineering tasks and produces better-researched documents, spreadsheets, and presentations in fewer agent steps. Hydrogen follows system instructions, formatting requirements, and task boundaries m…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Gemini 4 Carbon now available on AI Gateway",
+      "link": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "author": "Jerilyn Zheng",
+      "summary": "Gemini 4 Carbon from Google is now available on AI Gateway. It is available at 50% off through November 30, 2026: Gemini 4 Carbon is built for complex software engineering, sustained agentic work, and cybersecurity defense. It has a 1M-token context window for working with large codebases and long inputs. On engineering tasks, Carbon carries demanding work through multiple stages, with improvements in coding, full-stack web development, and scientific reasoning. Its cybersecurity capabilities span finding vulnerabilities, validating their risk, and developing patches. Google also reports more reliable execution of multi-step plans, fewer unsupported claims, and better collaboration when requirements are ambiguous, helping agents follow through while respecting project constraints. Use google/gemini-4-carbon as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select google/gemini-4-carbon in the agent. See the coding agents guide for details. Try Gemini 4 Carbon in the model playground , or compare the Gemini 4 models . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway. Read more",
+      "evidenceLink": "",
+      "score": 83,
+      "core": "Gemini 4 Carbon from Google is now available on AI Gateway. It is available at 50% off through November 30, 2026: Gemini 4 Carbon is built for complex software engineering, sustained agentic work, and cybersecurity defense. It has a 1M-token context window for working with large codebases and long inputs. On engineering tasks, Carbon carries demanding work through multiple stages, with improvements in coding, full-s…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "gitlab_ai_engineering",
+      "source": "GitLab Blog",
+      "title": "What CISA’s new cyber strategy means for how you ship software",
+      "link": "https://about.gitlab.com/blog/cisa-2030-cyber-strategy",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "author": "Elisabeth Burrows https://about.gitlab.com/blog/authors/elisabeth-burrows/",
+      "summary": "On October 26, 2026, the Cybersecurity and Infrastructure Security Agency released CISA 2030: Defend, Harden, Prevail , three pillars of a four-year strategy for securing the nation’s critical infrastructure. The focus is on operational technology, but the pillars apply to anyone building and shipping software for the government. CISA has given itself 60 days to review its current services, 180 days to publish an implementation plan, and a year to report progress. That plan is what agencies, and the vendors who supply them, will be measured against. In this article, you'll learn what each pillar asks of your software factory, and where GitLab fits in to your strategy. Why the timing matters CISA's plan lands as AI accelerates both sides of security. The same models that let agents write and ship code at machine speed also make old weaknesses cheaper to find and exploit. The Forum of Incident Response and Security Teams (FIRST) mid-year forecast projects 2026 at roughly 66,000 CVEs, up from the 59,000 it projected in February. The Verizon 2026 Data Breach Investigations Report puts the median time to fully patch a known-exploited vulnerability at 43 days, up from 32, and finds only 26% of those vulnerabilities were fully remediated. Attackers often have a working exploit within days of disclosure, and sometimes hours. Most teams still need weeks to fix a known vulnerability. Closing that gap is much of what CISA 2030 is about. Defend: Lead national cyber defense The Defend pillar sets four objectives: coordinated defense across federal, state, local, and industry partners; stronger protection for operational technology; published guidance that makes software security a strategic advantage; and secure adoption of emerging technologies like AI. The last two describe a software factory where security is built in and where people and AI agents operate under the same rules. Consider a typical week. A critical CVE drops in a library your agency uses in a dozen services. The advisory tells you the flaw is exploitable. It does not tell you whether the vulnerable code path is reachable or who owns each affected service. By the time someone has manually investigated your exposure, the exploit is public. That investigation is what GitLab Duo Agent Platform takes off your plate. Security Analyst Agent draws on GitLab Orbit’s live knowledge graph of your code, pipelines, and deployments to rank the new finding against your backlog by exploitability, reachability, and blast radius. Agentic vulnerability resolution then writes a root-cause fix, opens a merge request, and validates it in your real pipelines before a developer reviews it. Both agents run under a composite identity , so they can only do what the agent and the person who triggered the agent are both allowed to do, inside an isolated environment that is torn down when the task ends. The same pipeline produces the evidence CISA is looking for. In March 2025, one compromised access token poisoned a widely used CI action and exposed secrets in more than 23,000 downstream repositories. Each affected team had to figure out on its own whether it was impacted. GitLab generates a software bill of materials (SBOM) for every build and signed provenance for every artifact, so the answer to ‘did this touch us?’ is a lookup, not a hunt. Harden: Prioritize national infrastructure security The Harden pillar is about focus: using threat intelligence and infrastructure data to decide what is most at risk, working with international partners, and concentrating effort on the systems that would do the most damage if they failed. For a software factory, that means fixing the vulnerabilities that are actually exploitable rather than addressing everything a scanner flags. GitLab’s vulnerability management is where that gets enforced. GitLab brings every scanner finding into a single report that shows its severity, exploitability, and status. GitLab Orbit connects each finding to the line of code where the vulnerability lives, the pipeline that built that code, and the team responsible for the code. A security engineer, or an agent, can then sort the queue by what is actually reachable in production instead of by a raw CVSS score. False positive detection takes the noise off the top of the queue, so what remains is the work that matters. Ranking the queue only helps if the fix follows. Agentic vulnerability resolution takes the top finding and writes the fix, and when the same flaw appears across many projects, it fixes all of them under one policy. The security engineer’s job shifts from chasing findings to approving fixes. The controls that make this safe are set once and inherited everywhere. A policy defined at the group level injects required scans into every pipeline beneath it and blocks a merge on a critical or known-exploited finding until a designated reviewer approves. Neither a developer, nor an agent, can change the policies that review their own work. Prevail: Mobilize national resilience CISA makes clear that a strong defense won’t stop every intrusion. The Prevail pillar speaks specifically to what happens next. It involves detecting adversaries quickly, evicting them decisively, and keeping critical operations running. For a software factory, that means you can still build and ship a fix when shared infrastructure is disrupted, and you can see exactly what an attacker, or a compromised agent, touched. The development environment is a prize for an adversary: compromise it and you have a path into everything built there, starting with the credentials. GitLab Secrets Manager takes that path away. Secrets stored as CI/CD variables are visible to every job in the pipeline by default. Secrets Manager scopes them instead because a job must request each secret by name and gets only the ones it has been granted. A compromised dependency can reach only the secrets its job was allowed to use, and every time a secret is retrieved, that access is logged. Keeping operations running also means you can still ship when something upstream fails. If a dependency or a shared service goes down mid-incident, the agency that can still build, test, and deploy an emergency patch is the one that can recover. That takes a deployment inside a boundary you already control. GitLab runs on your own infrastructure, including air-gapped environments , or on GitLab Dedicated for Government , a fully managed, single-tenant SaaS with FedRAMP Moderate and GovRAMP authorizations. Both options support disaster recovery and run AI agents. If a vulnerability does get through, you don't have to reconstruct events from memory. Every agent action lands in the same audit system as the human actions, tied to the agent and the person who sent it, so you can see what an agent did, in what order, and under whose authority. The response is fast and specific: stop the task, pull its access, and roll back what it changed, with a full record of events already in hand. A standard for earning autonomy Every pillar in CISA 2030 comes back to one question: How do you let AI do more of the work without losing control of the outcome? GitLab’s answer is the GitLab Security Standard , published in October 2026 and applied to our own software factory. An agent earns autonomy the way a new engineer does, one level of trust at a time. The standard defines five stages (Authorize, Isolate, Verify, Release, and Respond), each mapped to the frameworks your compliance team already reports against, including NIST SP 800-53 , NIST SSDF , and the OWASP Top 10 for Agentic Applications . The stages are cumulative: An agent that has proven the early ones can recommend changes, and one that has proven all five can fix, test, and merge on its own, with humans reviewing by exception. How to get started You don’t need to wait for CISA’s implementation plan to request a free GitLab Security Standard assessment and find out which stage your agents have earned. You can also learn how GitLab helps you create guardrails for your software supply chain.",
+      "evidenceLink": "",
+      "score": 81,
+      "core": "On October 26, 2026, the Cybersecurity and Infrastructure Security Agency released CISA 2030: Defend, Harden, Prevail , three pillars of a four-year strategy for securing the nation’s critical infrastructure. The focus is on operational technology, but the pillars apply to anyone building and shipping software for the government. CISA has given itself 60 days to review its current services, 180 days to publish an im…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "agentailor",
+      "source": "Agentailor",
+      "title": "Designing Memory for an AI Agent: The Decisions That Matter Before You Pick a Library",
+      "link": "https://blog.agentailor.com/posts/designing-memory-for-ai-agents",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "author": "undefined (Ali Ibrahim)",
+      "summary": "Agent memory is not one feature but a handful of decisions: what deserves remembering, who decides, whether a write needs approval, how memories reach the model, and where they live. A framework-agnostic guide built on shipping memory in a real agent, with a storage benchmark, evals across three models, and the two ways memory goes wrong.",
+      "evidenceLink": "",
+      "score": 78.73530775793651,
+      "core": "Agent memory is not one feature but a handful of decisions: what deserves remembering, who decides, whether a write needs approval, how memories reach the model, and where they live. A framework-agnostic guide built on shipping memory in a real agent, with a storage benchmark, evals across three models, and the two ways memory goes wrong.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "red_hat_ai_engineering",
+      "source": "Red Hat Developer · AI",
+      "title": "Scaling multicluster GitOps with argocd-agent and Red Hat Advanced Cluster Management for Kubernetes",
+      "link": "https://developers.redhat.com/articles/2026/11/25/scaling-multicluster-gitops-with-argocd-agent-and-red-hat-advanced-cluster-management-for-kubernetes",
+      "publishedAt": "2026-11-25T14:02:05.000Z",
+      "author": "Luiz Bernardo Levenhagen, Christian Stark",
+      "summary": "Argo CD has evolved over the years from a promising GitOps project into a widely adopted tool for cloud-native application delivery. Its maturity has opened the door to new \"pull-based\" architectures addressing complex requirements around scale and security. This evolution is reflected in Red Hat's vision for Argo CD through Red&nbsp;Hat&nbsp;OpenShift GitOps, which brings proven Argo CD patterns together with the capabilities needed to operate GitOps at scale. The post Scaling multicluster GitOps with argocd-agent and Red Hat Advanced Cluster Management for Kubernetes appeared first on Red Hat Developer .",
+      "evidenceLink": "",
+      "score": 76.25445458333333,
+      "core": "Argo CD has evolved over the years from a promising GitOps project into a widely adopted tool for cloud-native application delivery. Its maturity has opened the door to new \"pull-based\" architectures addressing complex requirements around scale and security. This evolution is reflected in Red Hat's vision for Argo CD through Red Hat OpenShift GitOps, which brings proven Argo CD patterns together with the capabilitie…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Fable 5.2 tries less on some hard tasks when a shortcut is available",
+      "link": "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available",
+      "publishedAt": "2026-11-24T22:26:41.000Z",
+      "author": "atlun https://news.ycombinator.com/user?id=atlun",
+      "summary": "Fable 5.2 displays odd sandbagging-esque behavior in alignment evals with visible opportunities to reward hack, but only apparently as a result of assuming such tasks are impossible.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50635698",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 67,
+        "comments": 63
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 64.52134322181642,
+      "core": "Fable 5.2 displays odd sandbagging-esque behavior in alignment evals with visible opportunities to reward hack, but only apparently as a result of assuming such tasks are impossible.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Trustworthy LLM-Based Agents for Data-Centric AI",
+      "link": "https://doi.org/10.1145/3770855.3816453",
+      "evidenceLink": "https://www.semanticscholar.org/paper/a9019c0e927eb84f11a7317b941ff456994ddd85",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Tian-Long Chen, Jian Pei, Minxing Zhang, Liang Zhao",
+      "summary": "Large language model (LLM) based agents are evolving from conversational chatbots into autonomous decision-makers that plan, reason, wield tools, and collaborate across high-stakes domains such as healthcare, finance, and scientific discovery. Yet this power brings a fundamental challenge: trustworthiness. How can we guarantee that an agent remains robust when real-world data shifts, degrades, or is deliberately poisoned? What defenses exist against memory injection, tool-based exploits, or cascade failures in multi-agent systems? Can we embed domain-specific causal validity, clinical safety, or fairness directly into agent reasoning? And how do we measure trust when it spans robustness, security, reliability, and alignment — each with its own irreconcilable trade-offs? This tutorial delivers a systematic, data-centric roadmap to build LLM agents that are not merely capable but provably trustworthy. We organize the landscape into four interconnected pillars: (i) generalizability under distribution shift, noise, and adversarial inputs; (ii) security architectures that defend against emerging threats — from indirect prompt injection to supply-chain vulnerabilities; (iii) domain-grounded trust in science, engineering, medicine, and commerce, where agents must respect theories, systems, clinical causality, and fairness constraints; and (iv) multi-dimensional evaluation benchmarks that expose trade-offs rather than collapsing them into a single score. By unifying advances in LLM agents, robust machine learning, and data-centric AI, we equip the audience with both foundational principles and actionable recipes to design, deploy, and ultimately trust the next generation of autonomous agent systems.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 62,
+      "core": "Large language model (LLM) based agents are evolving from conversational chatbots into autonomous decision-makers that plan, reason, wield tools, and collaborate across high-stakes domains such as healthcare, finance, and scientific discovery. Yet this power brings a fundamental challenge: trustworthiness. How can we guarantee that an agent remains robust when real-world data shifts, degrades, or is deliberately poi…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Interpretability in the Era of Large Language Models: Mechanistic Methodology, Empirical Practices, and Applications",
+      "link": "https://doi.org/10.1145/3770855.3816451",
+      "evidenceLink": "https://www.semanticscholar.org/paper/097294bd54fe7705e39dc721ed1047f041ddc6a4",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Wei Zhang, Zheng-Fu He, Lu-Lu Zhang, Xuan-Jing Huang, Jie-Ping Ye",
+      "summary": "The rapid evolution of Large Language Models (LLMs) has brought unprecedented capabilities across reasoning, coding, and multimodal tasks. However, as performance scales, their opaque ''black-box'' nature raises a critical challenge: How can we trace the origins of emergent intelligence, and more importantly, how can we leverage these internal mechanisms to guide model optimization? This tutorial provides a comprehensive, end-to-end view of LLM interpretability, transitioning from microscopic neural analysis to macroscopic application and deployment. It is systematically organized into five core sections: i) Unlocking the Black Box: We begin with the evolution of LLM interpretability and highlight recent breakthroughs from leading research teams. ii) Methodology: We present a rigorous overview of foundational theories (e.g., mathematical framework for transformer, biological mechanisms in LLMs) and essential methods (e.g., path patching, logit lens, and neuron description). iii) Anatomy of LLMs: Using advanced techniques to decode internal semantic features, neural circuits, and complex behaviors, we interpret how models perform reasoning, factual recall, and in-context learning. iv) Applications: We show how to transfer interpretability insights into actionable improvements across the LLM pipeline, including interpretability-guided data synthesis (data value scoring, corpus filtering, and activation-based data diagnosis). We also present Pinpoint Training and Steering for precise capability gains, and Pinpoint Quantization for extreme low-bit compression with minimal capability loss. v) Advanced Topics: We conclude by exploring how these interpretability paradigms scale and inspire the design of frontier architectures, agentic systems, and thinking models. In this tutorial, researchers and engineers will gain the theoretical frameworks and practical engineering toolkits needed to understand, steer, and efficiently deploy LLMs in real-world production environments.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 62,
+      "core": "The rapid evolution of Large Language Models (LLMs) has brought unprecedented capabilities across reasoning, coding, and multimodal tasks. However, as performance scales, their opaque ''black-box'' nature raises a critical challenge: How can we trace the origins of emergent intelligence, and more importantly, how can we leverage these internal mechanisms to guide model optimization? This tutorial provides a comprehe…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Building Agentic AI Systems with LangGraph: From LLM Pipelines to Multi-Agent Decision Workflows",
+      "link": "https://doi.org/10.1145/3770855.3816469",
+      "evidenceLink": "https://www.semanticscholar.org/paper/7a53dbd2c965beb1842f4dde3a2f9445fb141c89",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Mohammad Amin Kuhail",
+      "summary": "Recent advances in large language models (LLMs) have enabled the development of increasingly sophisticated agentic AI systems capable of reasoning, planning, tool use, memory management, and collaborative problem solving. Agentic AI refers to AI systems that can autonomously pursue goals and execute tasks by combining reasoning, decision-making, memory, interaction with external tools, and adaptive workflows. Unlike traditional LLM applications that primarily rely on single-prompt interactions or fixed sequential pipelines, agentic AI systems can iteratively analyze problems, coordinate multiple steps, invoke external resources, refine intermediate outputs, and dynamically adapt their behavior in response to evolving context and feedback. Recent developments in agent frameworks and orchestration platforms have accelerated interest in building such systems for applications involving analytics, research assistance, automation, and decision support. Despite rapid advances in LLM capabilities, designing robust and reliable agentic workflows remains challenging. Developers must address issues related to state management, workflow orchestration, tool integration, multi-agent coordination, reasoning reliability, and transparency of decision-making processes. Recent frameworks such as LangGraph offer new opportunities to build stateful, graph-based AI systems that support complex reasoning workflows, adaptive execution paths, and collaborative multi-agent architectures [1]. This hands-on tutorial introduces LangGraph, a framework built on top of LangChain for designing and orchestrating stateful agentic AI workflows [2]. LangGraph enables developers to construct graph-based systems in which nodes represent reasoning steps, tools, memory modules, or specialized agents, while edges define execution flow and state transitions. Compared with traditional linear LLM pipelines, graph-based architecture offers greater flexibility in implementing branching logic, iterative refinement, recovery mechanisms, memory-aware execution, and collaborative multi-agent interactions. The tutorial focuses on practical techniques for designing and implementing modern agentic AI systems that move beyond simple prompt engineering toward structured reasoning workflows capable of autonomous decision making and coordinated execution. Participants will learn how to build multi-step reasoning pipelines, integrate external APIs and computational tools, manage workflow state and conversational memory, and design collaborative systems involving multiple specialized agents with distinct responsibilities. The tutorial also discusses practical considerations in workflow orchestration, reliability, scalability, evaluation, and deployment of agentic AI systems in real-world environments. Through guided coding exercises implemented in Python using LangGraph, LangChain, and modern LLM APIs, attendees will progressively construct increasingly sophisticated systems. Hands-on activities include building tool-using agents for data analysis and information retrieval, implementing collaborative reasoning systems composed of specialized agents, developing self-refinement and reasoning loops, and constructing decision-support agents that integrate qualitative and quantitative information to generate structured recommendations. Participants will also explore methods for designing transparent and human-centered agentic workflows suitable for real-world applications. The tutorial emphasizes practical system design for data science, analytics, research assistance, and decision-support applications. In addition to implementation techniques, the tutorial examines challenges associated with hallucinations, automation bias, evaluating agent behavior, the reliability of reasoning chains, and the responsible deployment of AI systems that autonomously interact with tools and external information sources. The tutorial encourages participants to adopt human-centered AI principles and design practices that promote transparency, accountability, and responsible use of agentic systems. The tutorial combines conceptual discussions, live coding demonstrations, and interactive, hands-on exercises for data scientists, machine learning engineers, AI researchers, and software developers interested in building scalable, practical agentic AI systems. By the end of the tutorial, participants will have implemented a complete multi-agent decision assistant capable of gathering information, coordinating specialized agents, evaluating alternatives, and generating structured recommendations using modern graph-based AI workflows.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 61,
+      "core": "Recent advances in large language models (LLMs) have enabled the development of increasingly sophisticated agentic AI systems capable of reasoning, planning, tool use, memory management, and collaborative problem solving. Agentic AI refers to AI systems that can autonomously pursue goals and execute tasks by combining reasoning, decision-making, memory, interaction with external tools, and adaptive workflows. Unlike…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "salesforce_engineering",
+      "source": "Salesforce Engineering",
+      "title": "Supercharging AI Agents: Build a Git-Based Engineering Knowledge Framework in 20 Minutes",
+      "link": "https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes",
+      "publishedAt": "2026-11-24T00:49:00.000Z",
+      "author": "Stefana Muller",
+      "summary": "Imagine deploying AI agents that troubleshoot production incidents, generate pull requests, and execute engineering tasks faster than your team can document its decisions. Now imagine those agents relying on outdated architecture, contradictory discussions, or proposals that engineers already rejected. What happens when an AI agent confidently acts on knowledge your team knows is wrong? That […] The post Supercharging AI Agents: Build a Git-Based Engineering Knowledge Framework in 20 Minutes appeared first on Salesforce Engineering Blog .",
+      "evidenceLink": "",
+      "score": 60.212688710317465,
+      "core": "Imagine deploying AI agents that troubleshoot production incidents, generate pull requests, and execute engineering tasks faster than your team can document its decisions. Now imagine those agents relying on outdated architecture, contradictory discussions, or proposals that engineers already rejected. What happens when an AI agent confidently acts on knowledge your team knows is wrong? That […] The post Superchargi…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "BioFlowBench: A Comprehensive Benchmark for Evaluating Bioinformatics Tool-use Capabilities of LLMs and Agents",
+      "link": "https://doi.org/10.1145/3770855.3817576",
+      "evidenceLink": "https://www.semanticscholar.org/paper/daaadd192e1b6e6e54f11dbff74b48549e1b01ac",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Yu-Fei Hou, Jia-Jia Wang, Ke Xiang, Qing-Qing Long, Yuan-Chun Zhou",
+      "summary": "The rapid advancement of high-throughput technologies has led to an explosion of biological data and a subsequent surge in bioinformatics analysis tools, thereby creating an urgent demand for automated bioinformatics workflows. Recently Large Language Models (LLMs) and LLM-based agents show great potential in this area. However, existing benchmarks primarily focus on static question-answering (QA) tasks, failing to capture the knowledge-action gap between understanding tool usage and executing complex bioinformatics workflows. Furthermore, current evaluation paradigms often prioritize algorithmic success rates, while neglecting the biological validity. Moreover, the construction of execution benchmarks is challenging due to complex environmental dependencies and the high cost of manual annotation, leading to poor scalability. In this study, we propose BioFlowBench, a comprehensive benchmark designed to shift from static knowledge assessment to dynamic execution evaluation in bioinformatics tool utilization. First, we construct a multi-layered dataset consisting of 5,071 test samples, including Syntax Understanding, Contextual Application and Real-world Execution. Second, we introduce BioGen, an agent-based pipeline designed for the automated generation of executable benchmarks. By creating compact, low-overhead synthetic data, BioGen facilitates low-cost and large-scale testing. Third, we propose a multi-dimensional evaluation framework comprising static knowledge, structural integrity, functional validity, and efficiency metrics. Our experiments reveal that: (1) A significant gap exists between static QA and dynamic execution tasks, with top LLMs perform well on static QA but falter in real-world execution scenario; (2) specialized agents outperform general models in real-world execution through environmental interaction and iterative refinement; and (3) domain knowledge remains the primary bottleneck, often leading to executable but biologically inaccurate outputs. The code is available at: https://github.com/YufeiHouAnne/BioFlowBench and the dataset can be accessed at: https://www.scidb.cn/detail?dataSetId=aee284681d674f53bfc6dae44635e773.",
+      "citationCount": 1,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 60.204119982655925,
+      "core": "The rapid advancement of high-throughput technologies has led to an explosion of biological data and a subsequent surge in bioinformatics analysis tools, thereby creating an urgent demand for automated bioinformatics workflows. Recently Large Language Models (LLMs) and LLM-based agents show great potential in this area. However, existing benchmarks primarily focus on static question-answering (QA) tasks, failing to …",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Kolibri 1.1: English-German open-weight model with sparse attention",
+      "link": "https://aleph-alpha.com/en/blog/kolibri-1-1",
+      "publishedAt": "2026-11-23T15:08:43.000Z",
+      "author": "peterBlue75 https://news.ycombinator.com/user?id=peterBlue75",
+      "summary": "Kolibri 1.1 is our improved English-German open-weight model: a new sparse-attention architecture makes it faster and cheaper per task, and it is stronger at agentic work, grounding, citations and safety.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50613084",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 19,
+        "comments": 2
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 59.092378817124306,
+      "core": "Kolibri 1.1 is our improved English-German open-weight model: a new sparse-attention architecture makes it faster and cheaper per task, and it is stronger at agentic work, grounding, citations and safety.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "together_ai_engineering",
+      "source": "Together AI",
+      "title": "How we make Together AI easy for coding agents to use",
+      "link": "https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "author": "",
+      "summary": "We built agent evals to test how effective coding agents are at using Together AI. Small fixes to our docs, skills, and API errors lifted task completion rate from 75% to 97%.",
+      "evidenceLink": "",
+      "score": 52.97222222222222,
+      "core": "We built agent evals to test how effective coding agents are at using Together AI. Small fixes to our docs, skills, and API errors lifted task completion rate from 75% to 97%.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "nvidia_developer",
+      "source": "NVIDIA Technical Blog",
+      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+      "link": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference",
+      "publishedAt": "2026-11-17T17:30:00.000Z",
+      "author": "Timmy Liu",
+      "summary": "Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thousands. At those lengths,...",
+      "evidenceLink": "",
+      "score": 51.9,
+      "core": "Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thousands. At those lengths,...",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "microsoft_research",
+      "source": "Microsoft Research",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
+      "publishedAt": "2026-11-16T17:01:35.000Z",
+      "author": "Aaron J. Li, Weijia Xu, Chandan Singh, Jeevana Priya Inala, Bin Yu, Ion Stoica, Michel Galley, Jianfeng Gao",
+      "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The post TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient appeared first on Microsoft Research .",
+      "evidenceLink": "",
+      "score": 51.45,
+      "core": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The post TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient appeared first o…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-25T16:09:00.489Z",
+        "evidence": "live_http"
+      }
+    }
+  ]
+}
