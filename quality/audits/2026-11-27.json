@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-27",
+  "generatedAt": "2026-11-26T16:00:20.709Z",
+  "reportPath": "reports/2026-11-27-0000-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 60,
+    "top20Sources": [
+      "Product Hunt",
+      "HN Algolia"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 33,
+      "keptCount": 20,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-11-25；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 33 条，AI 相关候选 20 条；实际 fallback：hunted_space。；历史去重移除 1 条已报道或已处理日榜 Product Hunt 信号，最终发布 19 条。"
+    },
+    "yc_launch": {
+      "status": "empty",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "YC Launch 本窗口无候选或来源为空。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 21,
+      "keptCount": 11,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 12,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 15,
+      "keptCount": 15,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 15,
+      "keptCount": 15,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Notely",
+      "productKey": "https://www.producthunt.com/products/notely-8",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Notely 把 BYOK 模型能力与 SQLite 本地存储放进类 Notion 笔记体验，值得看隐私控制能否成为知识工具的采用理由。"
+    },
+    {
+      "rank": 2,
+      "product": "Statefold",
+      "productKey": "https://www.producthunt.com/products/statefold-2",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Statefold 主打离开电脑后仍持续运行的编码 agent，关键是它如何处理长任务状态、失败恢复与回到人工协作的交接。"
+    },
+    {
+      "rank": 3,
+      "product": "AI agents explore your mobile app, then their paths replay as tests",
+      "productKey": "https://github.com/pierridotite/mobile-agent-testers",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它让 agent 自主探索移动应用，再把路径固化为可重放测试，产品价值在于把开放式发现转成可重复的 QA 资产。"
+    },
+    {
+      "rank": 4,
+      "product": "Game DNA – 101 game features for coding agents, tested on unseen games",
+      "productKey": "https://game-dna.pages.dev/site/preview",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Game DNA 把 101 种游戏特征整理为可供编码 agent 使用、并在未见游戏上测试的能力集，值得看结构化规格能否提升跨项目复用。"
+    },
+    {
+      "rank": 5,
+      "product": "PeerBand",
+      "productKey": "https://www.producthunt.com/products/peerband",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "PeerBand 试图把分散运行的编码 agent 变成可远程触达的统一入口，重点是跨设备控制是否足够可靠且不牺牲权限边界。"
+    },
+    {
+      "rank": 6,
+      "product": "Snag by Parallel",
+      "productKey": "https://www.producthunt.com/products/snag",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Snag 把商品优惠搜索交给 agent，值得观察它能否用价格、库存和可信商家证据降低比价成本，而不是只返回导购列表。"
+    },
+    {
+      "rank": 7,
+      "product": "Talira – Search engine for software, built for AI agents",
+      "productKey": "https://talira.ai",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Talira 面向 agent 建软件搜索引擎，产品判断点是搜索结果能否提供足够结构化的能力、许可和集成信息供自动决策。"
+    },
+    {
+      "rank": 8,
+      "product": "Tendeck",
+      "productKey": "https://www.producthunt.com/products/tendeck",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Tendeck 把 Claude Code 与 Codex 任务汇总到一块 Mac 看板，值得看多 agent 并行时的状态可见性和人工接管是否真能减少切换成本。"
+    },
+    {
+      "rank": 9,
+      "product": "Continual-ARC",
+      "productKey": "https://www.producthunt.com/products/unify-5",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Continual-ARC 直接挑战 agent 不从经验学习的问题，判断重点是经验如何被验证、写回并避免把偶然错误固化。"
+    },
+    {
+      "rank": 10,
+      "product": "Draftmux – Polish the text your coding agent writes before it goes out",
+      "productKey": "https://draftmux.raine.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Draftmux 在编码 agent 输出对外发送前增加文字润色层，值得看它能否把机器生成内容的语气与风险控制做成可配置关卡。"
+    },
+    {
+      "rank": 11,
+      "product": "VibeCode.surf",
+      "productKey": "https://www.producthunt.com/products/vibecode-surf",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "VibeCode.surf 把构建、运行和测试都纳入 agent 编辑器闭环，核心看运行反馈能否真正驱动下一轮修改，而非停留在代码补全。"
+    },
+    {
+      "rank": 12,
+      "product": "Evalkit for Improving Your Agents",
+      "productKey": "https://inferedge-ai.github.io/evalkit",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Evalkit 把 agent 改进落到可执行评测工具上，价值取决于它能否覆盖真实任务失败并把评测结果转成可行动的迭代线索。"
+    },
+    {
+      "rank": 13,
+      "product": "Truce – a neutral mediator AI agents can call when they disagree",
+      "productKey": "https://trucehq.com/agents",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Truce 为意见冲突的多个 agent 提供中立仲裁接口，值得关注它怎样给出可追溯裁决，避免只是再加一个模型投票。"
+    },
+    {
+      "rank": 14,
+      "product": "HeyCube – The personalized feed for your always-on AI agents",
+      "productKey": "https://inxpanse.com/heycube",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "HeyCube 给常驻 agent 提供个性化信息流，关键是偏好更新、信息新鲜度与噪音控制能否支撑持续自动执行。"
+    },
+    {
+      "rank": 15,
+      "product": "MemoryWorks",
+      "productKey": "https://www.producthunt.com/products/memoryworks",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "MemoryWorks 把公司知识同时服务员工与 agent，值得看权限、版本和引用溯源能否让同一份记忆安全进入人机协作。"
+    },
+    {
+      "rank": 16,
+      "product": "MyClaw 3.0",
+      "productKey": "https://www.producthunt.com/products/myclaw-3-0",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "MyClaw 3.0 用共享记忆组织常驻 AI 团队，产品深度取决于角色分工、冲突处理和记忆污染是否有明确治理机制。"
+    },
+    {
+      "rank": 17,
+      "product": "OpenEight",
+      "productKey": "https://www.producthunt.com/products/openeight",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "OpenEight 把确定性控制置于 agent 之上，值得看它如何定义可验证状态和失败边界，把概率模型接入稳定业务流程。"
+    },
+    {
+      "rank": 18,
+      "product": "3way.Social MCP",
+      "productKey": "https://www.producthunt.com/products/3way-social",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "3way.Social MCP 让 AI 寻找链接合作方、由人批准交易，值得看这种“自动发现 + 人工成交”边界能否兼顾规模与品牌风险。"
+    },
+    {
+      "rank": 19,
+      "product": "CodeRabbit Verify",
+      "productKey": "https://www.producthunt.com/products/coderabbit",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "CodeRabbit Verify 把每个 PR 的代码审查延伸到运行中应用测试，值得看它能否用可复现证据发现仅靠 diff 看不到的回归。"
+    },
+    {
+      "rank": 20,
+      "product": "Airbot",
+      "productKey": "https://www.producthunt.com/products/airbots",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Airbot 用主动短信而非等待提问来扮演幕僚，关键在于它能否准确选择打扰时机，并让用户理解触发依据。"
+    }
+  ]
+}
