@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-27T16:05:55.842Z",
+  "reportPath": "reports/2026-11-28-0005-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 62,
+    "top20Sources": [
+      "Product Hunt",
+      "HN Algolia"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 38,
+      "keptCount": 21,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-11-26；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 38 条，AI 相关候选 21 条；实际 fallback：hunted_space。；历史去重移除 2 条已报道或已处理日榜 Product Hunt 信号，最终发布 19 条。"
+    },
+    "yc_launch": {
+      "status": "empty",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "YC Launch 本窗口无候选或来源为空。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 22,
+      "keptCount": 10,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 5,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 14,
+      "keptCount": 14,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 19,
+      "keptCount": 19,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Chunkify",
+      "productKey": "https://www.producthunt.com/products/chunkify",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把视频流直接定义成开发者和 Agent 可调用的 API，值得看实时视频能力能否从播放器基础设施变成 Agent 的感知输入。"
+    },
+    {
+      "rank": 2,
+      "product": "DeskFleet",
+      "productKey": "https://www.producthunt.com/products/deskfleet",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它尝试把团队分散的机器变成可并行运行编码 Agent 的共享执行池，关键价值在任务调度、权限隔离和机器利用率。"
+    },
+    {
+      "rank": 3,
+      "product": "QA.tech MCP",
+      "productKey": "https://www.producthunt.com/products/qa-tech",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把 QA Agent 接到 IDE 的每次改动之后，值得观察验证环节能否从提交后的流水线前移到开发者当下的编码反馈。"
+    },
+    {
+      "rank": 4,
+      "product": "Pax by Pydantic",
+      "productKey": "https://www.producthunt.com/products/pydantic",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "“连编码本身也可插件化”的定位把 Agent 拆成可替换能力层，值得看这种架构是否让团队更容易控制工具链和执行边界。"
+    },
+    {
+      "rank": 5,
+      "product": "AgentDE",
+      "productKey": "https://www.producthunt.com/products/agentde",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把多个编码 Agent 收进一个原生 Mac 窗口，产品判断点是能否降低多会话切换、状态追踪和人工接管成本。"
+    },
+    {
+      "rank": 6,
+      "product": "WhipDesk",
+      "productKey": "https://www.producthunt.com/products/whipdesk",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "从手机远程控制编码 Agent，瞄准的是离开电脑后的审批与干预场景；值得看移动入口是否真的能形成短而高频的控制闭环。"
+    },
+    {
+      "rank": 7,
+      "product": "Bifura",
+      "productKey": "https://www.producthunt.com/products/bifura",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它让团队从 Agent 视角检查网站，值得看机器可读性是否会像 SEO 一样变成新的站点诊断与优化需求。"
+    },
+    {
+      "rank": 8,
+      "product": "ExtraOrbital",
+      "productKey": "https://www.producthunt.com/products/extraorbital-deleted-1365752",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它为 Agent 打开数据库、对象存储和密钥的统一访问入口，价值取决于能否同时解决权限最小化、审计和跨系统数据调用。"
+    },
+    {
+      "rank": 9,
+      "product": "Hub",
+      "productKey": "https://www.producthunt.com/products/hub-20",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "同时管理大量 Claude Code 或 Codex 会话直指 Agent 规模化后的编排问题，值得观察它如何呈现队列、进度、失败和人工接管。"
+    },
+    {
+      "rank": 10,
+      "product": "Claude-Mem Cloud Sync",
+      "productKey": "https://www.producthunt.com/products/claude-mem",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把 Agent 记忆同步到不同设备，值得看跨端连续性是否足以抵消云同步带来的隐私、权限和冲突处理成本。"
+    },
+    {
+      "rank": 11,
+      "product": "Superframes",
+      "productKey": "https://www.producthunt.com/products/superframes-ai-video-editor",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它用“AI 导演”承接整段视频剪辑，而不是单点生成素材；关键在于自然语言 brief 能否稳定转成可回改的完整剪辑决策。"
+    },
+    {
+      "rank": 12,
+      "product": "Bloque – Hosted MCP gateway for teams without an IT department",
+      "productKey": "https://bloque.run",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把托管 MCP 网关卖给没有 IT 团队的组织，值得看连接器部署、凭证托管和访问控制能否被压缩成小团队可接受的服务。"
+    },
+    {
+      "rank": 13,
+      "product": "AgentDesign – Make your coding agent draw each screen before it codes",
+      "productKey": "https://getagentdesign.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它要求编码 Agent 先画出每个屏幕再写代码，把视觉确认设为开发前置门禁；这对减少错误实现和缩短设计反馈回路很有启发。"
+    },
+    {
+      "rank": 14,
+      "product": "AI agents can now call you",
+      "productKey": "https://onair.io/blog/agents-can-call",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "让 Agent 主动打电话扩展了纯文本工具调用的边界，值得看呼叫触发、身份说明、失败转人工和结果回传是否形成完整闭环。"
+    },
+    {
+      "rank": 15,
+      "product": "Monton",
+      "productKey": "https://www.producthunt.com/products/monton",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把代理机构的重复事务交给 Agent，产品深度取决于是否围绕明确交付物编排，而不只是泛化的“替你忙”。"
+    },
+    {
+      "rank": 16,
+      "product": "Antipode",
+      "productKey": "https://www.producthunt.com/products/antipode",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "共享闲置 Claude Code 额度是在计算资源和账号权益之间做调度，值得看合规边界、隔离机制与供需稳定性是否支撑真实使用。"
+    },
+    {
+      "rank": 17,
+      "product": "NEXUS",
+      "productKey": "https://www.producthunt.com/products/nexus-42",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "本地映射代码库并只允许 AI 修改获批范围，把“先授权再执行”做成产品约束，适合观察可控 Agent 如何减少越界改动。"
+    },
+    {
+      "rank": 18,
+      "product": "Ottante",
+      "productKey": "https://www.producthunt.com/products/ottante",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它在 Mac 本地检查 Agent 已完成的工作，把验证从云端监控拉回个人设备；关键看检查标准是否可解释且能覆盖真实任务结果。"
+    },
+    {
+      "rank": 19,
+      "product": "Flurra",
+      "productKey": "https://www.producthunt.com/products/flurra",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它允许用 Claude 或 ChatGPT 直接编辑视频，值得看通用对话模型能否生成足够精确、可预览和可撤销的剪辑操作。"
+    },
+    {
+      "rank": 20,
+      "product": "Remora",
+      "productKey": "https://www.producthunt.com/products/remora-6",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "长期记忆层是 Agent 的高频基础诉求，但描述尚未说明检索质量、隔离和遗忘机制；目前更适合作为赛道信号而非强产品结论。"
+    }
+  ]
+}
