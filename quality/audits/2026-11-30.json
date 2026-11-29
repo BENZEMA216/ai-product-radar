@@ -1,0 +1,259 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T16:00:30.417Z",
+  "reportPath": "reports/2026-11-30-0000-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 42,
+    "top20Sources": [
+      "HN Algolia",
+      "Product Hunt"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 20,
+      "keptCount": 8,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-11-28；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 20 条，AI 相关候选 8 条；实际 fallback：hunted_space。；历史去重后最终发布 8 条 Product Hunt 信号。"
+    },
+    "yc_launch": {
+      "status": "empty",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "YC Launch 本窗口无候选或来源为空。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 19,
+      "keptCount": 10,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "empty",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 13,
+      "keptCount": 13,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 11,
+      "keptCount": 11,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Dnote – a shared memory between you and coding agents",
+      "productKey": "https://github.com/dnote/dnote",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Dnote 把人和编码 agent 的共享记忆做成独立层，值得看它能否减少跨会话重复交代，而不只是再造一份项目笔记。"
+    },
+    {
+      "rank": 2,
+      "product": "Preflight CLI – a localscanner for AI coding agent skills",
+      "productKey": "https://deepwissen.com/articles/why-i-built-preflight",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Preflight 把 agent skill 的本地扫描前置到使用环节，产品判断点是它能否把技能供应链风险转成开发者可执行的检查结果。"
+    },
+    {
+      "rank": 3,
+      "product": "OpenCrawl",
+      "productKey": "https://www.producthunt.com/products/opencrawl",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "OpenCrawl 用“多人协作”来组织多个编码 agent，值得观察共享上下文、任务冲突和协作可见性是否比单 agent 编排更清楚。"
+    },
+    {
+      "rank": 4,
+      "product": "Dash, a desktop canvas where coding agents work beside your running app",
+      "productKey": "https://dashcanvas.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Dash 让编码 agent 与正在运行的应用并排工作，值得看可视画布能否缩短“改代码—看效果—继续指令”的反馈回路。"
+    },
+    {
+      "rank": 5,
+      "product": "Canopy – an open canvas for coding agents",
+      "productKey": "https://krishnapthm.github.io/canopy",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Canopy 同样押注开放画布作为编码 agent 的工作台，适合与 Dash 对照其交互自由度、任务组织方式和实际完成度。"
+    },
+    {
+      "rank": 6,
+      "product": "GrayPass",
+      "productKey": "https://www.producthunt.com/products/graypass",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "GrayPass 把敏感操作前的控制者核验设为 agent 安全关口，值得看它如何区分本人、代理与被劫持会话，并控制额外摩擦。"
+    },
+    {
+      "rank": 7,
+      "product": "airoom",
+      "productKey": "https://www.producthunt.com/products/airoom",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "airoom 为多个 Claude Code agent 提供开源控制室，判断重点是并行任务状态、干预入口和失败恢复能否真正降低管理成本。"
+    },
+    {
+      "rank": 8,
+      "product": "AgentWitch – lessons that survive the next coding-agent session",
+      "productKey": "https://www.agentwitch.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "AgentWitch 试图让一次编码会话学到的经验延续到下一次，值得验证这些“教训”是否可审计、可迁移且不会累积过时规则。"
+    },
+    {
+      "rank": 9,
+      "product": "Cognition SWE-2.1",
+      "productKey": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Cognition SWE-2.1 同时强调长任务能力与 10 倍更快模式，产品上值得关注速度切换是否对应清晰的质量、等待时间与成本选择。"
+    },
+    {
+      "rank": 10,
+      "product": "Tallhorn",
+      "productKey": "https://www.producthunt.com/products/tallhorn",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Tallhorn 把“写入前询问”嵌入 MongoDB 客户端，值得看数据库 agent 的审批边界能否既阻止误写，又不打断日常查询流程。"
+    },
+    {
+      "rank": 11,
+      "product": "Stacktrace",
+      "productKey": "https://www.producthunt.com/products/stacktrace",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Stacktrace 将实时纠偏与 guardrail 放在 agent 执行过程中，关键是干预是否足够及时、可解释，并能留下可复盘的控制记录。"
+    },
+    {
+      "rank": 12,
+      "product": "gutcheck",
+      "productKey": "https://www.producthunt.com/products/gutcheck-2",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "gutcheck 在 Claude Code 内把直觉与互联网证据对照，值得看它能否把临时查证变成可追溯步骤，而非给既有判断寻找佐证。"
+    },
+    {
+      "rank": 13,
+      "product": "Microsoft-Decision-1.1",
+      "productKey": "https://www.producthunt.com/products/microsoft-decision-1-1",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Microsoft-Decision-1.1 以“校准、快两倍、正式可用”定义决策模型，值得观察校准能力能否转成业务可设置的置信度和人工接管机制。"
+    },
+    {
+      "rank": 14,
+      "product": "Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
+      "productKey": "https://arachnode-gateway.onrender.com/challenge",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "这是无需注册的 agent 攻防挑战，可用于观察 guardrail 的可理解性，但更接近一次性安全演示，产品持续使用价值仍需证据。"
+    },
+    {
+      "rank": 15,
+      "product": "Appstore for your AI (that also checks for malware)",
+      "productKey": "https://calyban.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Calyban 把 AI 扩展分发与恶意软件检查放在同一商店入口，值得看“可发现性 + 安全审查”能否成为 agent 生态的信任基础。"
+    },
+    {
+      "rank": 16,
+      "product": "We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "productKey": "https://lmwarden.com/leanprompt/audits",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "这条以 32 个开源应用审计结果切入 LLM 成本浪费，能提示成本治理需求，但证据呈现为审计内容而非明确的新产品发布。"
+    },
+    {
+      "rank": 17,
+      "product": "Sci-Fi Writers' Map",
+      "productKey": "https://claude.ai/artifact/6qpxk8yc42vbzlykhclzh7",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "这张科幻作家地图展示 Claude Artifact 可直接承载轻交互作品，但标题未给出长期工作流或明确产品边界，应作为薄 demo 看待。"
+    }
+  ]
+}

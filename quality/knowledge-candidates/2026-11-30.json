@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-11-29T16:09:38.325Z",
+  "date": "2026-11-30",
+  "items": [
+    {
+      "kind": "blog",
+      "sourceId": "simon_willison",
+      "source": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "author": "",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. You are only seeing the long-form articles from my blog. Subscribe to /atom/everything/ to get all of my posts, or take a look at my other subscription options .",
+      "evidenceLink": "",
+      "score": 89.400033234127,
+      "core": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these imag…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Workflow is 10x faster, again",
+      "link": "https://vercel.com/changelog/workflows-speculative-execution",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "author": "Peter Wielander",
+      "summary": "Workflow SDK 5.8 runs workflows on a new execution engine, rebuilt for performance. Step-to-step latency is 12x lower, and large fan-outs, like running 256 steps in parallel, use 14x less function time outside your step code. This directly improves turn times for durable AI agents , among many other improvements. To get the new engine, upgrade to workflow@5.8.0 or later. New runs will use the new engine by default, and runs already started on an older version will safely keep running on that version. Make sure your steps are idempotent where possible to get the most out of this upgrade. Drastically reduced overhead In our benchmarks comparing 5.2.0 to 5.8.0 , p75 step-to-step overhead fell from 85 ms to 7 ms. The median run, including 102 seconds of step work, finished in 111 seconds instead of 3.0 minutes. Running 256 parallel steps in a fan-out added 5.5× less overhead, 2.5 seconds instead of 13.5 seconds, and the median run spent 14× less time in functions beyond the steps' own work, 105 seconds instead of 1,446. A five-turn agent loop that streams its tokens through durable streams and calls tools added 0.9 seconds of overhead instead of 3.0 seconds, 3.3× less. Consult the benchmarks page for how we measure these numbers. Resuming after 1 second idle time went from 425 ms to 184 ms, 2.3× faster. Resumptions more than 5 seconds out might see slightly larger overhead. You can choose to keep functions warm for longer to optimize time-to-resume at the cost of additional compute time. Speculative execution for retryable steps Many of the above benefits rely on speculative execution of Steps. Only Steps that are idempotent can be run in this way. A step that passes its stepId as an idempotency key , like the Stripe charge below, is already safe and needs no changes. If your step is sensitive and can't be retried, mark it with maxRetries = 0 to opt out and ensure it still runs at most once. You should already be making Steps idempotent wherever possible, or flag them with maxRetries = 0 , to ensure Workflow SDK doesn't re-run your Steps when it's not safe to do so. Get started Upgrade to workflow@5.8.0 . To keep creating runs on the previous engine after upgrading, set WORKFLOW_SPEC_VERSION=8 . If you're on 4.x, start with the upgrade guide , since v5 is a major release. Using a third-party World? All Worlds maintained by Vercel already support the new engine. A third-party World needs to support World spec version 9 before upgrading gives you any of these improvements. Until it does, new runs keep using the previous engine. Read more",
+      "evidenceLink": "",
+      "score": 71.98852529761905,
+      "core": "Workflow SDK 5.8 runs workflows on a new execution engine, rebuilt for performance. Step-to-step latency is 12x lower, and large fan-outs, like running 256 steps in parallel, use 14x less function time outside your step code. This directly improves turn times for durable AI agents , among many other improvements. To get the new engine, upgrade to workflow@5.8.0 or later. New runs will use the new engine by default, …",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
+      "link": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "author": "Rob Yavitch Sr. Software Engineering Manager, AlloyDB Omni",
+      "summary": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni , Google’s 100% PostgreSQL-compatible database that runs anywhere, now integrates with locally hosted large language models (LLMs). With AlloyDB Omni, you can build agentic experiences on your own infrastructure and on your own terms. Whether it’s in the cloud, in your datacenter, or even on your laptop, you can have data plus AI anywhere. Built-in AI for your local environment AlloyDB Omni is a downloadable, run-anywhere edition of AlloyDB that easily deploys to your own infrastructure, including on-premises. AlloyDB Omni packs powerful, built-in AI, including the same ScaNN indexing technology powering Google Search. When you pair AlloyDB Omni with a model, you can store vector embeddings at scale; search them semantically; and even query the database using natural language. You can use virtually any model you like, whether that’s a frontier Cloud-hosted model like Gemini or a local model. And with locally hosted models you maintain complete control over your data environment. Connecting to Gemma 4, Qwen3.8, and other local models You can now connect AlloyDB Omni to local models like Gemma 4 and Qwen3.8 . No matter which model you choose, the architecture remains the same. AlloyDB Omni calls a local model server directly from SQL — keeping prompts, data, and responses inside your environment. This setup enables entirely new use cases for environments that were previously blocked from adopting agentic capabilities. If you operate an air-gapped network or have data locality requirements, you can still build intelligent applications. You can analyze local logs, generate summaries of proprietary internal documents, and power localized chatbots—all while maintaining strict data governance. Keep data on-premises: Because the database and the model sit in the same local environment, your data never crosses the public internet. Reduce latency: Processing inference requests locally minimizes network transit time. Query directly via SQL: Your standard database queries can invoke machine learning functions that process data locally. Like this: code_block &#x27;gemma4_llm&#x27;) AS summary\\r\\nFROM customer_feedback;\\r\\n\\r\\n customer_name | summary \\r\\n---------------+-----------------------------------------------------------------------\\r\\n Alice | The customer demands a refund for a double charge or they will cancel\\r\\n Bob | The user likes the product but requests dark mode support.\"), (&#x27;language&#x27;, &#x27;&#x27;), (&#x27;caption&#x27;, )])]> Next, you’ll see how to run queries like this yourself, step by step. Get started You can test this integration on your own machines today. Using a Kubernetes environment we will show you how to deploy and integrate AlloyDB Omni and a local open model. Step 0: Before you begin In this example, we will use Google Kubernetes Engine (GKE) to host the AlloyDB Omni database and local model. GKE gives us a standardized, reproducible environment but you can use the same setup on-prem or almost anywhere. We will assume you have already setup: A GKE cluster , and Kubernetes tools kubectl and Helm Step 1: Deploy the AlloyDB Omni Kubernetes Operator We will use the AlloyDB Omni Kubernetes operator to set up our AlloyDB Omni database. The Operator makes deploying and maintaining AlloyDB Omni a breeze. code_block )])]> Step 2: Create your AlloyDB Omni database Don’t forget to enable the googleMLExtension . code_block )])]> Step 3: Deploy your AI model We will use Ollama to help us deploy our model. In this example we deploy Gemma 4 from Google DeepMind. Or, you can modify this command to deploy Qwen3.8 – just change a few lines as noted in the comments. code_block /dev/null 2>&amp;1 &amp;\"]\\r\\n # For Qwen 3.8, comment out the line above and use this one:\\r\\n # command: [\"/bin/sh\", \"-c\", \"(sleep 5 &amp;&amp; ollama pull qwen3.8) >/dev/null 2>&amp;1 &amp;\"]\\r\\n volumes:\\r\\n - name: models\\r\\n ephemeral:\\r\\n volumeClaimTemplate:\\r\\n spec:\\r\\n accessModes: [\"ReadWriteOnce\"]\\r\\n resources:\\r\\n requests:\\r\\n storage: 30Gi\\r\\n---\\r\\napiVersion: v1\\r\\nkind: Service\\r\\nmetadata:\\r\\n name: ollama-service\\r\\n namespace: ai-demo\\r\\nspec:\\r\\n type: ClusterIP\\r\\n ports:\\r\\n - port: 11434\\r\\n targetPort: 11434\\r\\n selector:\\r\\n app: ollama\\r\\nEOF&#x27;), (&#x27;language&#x27;, &#x27;&#x27;), (&#x27;caption&#x27;, )])]> Step 4: Register the model with AlloyDB Omni Connect to your database. code_block )])]> Note: If you receive a connection error, you might need to wait a moment for your database to provision. Now you should be connected to your AlloyDB Omni database with the psql client. Next, run the following SQL script to register your local model. code_block &#x27;systemInstruction&#x27;->&#x27;parts&#x27;->0->>&#x27;text&#x27;,\\r\\n &#x27;You are a helpful assistant.&#x27;)),\\r\\n json_build_object(&#x27;role&#x27;, &#x27;user&#x27;, &#x27;content&#x27;, prompt)\\r\\n )\\r\\n );\\r\\n$$ LANGUAGE sql;\\r\\n\\r\\nCREATE OR REPLACE FUNCTION google_ml.ollama_llm_output_transform(\\r\\n model_id character varying, response json\\r\\n) RETURNS text AS $$\\r\\n SELECT trim(regexp_replace(\\r\\n response->&#x27;choices&#x27;->0->&#x27;message&#x27;->>&#x27;content&#x27;,\\r\\n &#x27; .*? &#x27;, &#x27;&#x27;, &#x27;s&#x27;));\\r\\n$$ LANGUAGE sql;\\r\\n\\r\\nCALL google_ml.create_model(\\r\\n model_id => &#x27;gemma4_llm&#x27;, -- and/or &#x27;qwen3_8_llm&#x27;,\\r\\n model_request_url => &#x27;http://ollama-service.ai-demo.svc.cluster.local:11434/v1/chat/completions&#x27;,\\r\\n model_provider => &#x27;custom&#x27;,\\r\\n model_type => &#x27;llm&#x27;,\\r\\n model_in_transform_fn => &#x27;google_ml.ollama_llm_input_transform&#x27;,\\r\\n model_out_transform_fn => &#x27;google_ml.ollama_llm_output_transform&#x27;\\r\\n);\"), (&#x27;language&#x27;, &#x27;&#x27;), (&#x27;caption&#x27;, )])]> Note: If you receive a Resource not found error, wait a moment for the model to load. In addition to registering your model, the above script tells AlloyDB Omni how to interpret the model’s raw output. In this example chain-of-thought (CoT) reasoning is part of the response inside tags. We don’t want the CoT, so our output transform function removes it. Step 5: Try it out! You can use functions like ai.generate built-in to AlloyDB Omni to connect to your local model – without ever leaving the SQL client! code_block &#x27;gemma4_llm&#x27; /* or &#x27;qwen3_8_llm&#x27; */) AS summary\\r\\nFROM customer_feedback;\"), (&#x27;language&#x27;, &#x27;&#x27;), (&#x27;caption&#x27;, )])]> Make it your own Try out all the AI features that AlloyDB Omni has to offer! AlloyDB Omni supports fast vector search, built-in AI functions, and more. Give them a try and build something great.",
+      "evidenceLink": "",
+      "score": 69.77423958333333,
+      "core": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni , Google’s 100% PostgreSQL-compatible database that runs anywhere, now integrates with locally hosted large language models (LLMs). With AlloyDB Omni, you can build agentic experiences on your own infrastructure and on your own terms. Whether it’s in the…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "New survey finds enterprises trapped between legacy software and AI modernization",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/new-survey-finds-enterprises-trapped-between-legacy-software-and-ai-modernization",
+      "publishedAt": "2026-11-09T17:00:00.000Z",
+      "author": "Jeanette Manfra VP, Head of Risk & Compliance",
+      "summary": "Throughout my career in cybersecurity and infrastructure protection — both in government and now at Google Cloud — I have consistently seen that friction between new and existing technology is often a barrier to progress. A new piece of software or service may work wonderfully on its own but then it’s placed within a complex, interconnected IT environment and lost in the operational inertia. Today, enterprise technology is experiencing a historic transformation. Organizations globally are moving beyond integrating AI and LLMs, and are now utilizing AI to power autonomous, agentic workflows. Nearly 90% of the Fortune 100 are already using Gemini Enterprise to build, scale and govern agents. But as AI systems begin to plan, execute multi-step processes, and work alongside human teams, leaders are confronting this same tension between cutting-edge and legacy technology. To understand how existing technology environments shape an organization’s ability to operationalize AI, Google Cloud partnered with Hypothesis Group to survey 1,250 enterprise IT and business decision-makers across the United States. The findings reveal a critical paradox: the legacy software systems enterprises rely on to deliver technology to their employees are simultaneously functioning as an innovation tax, actively holding back the AI transformation leaders are trying to achieve. Legacy IT’s operational toll In our study, we defined “legacy” technology as software running locally on computers and servers rather than natively in the cloud. Across industries, decision-makers report that maintaining this footprint exerts a constant friction on their AI ambitions. The consequences to AI are not theoretical. Nearly half (49%) of respondents report that relying on on-premises software has actively delayed, reduced in scope, paused or canceled AI or other technology initiatives. Digging deeper, routine patch application and maintenance emerged as a primary operational bottleneck. As AI-enabled vulnerability discovery accelerates, the rate at which flaws are surfaced in legacy codebases has outpaced what human security teams can realistically address. This creates a zero-sum game between routine maintenance of legacy systems and AI modernization. Instead of directing engineer cycles toward AI modernization, IT teams are spending their time and resources on maintaining legacy systems. Enterprise monoculture Why do organizations continue to rely on legacy environments that constrain their modernization? As our research shows, it is not necessarily architectural preference — but the result of vendor lock-in. Beyond narrowing technology choice, deep provider dependence introduces commercial constraints. In our study, 39% of decision-makers report that reliance on legacy software and cloud providers forces them to navigate complex licensing rules or contracts, or limited negotiating flexibility. Even more concerning is the systemic operational risk created by single-vendor concentration. Concentrating operating systems, productivity applications, cloud hosting and emerging AI models within a single vendor's monoculture creates an immense single point of failure. An autonomous AI agent is only as secure as the operating system and network it traverses. When that underlying stack is vulnerable, organizations are not deploying resilient intelligence; they are expanding their attack surface. Customer choice The solution to vendor lock-in is straightforward: enterprise buyers and policymakers must ensure organizations have genuine choice and interoperability in their software, cloud and AI architectures. Furthermore, 80% of leaders agree that a provider’s installed base should not determine which AI technology an organization uses, while 78% believe that the providers who led the previous era of enterprise technology may not be best positioned to lead the AI era. Organizations want the freedom to choose best-of-breed intelligence on its own merits, rather than accepting bundled defaults tied to legacy desktop software. Accelerate agentic technology Delivering this level of autonomous agility across the enterprise requires modern technology built to support the agentic era. Here are a few ideas to get there: Demand architectural and provider choice: AI and cloud must never be held hostage by the legacy software running local servers, email or desktop operating systems. Organizations need the commercial and architectural freedom to select best-of-breed IT on its own merits. Commit to secure-by-design foundations: The industry must move past the broken cycle of releasing insecure software and patching it after the fact. Software manufacturers must engineer durable, resilient architectures where entire vulnerability classes are eliminated before code ever ships — relieving understaffed IT teams from perpetual applying routine but necessary patches. Deploy AI-driven defense to remediate legacy debt: For the millions of lines of vulnerable legacy software already running in production, organizations must shift from manual triage to proactive, AI-assisted defense. By deploying platforms like Security Command Center and Mandiant threat analytics, teams can use intelligence to continuously surface active exploit paths, prioritize critical exposure and automate remediation across complex, hybrid environments. The promise of agentic AI is to help automate friction away, and accelerate human ingenuity. But that future cannot be built on top of software designed decades ago. As IT leaders plan their roadmaps, it is time to ask: Is your technology foundation accelerating your future, or are you paying a maintenance tax just to keep the past running? Learn more about the research here .",
+      "evidenceLink": "",
+      "score": 67,
+      "core": "Throughout my career in cybersecurity and infrastructure protection — both in government and now at Google Cloud — I have consistently seen that friction between new and existing technology is often a barrier to progress. A new piece of software or service may work wonderfully on its own but then it’s placed within a complex, interconnected IT environment and lost in the operational inertia. Today, enterprise techno…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
+      "link": "https://doi.org/10.1145/3770855.3818485",
+      "evidenceLink": "https://www.semanticscholar.org/paper/2b1d8926a978f468ce80781baac50661a44a851f",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Chao Jiang, Ding Wang, Du-Gang Liu, Zhi-Wu Xu, Cheng Wen",
+      "summary": "Creating code specifications is a crucial measure to improve the trustworthiness of many industrial systems implemented in Rust with high security requirements. Because writing specifications requires highly specialized professionals and is time-consuming, the automatic generation of specifications, enabled by large language models (LLMs), has received increasing attention and shown promising results. However, these methods typically focus on partial specification generation (generating proofs after the contract is known) and on extracting dependencies between code modules using predefined relations. This is not suitable for real-world industrial systems where the goal is to generate complete specifications from scratch and where the complex dependencies between code modules are variable. To address this, we propose a multi-agent collaborative framework, StarVerus, to automate the verification of industrial Rust code. Specifically, StarVerus addresses the aforementioned limitations in two ways: 1) In the generation phase, it instructs the LLM to generate all specifications for a given code, and in the repair phase, it uses a cascaded two-stage process of contract alignment and proof repair to correct them; 2) In both the generation and repair phases, it utilizes a function call graph to adaptively obtain bidirectional contextual information (i.e., what it calls and what calls it) for each code module as an additional information source for the LLM. Furthermore, StarVerus introduces a planner-repairer-actor-rewriter multi-agent paradigm to further enhance the proof repair capabilities. Finally, the effectiveness of StarVerus is validated through experiments on benchmark datasets and deployment in a real operating system.",
+      "citationCount": 4,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 57.795880017344075,
+      "core": "Creating code specifications is a crucial measure to improve the trustworthiness of many industrial systems implemented in Rust with high security requirements. Because writing specifications requires highly specialized professionals and is time-consuming, the automatic generation of specifications, enabled by large language models (LLMs), has received increasing attention and shown promising results. However, these…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "MAR: Metacognitive Agentic Reasoning for Multimodal Fake News Detection",
+      "link": "https://doi.org/10.1145/3770855.3818025",
+      "evidenceLink": "https://www.semanticscholar.org/paper/f7de8d4f579ed518b870aae852dc4e583a76cedc",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Wen-Yu Chen, Hengbing Dong, Junhao Wa, Ping Wei, Si-Xing Wu",
+      "summary": "Multimodal fake news combining text and images has become increasingly prevalent, fueled by the rapid dissemination on social media. Existing approaches predominantly rely on supervised learning–driven small multimodal language models, yet they are constrained by the knowledge scope and logical reasoning capabilities limited by training data: their performance degrades significantly when encountering novel content not covered in the training data, and they typically provide only uninterpretable binary true/false predictions. To address these challenges, we propose the Metacognitive Agentic Reasoning for Multimodal Fake News Detection(MAR), a framework that integrates multi-agent metacognitive debate with external knowledge retrieval to enhance the accuracy, generalization, and interpretability of multimodal fake news detection. At its core, MAR introduces a news-domain informed and metacognition-inspired multi-agent reasoning mechanism: it first generates several prior pseudo-labels of the news domain, and defines the characteristics of two opposing agents (i.e., Believer and Skeptic) leveraging these pseudo-labels; then, the Believer and Skeptic go through a three-stage ''Draft – Self-Critique – Refine'' interactive debate simulating humans' learning behavior, called the metacognitive debate. Specifically, MAR first generates an initial evidence-grounded judgment (Draft), then critically reflects on their own and others' arguments (Self-Critique), and finally iteratively refines their conclusions by incorporating internal or external evidence (Refine). To improve factual reliability, the framework dynamically retrieves trustworthy external knowledge via web and reverse image searches, thereby mitigating the hallucinations inherent in large language models. Experiments show that MAR achieves state-of-the-art performance on two benchmarks and significantly outperforms existing methods in terms of generalization and interpretability. The source code is available at https://github.com/Averdgr/MAR_KDD.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 57,
+      "core": "Multimodal fake news combining text and images has become increasingly prevalent, fueled by the rapid dissemination on social media. Existing approaches predominantly rely on supervised learning–driven small multimodal language models, yet they are constrained by the knowledge scope and logical reasoning capabilities limited by training data: their performance degrades significantly when encountering novel content n…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Constructive Specification for Plug-and-Play Learnware Agents",
+      "link": "https://doi.org/10.1145/3770855.3817996",
+      "evidenceLink": "https://www.semanticscholar.org/paper/861bd9c2e00e28ff0ffda84fa6c6017dbc2af140",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Jian-Dong Liu, Zi-Chen Zhao, Hao Sun, Lin-Xing Wu, Huan-Yao Zhang",
+      "summary": "Large language models are increasingly deployed at scale as API-accessible, tool-augmented agents, forming a heterogeneous, fast-evolving agent ecosystem. A central challenge is query-level identification: selecting the most suitable agent per query from candidates provided as black-box services, where costly input-output evaluation makes exhaustive profiling and router retraining impractical at scale. Predating LLMs, the learnware paradigm provides a principled perspective on this challenge by advocating capability specifications and reducing identification to specification matching, avoiding pool-dependent retraining and exhaustive supervision. We operationalize it with constructive specification, which builds hierarchical capability representations from limited profiling over diverse benchmarks, using an optimism-guided profiler that prioritizes informative regions and prunes low-utility areas with guarantees. At serving time, we enrich query context with system-maintained benchmarks and map queries into the same specification space for multi-granularity similarity matching, enabling plug-and-play identification without accessing agent internals or training any additional selector. Experiments show that our approach, selecting among lightweight agents, outperforms contenders and matches or surpasses much larger models on several tasks.",
+      "citationCount": 7,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 55.612359947967775,
+      "core": "Large language models are increasingly deployed at scale as API-accessible, tool-augmented agents, forming a heterogeneous, fast-evolving agent ecosystem. A central challenge is query-level identification: selecting the most suitable agent per query from candidates provided as black-box services, where costly input-output evaluation makes exhaustive profiling and router retraining impractical at scale. Predating LLM…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "The 5th Workshop on AI Agent for Information Retrieval: Generating and Ranking",
+      "link": "https://doi.org/10.1145/3770855.3818251",
+      "evidenceLink": "https://www.semanticscholar.org/paper/d3f2eae1476c35665e419a33342ad5a4275f76be",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Qing-Song Wen, P. Mehrotra, Yong-Feng Zhang, Zhi-Wei Liu, Julian J. McAuley",
+      "summary": "The field of information retrieval has been rapidly transformed by AI technologies, especially large language model (LLM) agents with strong reasoning, planning, and conversational capabilities. These AI agents have improved how information is retrieved, processed, and personalized across search and recommendation systems. Despite these advances, important challenges remain, including relevance, bias mitigation, real-time response, and data security. This workshop aims to bring together researchers and practitioners to discuss recent advances, practical applications, and future directions of AI agents in information retrieval, while encouraging collaboration and knowledge exchange within the community.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 55,
+      "core": "The field of information retrieval has been rapidly transformed by AI technologies, especially large language model (LLM) agents with strong reasoning, planning, and conversational capabilities. These AI agents have improved how information is retrieved, processed, and personalized across search and recommendation systems. Despite these advances, important challenges remain, including relevance, bias mitigation, rea…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "AI on brink of making online security useless, mathematicians fear",
+      "link": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "publishedAt": "2026-11-27T11:09:04.000Z",
+      "author": "conradqh https://news.ycombinator.com/user?id=conradqh",
+      "summary": "Recent breakthroughs mean the technology is already likely to have cracked equations on which billions of us depend. Some fear discoveries are being hushed up",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50665488",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 121,
+        "comments": 165
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 49.96339776993005,
+      "core": "Recent breakthroughs mean the technology is already likely to have cracked equations on which billions of us depend. Some fear discoveries are being hushed up",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "The Platonic Representation Hypothesis Has Been Validated",
+      "link": "https://andrewtrask.substack.com/p/the-platonic-representation-hypothesis",
+      "publishedAt": "2026-11-28T18:32:03.000Z",
+      "author": "ohjeez https://news.ycombinator.com/user?id=ohjeez",
+      "summary": "Consequently, mainstream theories of AI safety, IP, and GPU demand could be wrong.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50680543",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 24,
+        "comments": 4
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 45.29844709568302,
+      "core": "Consequently, mainstream theories of AI safety, IP, and GPU demand could be wrong.",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "rerun_agent_engineering",
+      "source": "Rerun Engineering",
+      "title": "AI Agent Rollback Strategies: Undo a Bad Deployment, Not Just the Code",
+      "link": "https://rerun.build/blog/ai-agent-rollback-strategies",
+      "publishedAt": "2026-11-21T16:15:31.000Z",
+      "author": "",
+      "summary": "A framework for undoing what an AI agent already did in production: classify every action, contain the blast radius, compensate what can't be un-sent, and reconcile the rest.",
+      "evidenceLink": "",
+      "score": 40.96666666666667,
+      "core": "A framework for undoing what an AI agent already did in production: classify every action, contain the blast radius, compensate what can't be un-sent, and reconcile the rest.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "microsoft_research",
+      "source": "Microsoft Research",
+      "title": "Microsoft Research Focus – Edition #98",
+      "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98",
+      "publishedAt": "2026-11-12T21:31:57.000Z",
+      "author": "Anson Ho",
+      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research .",
+      "evidenceLink": "",
+      "score": 40.78333333333333,
+      "core": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research .",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "salesforce_engineering",
+      "source": "Salesforce Engineering",
+      "title": "Using AI to Build AI: How Agentforce Engineers Scale Automation Without Sacrificing Reliability",
+      "link": "https://engineering.salesforce.com/using-ai-to-build-ai-how-agentforce-engineers-scale-automation-without-sacrificing-reliability",
+      "publishedAt": "2026-11-09T19:02:12.000Z",
+      "author": "Fereydoon Vafaei",
+      "summary": "In our Engineering Energizers Q&A series, we highlight the engineering minds driving innovation across Salesforce. Today, we spotlight Fereydoon Vafaei, a Principal Software Engineer on the Agentforce team, who faced a formidable challenge: using AI engineering automation to help build and maintain the Atlas Reasoning Engine, the brain of Agentforce, without allowing unreliable AI-generated work […] The post Using AI to Build AI: How Agentforce Engineers Scale Automation Without Sacrificing Reliability appeared first on Salesforce Engineering Blog .",
+      "evidenceLink": "",
+      "score": 40.083333333333336,
+      "core": "In our Engineering Energizers Q&A series, we highlight the engineering minds driving innovation across Salesforce. Today, we spotlight Fereydoon Vafaei, a Principal Software Engineer on the Agentforce team, who faced a formidable challenge: using AI engineering automation to help build and maintain the Atlas Reasoning Engine, the brain of Agentforce, without allowing unreliable AI-generated work […] The post Using A…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "openai_news",
+      "source": "OpenAI",
+      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+      "link": "https://openai.com/index/introducing-gpt-6-cyber",
+      "publishedAt": "2026-11-05T09:00:00.000Z",
+      "author": "",
+      "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
+      "evidenceLink": "",
+      "score": 39.86666666666667,
+      "core": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "langchain_engineering",
+      "source": "LangChain Blog",
+      "title": "Iterating Towards LLM Reliability with Evaluation Driven Development",
+      "link": "https://www.langchain.com/blog/iterating-towards-llm-reliability-with-evaluation-driven-development",
+      "publishedAt": "2026-11-09T18:57:45.000Z",
+      "author": "",
+      "summary": "Dosu uses evaluation driven development and LangSmith to build reliable LLM products at scale, monitor production performance, and iterate with confidence.",
+      "evidenceLink": "",
+      "score": 39.861111111111114,
+      "core": "Dosu uses evaluation driven development and LangSmith to build reliable LLM products at scale, monitor production performance, and iterate with confidence.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "openai_news",
+      "source": "OpenAI",
+      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+      "link": "https://openai.com/index/control-room",
+      "publishedAt": "2026-11-09T13:00:00.000Z",
+      "author": "",
+      "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+      "evidenceLink": "",
+      "score": 39.861111111111114,
+      "core": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "figma_ai_design",
+      "source": "Figma Blog",
+      "title": "6 easy ways to use the Figma agent right now",
+      "link": "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now",
+      "publishedAt": "2026-11-09T21:46:00.000Z",
+      "author": "",
+      "summary": "From making designs more expressive and automating busywork, to exploring more possibilities on the canvas, here are six ways to push designers further with the Figma agent.",
+      "evidenceLink": "",
+      "score": 38.96111111111111,
+      "core": "From making designs more expressive and automating busywork, to exploring more possibilities on the canvas, here are six ways to push designers further with the Figma agent.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "braintrust_ai_engineering",
+      "source": "Braintrust AI Engineering",
+      "title": "What is context rot? Why longer context can reduce LLM quality - Articles - Braintrust",
+      "link": "https://www.braintrust.dev/articles/what-is-context-rot",
+      "publishedAt": "2026-11-23T16:00:00.000Z",
+      "author": "",
+      "summary": "Learn why LLM reliability declines as input grows, which conditions drive context rot, how to tell it apart from retrieval and truncation failures, and how to test retrieval, selection, and compaction with repeated evals.",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "sitemap_live_http"
+      },
+      "score": 38.930588789682545,
+      "core": "Learn why LLM reliability declines as input grows, which conditions drive context rot, how to tell it apart from retrieval and truncation failures, and how to test retrieval, selection, and compaction with repeated evals.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "figma_ai_design",
+      "source": "Figma Blog",
+      "title": "How 1Password uses Figma Make to design for trust and certainty",
+      "link": "https://www.figma.com/blog/1password-figma-make",
+      "publishedAt": "2026-11-16T18:03:00.000Z",
+      "author": "",
+      "summary": "From autofill to AI agent approvals, every 1Password interaction counts. Here's how the design team uses Figma Make to design moments users trust.",
+      "evidenceLink": "",
+      "score": 38.81111111111111,
+      "core": "From autofill to AI agent approvals, every 1Password interaction counts. Here's how the design team uses Figma Make to design moments users trust.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "weaviate_engineering",
+      "source": "Weaviate Blog",
+      "title": "Improving Developer Experience in the Age of Agents",
+      "link": "https://weaviate.io/blog/developer-experience-agentic-age",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "author": "",
+      "summary": "Coding agents may be changing how developers work - what does that mean for developer experience? Here's how we are starting to think about both.",
+      "evidenceLink": "",
+      "score": 38.80555555555556,
+      "core": "Coding agents may be changing how developers work - what does that mean for developer experience? Here's how we are starting to think about both.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-29T16:09:38.325Z",
+        "evidence": "live_http"
+      }
+    }
+  ]
+}
