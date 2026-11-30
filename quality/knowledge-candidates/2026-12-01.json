@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-11-30T16:07:01.382Z",
+  "date": "2026-12-01",
+  "items": [
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "eve is now generally available",
+      "link": "https://vercel.com/changelog/eve-is-now-generally-available",
+      "publishedAt": "2026-11-17T00:10:22.447Z",
+      "author": "Andrew Barba",
+      "summary": "eve is now Generally Available with the release of version 1.0 . Performance and cost efficiency have improved, you can use eve with more web frameworks and messaging platforms, and you can now share tools and skills across agents through extensions. What's new in eve 1.0 Turn latency is 4.8x faster than the September 2026 baseline . Workflow costs decreased from 5.4¢ to an estimated 1.3¢, about 76% lower, for a 50-turn documentation-agent session. Prompt efficiency improved by loading tool and skill listings only when needed and reusing more content between model calls. OpenTelemetry tracing was rebuilt to show model usage and cost, approval decisions, and when an agent is waiting for input. On Vercel, Agent Runs displays these traces in the dashboard. Extensions now let teams share tools, skills, and instructions across agents , with automatic reloading during development. The bundled code extension adds coding capabilities that follow a repository’s AGENTS.md file. Agent APIs expanded with dynamic capabilities , persistent memory , and workflow tools that can pause and resume around people, webhooks, and timers. Web framework integrations expanded to Next.js, Nuxt, SvelteKit, TanStack Start, and Vite. Also, React, Vue, and Svelte now let you build custom UIs for replies, tool calls, and approvals, with optional session prewarming . Messaging support expanded with iMessage and additional Chat SDK adapters . Slack agents gained improved thread and session controls, and Ambient mode lets them respond without being mentioned in selected channels. Get started If you already have an eve agent, follow the 1.0 upgrade guide , or to start a new project, run this command with Node.js 24 or newer: Read the getting-started guide for setup details. Read more",
+      "evidenceLink": "",
+      "score": 70,
+      "core": "eve is now Generally Available with the release of version 1.0 . Performance and cost efficiency have improved, you can use eve with more web frameworks and messaging platforms, and you can now share tools and skills across agents through extensions. What's new in eve 1.0 Turn latency is 4.8x faster than the September 2026 baseline . Workflow costs decreased from 5.4¢ to an estimated 1.3¢, about 76% lower, for a 50-…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "detent_agent_engineering",
+      "source": "DETENT Agent Engineering",
+      "title": "Secure Code Review When the Author Is an Agent",
+      "link": "https://detent-ai.com/en/blog/secure-code-review-when-the-author-is-an-agent",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "author": "",
+      "summary": "Secure code review is a human or tool-assisted read of a change to find security flaws before it ships. When an agent wrote the change, the reviewer sees a diff without intent: what to check, what must be evidence, and who signs.",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "sitemap_live_http"
+      },
+      "score": 58.121004325396825,
+      "core": "Secure code review is a human or tool-assisted read of a change to find security flaws before it ships. When an agent wrote the change, the reviewer sees a diff without intent: what to check, what must be evidence, and who signs.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "The 2nd SeT-LLM Workshop on Secure and Trustworthy Large Language Models",
+      "link": "https://doi.org/10.1145/3770855.3818247",
+      "evidenceLink": "https://www.semanticscholar.org/paper/29d67405e278415b6e1ce58cab820c84cc22ee0c",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Lu Lin, Jinghui Chen, Ting Wang, Jieyu Zhao, Chaowei Xiao",
+      "summary": "Large language models (LLMs) are increasingly embedded as core components of data-centric systems, supporting analytical decision making, and automated reasoning over large-scale, heterogeneous datasets. Yet their deployment in open-world environments raises fundamental challenges to security and trustworthiness: LLMs can leak sensitive data, fall prey to prompt injection and jailbreaks, generate misinformation, and behave unpredictably under adversarial inputs, failures that propagate through data pipelines and affect downstream decisions. The rise of LLM-based agents further amplifies these risks through unsafe tool use and autonomous decision-making. The 2nd SeT-LLM Workshop on Secure and Trustworthy Large Language Models brings together researchers and practitioners from data mining, machine learning, security, and responsible AI to address these issues from a data-centric, system-level perspective, spanning robust defenses, trustworthy evaluation, privacy and copyright protection, robustness, alignment and safety, agent security, and high-stakes applications. Through invited talks, contributed papers, a poster session, and a panel discussion, the workshop prioritizes early-stage ideas, system experiences, and open problems across the lifecycle of LLM-based systems.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 55,
+      "core": "Large language models (LLMs) are increasingly embedded as core components of data-centric systems, supporting analytical decision making, and automated reasoning over large-scale, heterogeneous datasets. Yet their deployment in open-world environments raises fundamental challenges to security and trustworthiness: LLMs can leak sensitive data, fall prey to prompt injection and jailbreaks, generate misinformation, and…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "EPMD: A Framework for LLM-Enhanced Ad Auctions",
+      "link": "https://doi.org/10.1145/3770855.3818144",
+      "evidenceLink": "https://www.semanticscholar.org/paper/f105d59aa1a885721a10d4cef86d5989318cd2a8",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Bing-Zhe Wang, Bo-Wei Zhang, Jia-Rui Gong, Chang-Yuan Yu, Qi Qi",
+      "summary": "The integration of Large Language Models (LLMs) to dynamically enhance ad creatives offers significant market value but presents a formidable mechanism design challenge. This interaction is characterized by a tri-level optimization problem where the platform, as a Stackelberg leader, must determine an optimal investment policy while anticipating the strategic responses of both advertisers and their budget-constrained auto-bidding agents. To address this, we theoretically deconstruct the strategic hierarchy and prove that creative enhancement can endogenously align advertiser incentives via the monotonicity of market outcomes relative to bid pacing multipliers. This insight allows us to collapse the intractable tri-level hierarchy into a more manageable bilevel optimization task. We then introduce the Equilibrium-Predictive Mechanism Design (EPMD) framework, which employs a novel dual-network architecture consisting of an Investment Policy Network (IPN) and an Equilibrium Prediction Network (EPN). This design enables the platform to learn optimal resource allocation and the market's equilibrium mapping simultaneously in an efficient, end-to-end manner. Empirical evaluations using real-world datasets and GPT-4o-based enhancement demonstrate that EPMD increases platform revenue by up to +1.11% while ensuring market stability and incentive alignment, providing the first tractable solution for this new class of generative advertising problems.",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 54,
+      "core": "The integration of Large Language Models (LLMs) to dynamically enhance ad creatives offers significant market value but presents a formidable mechanism design challenge. This interaction is characterized by a tri-level optimization problem where the platform, as a Stackelberg leader, must determine an optimal investment policy while anticipating the strategic responses of both advertisers and their budget-constraine…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Test-Time Search for Automated GFM Fine-Tuning",
+      "link": "https://doi.org/10.1145/3770855.3817853",
+      "evidenceLink": "https://www.semanticscholar.org/paper/9c2889b6df87ba22268bdec1832881ab915a5ba9",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Wenji Hu, Xia-Nan Wang, Chun-Yu Wei, Sen-Hao Liu, Kuien Liu",
+      "summary": "Graph Foundation Models (GFMs) have emerged as a powerful paradigm for learning transferable graph representations, yet adapting them to downstream tasks requires navigating an exponentially large decision space, traditionally demanding heavy expert effort. We propose GFMTuner, a framework that automates GFM fine-tuning by combining Large Language Model (LLM) agents with Monte Carlo Tree Search. GFMTuner accepts natural language task descriptions and generates effective fine-tuning strategies through test-time search. We introduce the Graph-Instructed Actor, which equips the LLM with graph analysis tools to ground action generation in structural insights, and Gradient Consistency, a self-supervised reward that measures gradient alignment across perturbed executions for efficient strategy evaluation. Experiments across diverse graph domains demonstrate that GFMTuner matches or exceeds human expert designs while reducing effort from weeks to a single natural language query. The code is available in https://github.com/GFMTuner/GFMTuner",
+      "citationCount": 0,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 54,
+      "core": "Graph Foundation Models (GFMs) have emerged as a powerful paradigm for learning transferable graph representations, yet adapting them to downstream tasks requires navigating an exponentially large decision space, traditionally demanding heavy expert effort. We propose GFMTuner, a framework that automates GFM fine-tuning by combining Large Language Model (LLM) agents with Monte Carlo Tree Search. GFMTuner accepts nat…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "paper",
+      "sourceId": "semantic_scholar_top_conferences",
+      "source": "KDD",
+      "title": "Self-Evolutionary Reinforced Knowledge Distillation for Multi-Modal Tool-Use Agents",
+      "link": "https://doi.org/10.1145/3770855.3817780",
+      "evidenceLink": "https://www.semanticscholar.org/paper/5ac792d0c0258800da7fa5e2ef47bebc2c838f22",
+      "publishedAt": "2026-08-08T00:00:00.000Z",
+      "submittedAt": "2026-08-08T00:00:00.000Z",
+      "author": "Lei Shen, Cheng-Yu Wang, Yuanjie Lyu, Yuan-Hao Yue, Jun Huang",
+      "summary": "Autonomous multi-modal agents are increasingly important in real-world applications due to their ability to reason about complex environments and orchestrate tool use. However, deploying multi-modal large language models (MLLMs) for tool use is often constrained by computational cost and inference latency, creating a pressing need for compact models that retain strong agentic capabilities. Training small multi-modal agents remains difficult: limited backbone capacity weakens multi-step reasoning, reward signals for tool use are often sparse and brittle, and naive distillation can fail to transfer the procedural knowledge required for reliable tool invocation and grounding. In this paper, we propose a two-stage self-evolutionary knowledge distillation framework that equips small MLLMs with robust and adaptive tool-use behaviors. Our method combines (i) mutual information-guided trajectory distillation, which selectively transfers high-utility segments of agentic trajectories from a larger teacher, and (ii) reinforcement-driven policy evolution with iterative teacher feedback. To stabilize learning and prevent semantic collapse, we introduce weighted semantic objectives and iteratively expand competence through error-driven optimization, hybrid experience replay, and group-relative policy refinement with multi-dimensional rewards over answer correctness, invocation validity, and tool effectiveness. Integrated with interactive tool modules, our approach enables small models to achieve strong performance across diverse tool-use benchmarks. Comprehensive experiments show consistent improvements over single-pass distillation and RL baselines. Overall, our framework provides a practical path to deploy efficient multi-modal agents without sacrificing tool-use reliability.",
+      "citationCount": 1,
+      "conferenceEvidence": {
+        "verified": true,
+        "venueKey": "KDD",
+        "venueLabel": "KDD",
+        "venueName": "Knowledge Discovery and Data Mining",
+        "source": "Semantic Scholar Academic Graph",
+        "publicationType": "conference"
+      },
+      "score": 53.204119982655925,
+      "core": "Autonomous multi-modal agents are increasingly important in real-world applications due to their ability to reason about complex environments and orchestrate tool use. However, deploying multi-modal large language models (MLLMs) for tool use is often constrained by computational cost and inference latency, creating a pressing need for compact models that retain strong agentic capabilities. Training small multi-modal…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "red_hat_ai_engineering",
+      "source": "Red Hat Developer · AI",
+      "title": "Red Hat OpenShift AI and OpenShift on AWS for sovereign AI agents",
+      "link": "https://developers.redhat.com/articles/2026/11/30/red-hat-openshift-ai-and-openshift-on-aws-for-sovereign-ai-agents",
+      "publishedAt": "2026-11-30T14:01:33.000Z",
+      "author": "skenlon",
+      "summary": "On June 15, 2026, a 324 KB aircraft lease PDF went through all 11 stages of our agent pipeline on a Red Hat OpenShift Service on AWS (ROSA) cluster: Upload, contract intake, term extraction, obligation mapping, utilization reconciliation, reserve calculation, variance detection, return readiness, evidence pack, decision support, and escalation. Every model call went to IBM Granite 3.3 2B Instruct, served by vLLM inside the same cluster. The post Red Hat OpenShift AI and OpenShift on AWS for sovereign AI agents appeared first on Red Hat Developer .",
+      "evidenceLink": "",
+      "score": 52.922849563492065,
+      "core": "On June 15, 2026, a 324 KB aircraft lease PDF went through all 11 stages of our agent pipeline on a Red Hat OpenShift Service on AWS (ROSA) cluster: Upload, contract intake, term extraction, obligation mapping, utilization reconciliation, reserve calculation, variance detection, return readiness, evidence pack, decision support, and escalation. Every model call went to IBM Granite 3.3 2B Instruct, served by vLLM ins…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "latent_space",
+      "source": "Latent Space",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "link": "https://latent.space/p/canva",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "author": "Richard MacManus",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "evidenceLink": "",
+      "score": 52.67576623015873,
+      "core": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "AWS Launches Quick Docs, Sheets and Slides",
+      "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "publishedAt": "2026-11-30T09:02:38.000Z",
+      "author": "onza https://news.ycombinator.com/user?id=onza",
+      "summary": "AWS Quick now brings one AI workspace to HP PCs, industry systems, and shared documents, so professionals can work with their team and agents.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50697450",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 43,
+        "comments": 25
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 52.33087313392813,
+      "core": "AWS Quick now brings one AI workspace to HP PCs, industry systems, and shared documents, so professionals can work with their team and agents.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "publishedAt": "2026-11-29T15:38:02.000Z",
+      "author": "mishana4life https://news.ycombinator.com/user?id=mishana4life",
+      "summary": "Qwen-based decision models from Perplexity, Cloudflare and others restrict China-related requests. Hirundo&#x27;s patch cuts the bias 46–82% in 17 models, with no accuracy or safety loss.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50688934",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 111,
+        "comments": 97
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 51.51863389172003,
+      "core": "Qwen-based decision models from Perplexity, Cloudflare and others restrict China-related requests. Hirundo&#x27;s patch cuts the bias 46–82% in 17 models, with no accuracy or safety loss.",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "elastic_search_labs",
+      "source": "Elastic Search Labs",
+      "title": "Why your agent forgets: The 5 jobs a memory system has to do before it’s worth building on",
+      "link": "https://www.elastic.co/search-labs/blog/agent-memory-elastic-context-engine",
+      "publishedAt": "2026-11-30T15:30:00.000Z",
+      "author": "Maria Handoko",
+      "summary": "Agent memory is why your agent doesn’t ask on Tuesday the questions it already asked on Monday, and the nine-point checklist here tells you whether Elastic Context Engine, or any other memory system, actually does the job.",
+      "evidenceLink": "",
+      "score": 51.189258293650795,
+      "core": "Agent memory is why your agent doesn’t ask on Tuesday the questions it already asked on Monday, and the nine-point checklist here tells you whether Elastic Context Engine, or any other memory system, actually does the job.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "lennys_newsletter",
+      "source": "Lenny's Newsletter",
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "publishedAt": "2026-11-30T16:02:00.000Z",
+      "author": "Lenny Rachitsky",
+      "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "evidenceLink": "",
+      "score": 39.382909087301584,
+      "core": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "why": "它把技术变化落到产品入口、工作流或采用行为上，适合提炼可以用于定位、交互和商业化判断的原则。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "datadog_engineering",
+      "source": "Datadog Engineering",
+      "title": "Scaling metrics queries for AI workloads with Distributed DataFusion",
+      "link": "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "author": "",
+      "summary": "Datadog extended Apache DataFusion across machines to execute large, high-cardinality metrics queries. Learn how we distributed query plans, eliminated a network shuffle, and reduced grouping costs.",
+      "evidenceLink": "",
+      "score": 38.9487821031746,
+      "core": "Datadog extended Apache DataFusion across machines to execute large, high-cardinality metrics queries. Learn how we distributed query plans, eliminated a network shuffle, and reduced grouping costs.",
+      "why": "它解释了模型或系统走向生产时的性能与成本取舍，适合判断一项能力是否具备可持续的工程和商业边界。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "openai_news",
+      "source": "OpenAI",
+      "title": "Research acceleration: The jagged frontier",
+      "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "author": "",
+      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "evidenceLink": "",
+      "score": 38.88333333333333,
+      "core": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "langchain_engineering",
+      "source": "LangChain Blog",
+      "title": "Own Your Intelligence: The Key to Lasting AI Advantage",
+      "link": "https://www.langchain.com/blog/own-your-intelligence",
+      "publishedAt": "2026-11-12T17:19:15.000Z",
+      "author": "",
+      "summary": "Learn why companies must own their agent systems, governance, context, and feedback loops to turn generic AI into lasting business advantage.",
+      "evidenceLink": "",
+      "score": 38.78333333333333,
+      "core": "Learn why companies must own their agent systems, governance, context, and feedback loops to turn generic AI into lasting business advantage.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "itpro_ai",
+      "source": "ITPro",
+      "title": "AI to become GCSE subject under national curriculum overhaul",
+      "link": "https://www.itpro.com/business/careers-training/ai-to-become-gcse-subject-under-national-curriculum-overhaul",
+      "publishedAt": "2026-11-30T11:31:12.000Z",
+      "author": "Emma Woollacott",
+      "summary": "The plans are expected to include lessons on how to spot misinformation and improve digital security and privacy online",
+      "evidenceLink": "",
+      "score": 38.33275035714286,
+      "core": "The plans are expected to include lessons on how to spot misinformation and improve digital security and privacy online",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "rerun_agent_engineering",
+      "source": "Rerun Engineering",
+      "title": "What Is an Agent Harness? The Software That Turns a Model Into an AI Agent",
+      "link": "https://rerun.build/blog/agent-harness",
+      "publishedAt": "2026-11-17T10:34:16.000Z",
+      "author": "",
+      "summary": "An agent harness is everything around the model that lets it act: loop, tools, environment, memory, context, guardrails and logs. Learn the 7 components, why the harness matters as much as the model, and how it differs from a framework.",
+      "evidenceLink": "",
+      "score": 38.31111111111111,
+      "core": "An agent harness is everything around the model that lets it act: loop, tools, environment, memory, context, guardrails and logs. Learn the 7 components, why the harness matters as much as the model, and how it differs from a framework.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "rerun_agent_engineering",
+      "source": "Rerun Engineering",
+      "title": "AI Agents for Software Development: Use Cases and How to Deploy Them Safely",
+      "link": "https://rerun.build/blog/ai-agents-for-software-development",
+      "publishedAt": "2026-11-20T05:31:08.000Z",
+      "author": "",
+      "summary": "A governance-first guide to AI agents for software development: real use cases in code review, CI/CD and incident triage, the Clinejection supply chain incident, and a 30-day plan to deploy them safely.",
+      "evidenceLink": "",
+      "score": 38.12222222222222,
+      "core": "A governance-first guide to AI agents for software development: real use cases in code review, CI/CD and incident triage, the Clinejection supply chain incident, and a 30-day plan to deploy them safely.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "sierra_engineering",
+      "source": "Sierra Blog",
+      "title": "Releasing Personal Agent Protocol 1.0",
+      "link": "https://sierra.ai/blog/releasing-poppy",
+      "publishedAt": "2026-11-13T17:00:00.000Z",
+      "author": "Bret Taylor, Clay Bavor",
+      "summary": "Today we're releasing version 1.0 of Personal Agent Protocol (Poppy). It's on for everyone who uses Muse, Meta's AI agent, enabled for every merchant on Shopify, and live with multiple design partners.",
+      "evidenceLink": "",
+      "score": 38.11666666666667,
+      "core": "Today we're releasing version 1.0 of Personal Agent Protocol (Poppy). It's on for everyone who uses Muse, Meta's AI agent, enabled for every merchant on Shopify, and live with multiple design partners.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "eugene_yan",
+      "source": "Eugene Yan",
+      "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+      "link": "https://eugeneyan.com/writing/public-evals",
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "author": "",
+      "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
+      "evidenceLink": "",
+      "score": 37.455555555555556,
+      "core": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-11-30T16:07:01.382Z",
+        "evidence": "live_http"
+      }
+    }
+  ]
+}
