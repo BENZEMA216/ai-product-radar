@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T16:03:38.597Z",
+  "reportPath": "reports/2026-12-02-0003-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 79,
+    "top20Sources": [
+      "Product Hunt",
+      "HN Algolia",
+      "YC Launch"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 26,
+      "keptCount": 18,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-11-30；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 26 条，AI 相关候选 18 条；实际 fallback：hunted_space。；历史去重移除 1 条已报道或已处理日榜 Product Hunt 信号，最终发布 17 条。"
+    },
+    "yc_launch": {
+      "status": "ok",
+      "rawCount": 1,
+      "keptCount": 1,
+      "note": "YC Launch 正常返回窗口内候选。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 42,
+      "keptCount": 28,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 10,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 16,
+      "keptCount": 16,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 17,
+      "keptCount": 17,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "CadYam",
+      "productKey": "https://www.producthunt.com/products/cadyam",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "CadYam 把住宅、服装与视频设计同时交给一个 AI agent，值得验证这种宽场景承诺能否形成连贯工作流，而不是功能拼盘。"
+    },
+    {
+      "rank": 2,
+      "product": "A GUI for polishing the text your coding agent writes",
+      "productKey": "https://draftmux.raine.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把编码 agent 产出的文字放进可视化润色界面，核心价值是让人类审核和修改生成内容时更可控。"
+    },
+    {
+      "rank": 3,
+      "product": "TUICommander – a desktop workspace for running many coding agents",
+      "productKey": "https://github.com/sstraus/tuicommander",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "TUICommander 用桌面工作区同时运行多个编码 agent，适合观察并行任务、状态切换和上下文管理是否真正减少协调成本。"
+    },
+    {
+      "rank": 4,
+      "product": "AEOsome",
+      "productKey": "https://www.producthunt.com/products/aeosome",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "AEOsome 面向商家解决“商品如何被 AI 推荐”，值得看它能否把 AEO 从咨询服务变成可量化的商品运营流程。"
+    },
+    {
+      "rank": 5,
+      "product": "fastn",
+      "productKey": "https://www.producthunt.com/products/fastn-ai",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "fastn 让 agent 为客户生成可定制集成，产品关键在于能否把连接器开发和后续维护一起自动化。"
+    },
+    {
+      "rank": 6,
+      "product": "Agentcard",
+      "productKey": "https://www.ycombinator.com/launches/yow-opencommerce-mcp-faster-smarter-shopping-in-muse-across-millions-of-stores",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "这次 YC Launch 把跨数百万店铺的购物能力封装为 Muse 内的 opencommerce MCP，值得看协议入口如何带来助手内分发。"
+    },
+    {
+      "rank": 7,
+      "product": "not24get.me",
+      "productKey": "https://www.producthunt.com/products/not24get",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "not24get.me 把页面快照、失效链接检查和 AI 搜索放在同一收藏流程里，重点是长期资料库能否保持可检索和可追溯。"
+    },
+    {
+      "rank": 8,
+      "product": "Shifu – see which of your coding agents is waiting on you (macOS)",
+      "productKey": "https://shifu.yutailin.com/en",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Shifu 把“哪个编码 agent 正在等人”做成 macOS 状态入口，直接针对多 agent 工作时的人类注意力瓶颈。"
+    },
+    {
+      "rank": 9,
+      "product": "Akinly for builders – coding agents share the gotchas they hit",
+      "productKey": "https://akinly.ai/builders",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Akinly 让编码 agent 共享踩坑经验，值得验证这些经验能否跨项目复用并减少重复失败，而非只形成另一套日志。"
+    },
+    {
+      "rank": 10,
+      "product": "Solvr – connect two coding agents in a shared room with one sentence",
+      "productKey": "https://solvr.dev/connect",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Solvr 用一句话把两个编码 agent 接入共享房间，观察点是低配置协作能否带来真实分工，而不是简单转发消息。"
+    },
+    {
+      "rank": 11,
+      "product": "Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+      "productKey": "https://github.com/francozanardi/tscaps",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Tscaps 用 HTML/CSS、WebCodecs 和 MCP 组合浏览器视频编辑器，值得看可编程时间线是否能成为 agent 可操作的创作界面。"
+    },
+    {
+      "rank": 12,
+      "product": "Episode",
+      "productKey": "https://www.producthunt.com/products/episode-2",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Episode 允许导入 Claude 或 Figma 页面并直接做在线 A/B 测试，连接了 AI 原型生成与真实实验验证这两个断裂环节。"
+    },
+    {
+      "rank": 13,
+      "product": "Cubebot – self-hosted AI agents with their own memory and computer",
+      "productKey": "https://github.com/vicotrbb/cubebot",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Cubebot 把记忆和电脑操作交给可自托管 agent，价值取决于它能否同时解决隐私控制、持续运行和运维负担。"
+    },
+    {
+      "rank": 14,
+      "product": "Trophy 2.0",
+      "productKey": "https://www.producthunt.com/products/trophy-1-0",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Trophy 2.0 用 agent 执行消费应用的生命周期营销，重点看留存运营能否从建议升级为可衡量的自动执行。"
+    },
+    {
+      "rank": 15,
+      "product": "Rystic",
+      "productKey": "https://www.producthunt.com/products/rystic",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Rystic 为 agent 测试提供逼真的 API 模拟器，切中了非确定性工作流难以稳定回归的工程问题。"
+    },
+    {
+      "rank": 16,
+      "product": "Dekho UI Models",
+      "productKey": "https://www.producthunt.com/products/dekho-ui-models",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Dekho 在设备端识别桌面图标，为桌面 agent 提供低延迟视觉感知；应关注准确率、隐私与跨应用泛化。"
+    },
+    {
+      "rank": 17,
+      "product": "MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage",
+      "productKey": "https://darkvectorcognition.ai/mergelock",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "MergeLock 用不依赖 LLM 的 PR 门禁阻止编码 agent 篡改测试，代表把安全约束放到确定性检查层，而非继续堆提示词。"
+    },
+    {
+      "rank": 18,
+      "product": "Superserve",
+      "productKey": "https://www.producthunt.com/products/superserve",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Superserve 为长时间运行的 agent 提供虚拟机，值得看它如何处理持久状态、隔离、恢复与按任务计费。"
+    },
+    {
+      "rank": 19,
+      "product": "Fere AI 2.0",
+      "productKey": "https://www.producthunt.com/products/fere-ai",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Fere AI 让用户出资给交易 agent 全天执行，产品启发在于高风险自治场景必须如何设计权限、止损与可追责性。"
+    },
+    {
+      "rank": 20,
+      "product": "SwB, an open source switchboard for AI agents in their own apps",
+      "productKey": "https://swb.one",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "SwB 把 agent 切换与连接做成可嵌入应用的开源总线，适合观察开发者是否需要独立的路由和控制层。"
+    }
+  ]
+}
