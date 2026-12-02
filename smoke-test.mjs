@@ -5099,11 +5099,11 @@ function testYcLaunchParserFixture() {
   const payload = {
     hits: [
       {
-        title: "Parrot - AI-native OS for auto repair shops",
+        title: "Jet - A computer use agent that's up to 24x faster than standard ones",
         tagline: "Agents call insurers, suppliers, and customers to run the shop on autopilot.",
         slug: "QdR-parrot-ai-native-os-for-auto-repair-shops",
         created_at: "2026-06-01T21:18:27.384Z",
-        company: { name: "Parrot" }
+        company: { name: "ReasonBlocks" }
       },
       {
         title: "Old AI launch",
@@ -5127,7 +5127,7 @@ function testYcLaunchParserFixture() {
     new Date("2026-06-02T08:00:00+08:00")
   );
   assert.equal(items.length, 1, "YC parser should keep AI-relevant launches inside the window");
-  assert.equal(items[0].product, "Parrot");
+  assert.equal(items[0].product, "Jet", "YC launch title should identify the launched product when the company name differs");
   assert.equal(items[0].source, "yc_launch");
   assert.match(items[0].evidence, /YC Launch/);
 }

@@ -1,0 +1,1246 @@
+{
+  "date": "2026-12-01",
+  "sourceUrl": "https://www.producthunt.com/leaderboard/daily/2026/12/1/all",
+  "capturedAt": "2026-12-02T16:22:28.658Z",
+  "captureMethod": "Official leaderboard visible DOM via authenticated ego-browser",
+  "rawCount": 96,
+  "products": [
+    {
+      "rank": 1,
+      "name": "Obvious",
+      "url": "https://www.producthunt.com/products/obvious",
+      "tagline": "Build your dream software factory",
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 63,
+      "votes": 349
+    },
+    {
+      "rank": 2,
+      "name": "One",
+      "url": "https://www.producthunt.com/products/one-11",
+      "tagline": "The trust layer for AI agents",
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 42,
+      "votes": 292
+    },
+    {
+      "rank": 3,
+      "name": "RELAI Agent Eval Loop",
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "tagline": "Make your coding agent measurably better at your codebase",
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 27,
+      "votes": 224
+    },
+    {
+      "rank": 4,
+      "name": "Mistral Clipstral",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "tagline": "Mistral's 1.2B open model for multimodal retrieval",
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "comments": 6,
+      "votes": 213
+    },
+    {
+      "rank": 5,
+      "name": "Xiaomi-Lens-0",
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "tagline": "A 4B open model that points to objects at pixel level",
+      "topics": [
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "comments": 5,
+      "votes": 147
+    },
+    {
+      "rank": 6,
+      "name": "Hexby.ai",
+      "url": "https://www.producthunt.com/products/hexby-ai",
+      "tagline": "Design directly in your codebase with your agents & team",
+      "topics": [
+        "Design Tools",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 46,
+      "votes": 141
+    },
+    {
+      "rank": 7,
+      "name": "Human+",
+      "url": "https://www.producthunt.com/products/human-6",
+      "tagline": "AI roleplay for sales, management & difficult conversations.",
+      "topics": [
+        "Artificial Intelligence",
+        "Tech",
+        "Human Resources"
+      ],
+      "comments": 12,
+      "votes": 119
+    },
+    {
+      "rank": 8,
+      "name": "Orthogonal",
+      "url": "https://www.producthunt.com/products/orthogonal",
+      "tagline": "The data marketplace for agents",
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 24,
+      "votes": 114
+    },
+    {
+      "rank": 9,
+      "name": "Corner.Cool",
+      "url": "https://www.producthunt.com/products/corner-cool",
+      "tagline": "Build a pixel shop on an endless internet street",
+      "topics": [
+        "Design Tools",
+        "Website Builder",
+        "Digital Art"
+      ],
+      "comments": 27,
+      "votes": 107
+    },
+    {
+      "rank": 10,
+      "name": "Apple Music Replay ’26",
+      "url": "https://www.producthunt.com/products/apple",
+      "tagline": "Your 2026 in music, and every year before it",
+      "topics": [
+        "Music",
+        "Apple"
+      ],
+      "comments": 4,
+      "votes": 101
+    },
+    {
+      "rank": 11,
+      "name": "RecPix",
+      "url": "https://www.producthunt.com/products/recpix",
+      "tagline": "Your AI agent records and edits your product tutorials",
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Video"
+      ],
+      "comments": 16,
+      "votes": 96
+    },
+    {
+      "rank": 12,
+      "name": "Jinko",
+      "url": "https://www.producthunt.com/products/jinko",
+      "tagline": "Travel search and booking infrastructure for AI agents",
+      "topics": [
+        "Travel",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 12,
+      "votes": 95
+    },
+    {
+      "rank": 13,
+      "name": "Excellent",
+      "url": "https://www.producthunt.com/products/excellent-for-mac",
+      "tagline": "Find and stop what your AI agents get wrong",
+      "topics": [
+        "Developer Tools",
+        "Security"
+      ],
+      "comments": 10,
+      "votes": 89
+    },
+    {
+      "rank": 14,
+      "name": "OAuth Apps by Context.dev",
+      "url": "https://www.producthunt.com/products/context-dev",
+      "tagline": "Let users bring their own web data credits to your app",
+      "topics": [
+        "API",
+        "Developer Tools"
+      ],
+      "comments": 2,
+      "votes": 89
+    },
+    {
+      "rank": 15,
+      "name": "keypaste",
+      "url": "https://www.producthunt.com/products/keypaste-2",
+      "tagline": "Passwords, keys and AI agent access in one file you own",
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Password manager"
+      ],
+      "comments": 11,
+      "votes": 89
+    },
+    {
+      "rank": 16,
+      "name": "returnmd",
+      "url": "https://www.producthunt.com/products/returnmd",
+      "tagline": "See which AI agents visit your website & serve them markdown",
+      "topics": [
+        "Analytics",
+        "Marketing",
+        "Developer Tools"
+      ],
+      "comments": 21,
+      "votes": 88
+    },
+    {
+      "rank": 17,
+      "name": "Busybee",
+      "url": "https://www.producthunt.com/products/busybee-4",
+      "tagline": "Your spending, sorted for people too busy to track it",
+      "topics": [
+        "Productivity",
+        "Fintech",
+        "Personal Finance"
+      ],
+      "comments": 2,
+      "votes": 84
+    },
+    {
+      "rank": 18,
+      "name": "VideoGen ChatGPT Plugin",
+      "url": "https://www.producthunt.com/products/videogen",
+      "tagline": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+      "topics": [
+        "Social Media",
+        "Marketing",
+        "Video"
+      ],
+      "comments": 7,
+      "votes": 81
+    },
+    {
+      "rank": 19,
+      "name": "TrueDraft CAD",
+      "url": "https://www.producthunt.com/products/truedraft-cad",
+      "tagline": "Open-source 2D/3D multi-story floor plan CAD in your browser",
+      "topics": [
+        "Design Tools",
+        "Productivity",
+        "Open Source"
+      ],
+      "comments": 11,
+      "votes": 81
+    },
+    {
+      "rank": 20,
+      "name": "Orchestra Personal",
+      "url": "https://www.producthunt.com/products/orchestra-personal",
+      "tagline": "One shared memory for your AI chats, coding sessions & files",
+      "topics": [
+        "Chrome Extensions",
+        "Productivity",
+        "Developer Tools"
+      ],
+      "comments": 11,
+      "votes": 79
+    },
+    {
+      "rank": 21,
+      "name": "Dear Santa",
+      "url": "https://www.producthunt.com/products/dear-santa-2",
+      "tagline": "Personalized Santa video that says your child's name",
+      "topics": [
+        "Parenting",
+        "Kids",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 78
+    },
+    {
+      "rank": 22,
+      "name": "Papaya",
+      "url": "https://www.producthunt.com/products/papaya-5",
+      "tagline": "Continuously improve the quality of your AI agents",
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 7,
+      "votes": 77
+    },
+    {
+      "rank": 23,
+      "name": "Chores with Friends",
+      "url": "https://www.producthunt.com/products/chores-with-friends",
+      "tagline": "Call a friend while you clean",
+      "topics": [
+        "iOS",
+        "Lifestyle",
+        "Social Networking"
+      ],
+      "comments": 6,
+      "votes": 77
+    },
+    {
+      "rank": 24,
+      "name": "KCAP Desktop App",
+      "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
+      "tagline": "Shared memory for coding agents, on your own machine",
+      "topics": [
+        "Privacy",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 12,
+      "votes": 75
+    },
+    {
+      "rank": 25,
+      "name": "Manicule",
+      "url": "https://www.producthunt.com/products/manicule",
+      "tagline": "Point at your screen with a little hand on a stick",
+      "topics": [
+        "Mac",
+        "Design Tools",
+        "Productivity"
+      ],
+      "comments": 2,
+      "votes": 75
+    },
+    {
+      "rank": 26,
+      "name": "Nevermind",
+      "url": "https://www.producthunt.com/products/nevermind-2",
+      "tagline": "The agent-native knowledge base",
+      "topics": [
+        "Productivity",
+        "Notes",
+        "Artificial Intelligence"
+      ],
+      "comments": 10,
+      "votes": 76
+    },
+    {
+      "rank": 27,
+      "name": "Besydr",
+      "url": "https://www.producthunt.com/products/besydr",
+      "tagline": "A self-learning supervisor for coding agents",
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 9,
+      "votes": 74
+    },
+    {
+      "rank": 28,
+      "name": "Watari",
+      "url": "https://www.producthunt.com/products/watari",
+      "tagline": "Turn support tickets into draft PRs and customer updates",
+      "topics": [
+        "Customer Success",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 8,
+      "votes": 73
+    },
+    {
+      "rank": 29,
+      "name": "Hope You Come",
+      "url": "https://www.producthunt.com/products/hope-you-come",
+      "tagline": "Beautiful event invitations in a few clicks or via MCP",
+      "topics": [
+        "Productivity",
+        "Events",
+        "Calendar"
+      ],
+      "comments": 3,
+      "votes": 70
+    },
+    {
+      "rank": 30,
+      "name": "ViNote",
+      "url": "https://www.producthunt.com/products/vinote",
+      "tagline": "Auto Note Taker for Google Meet, Zoom and Teams",
+      "topics": [
+        "Task Management",
+        "Meetings",
+        "Business"
+      ],
+      "comments": 6,
+      "votes": 71
+    },
+    {
+      "rank": 31,
+      "name": "York",
+      "url": "https://www.producthunt.com/products/york",
+      "tagline": "Sync and share your agent files",
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 2,
+      "votes": 71
+    },
+    {
+      "rank": 32,
+      "name": "Conviction",
+      "url": "https://www.producthunt.com/products/conviction-4",
+      "tagline": "Describe a market idea, backtest it, let AI agents trade it",
+      "topics": [
+        "Fintech",
+        "Investing",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 70
+    },
+    {
+      "rank": 33,
+      "name": "Tally",
+      "url": "https://www.producthunt.com/products/tally-15",
+      "tagline": "Your expenses, tracked by AI",
+      "topics": [
+        "Freelance",
+        "Fintech",
+        "Artificial Intelligence"
+      ],
+      "comments": 2,
+      "votes": 70
+    },
+    {
+      "rank": 34,
+      "name": "AWS Quick Docs, Sheets & Slides",
+      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+      "tagline": "Amazon's AI-native alternative to Microsoft Office",
+      "topics": [
+        "Productivity",
+        "Spreadsheets",
+        "Artificial Intelligence"
+      ],
+      "comments": 2,
+      "votes": 69
+    },
+    {
+      "rank": 35,
+      "name": "Upgaze",
+      "url": "https://www.producthunt.com/products/upgaze",
+      "tagline": "A teleprompter in your MacBook's notch, right by the camera",
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Video"
+      ],
+      "comments": 9,
+      "votes": 69
+    },
+    {
+      "rank": 36,
+      "name": "Reckon",
+      "url": "https://www.producthunt.com/products/reckon-2",
+      "tagline": "a natural-language calculator",
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 68
+    },
+    {
+      "rank": 37,
+      "name": "Gander",
+      "url": "https://www.producthunt.com/products/gander",
+      "tagline": "Your own hands-free tour guide. Just look and ask!",
+      "topics": [
+        "iOS",
+        "Travel",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 69
+    },
+    {
+      "rank": 38,
+      "name": "Tend",
+      "url": "https://www.producthunt.com/products/tend-6",
+      "tagline": "let anyone book a paid meeting with you",
+      "topics": [
+        "Productivity",
+        "Meetings",
+        "Artificial Intelligence"
+      ],
+      "comments": 2,
+      "votes": 68
+    },
+    {
+      "rank": 39,
+      "name": "Browser Layer",
+      "url": "https://www.producthunt.com/products/browser-layer",
+      "tagline": "A terminal browser for AI agents",
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 4,
+      "votes": 67
+    },
+    {
+      "rank": 40,
+      "name": "CouchClash",
+      "url": "https://www.producthunt.com/products/couchclash",
+      "tagline": "Party trivia on your TV. Everyone plays on their phone.",
+      "topics": [
+        "iOS",
+        "Apple TV",
+        "Games"
+      ],
+      "comments": 9,
+      "votes": 66
+    },
+    {
+      "rank": 41,
+      "name": "Kaseta",
+      "url": "https://www.producthunt.com/products/kaseta-2",
+      "tagline": "Offline voice recorder that transcribes in 99 languages",
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 67
+    },
+    {
+      "rank": 42,
+      "name": "Raybeam",
+      "url": "https://www.producthunt.com/products/raybeam",
+      "tagline": "Share Part of Your Screen on macOS",
+      "topics": [
+        "Productivity",
+        "Menu Bar Apps",
+        "Video"
+      ],
+      "comments": 4,
+      "votes": 67
+    },
+    {
+      "rank": 43,
+      "name": "Samva",
+      "url": "https://www.producthunt.com/products/samva",
+      "tagline": "Give your AI agent an inbox and a WhatsApp number",
+      "topics": [
+        "Messaging",
+        "API",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 64
+    },
+    {
+      "rank": 44,
+      "name": "Eeveey",
+      "url": "https://www.producthunt.com/products/eeveey",
+      "tagline": "Where events become communities, and guests bring guests",
+      "topics": [
+        "Events",
+        "Social Networking",
+        "Community"
+      ],
+      "comments": 2,
+      "votes": 64
+    },
+    {
+      "rank": 45,
+      "name": "PromptBlox",
+      "url": "https://www.producthunt.com/products/promptblox",
+      "tagline": "Describe a Roblox game and AI builds it in your browser",
+      "topics": [
+        "Developer Tools",
+        "Games",
+        "Vibe coding"
+      ],
+      "comments": 2,
+      "votes": 63
+    },
+    {
+      "rank": 46,
+      "name": "Inba : Slack for Agents & Humans",
+      "url": "https://www.producthunt.com/products/inba",
+      "tagline": "A group chat where your AI agents share context",
+      "topics": [
+        "Productivity",
+        "Messaging",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 63
+    },
+    {
+      "rank": 47,
+      "name": "Rho Incorporation",
+      "url": "https://www.producthunt.com/products/rho",
+      "tagline": "Incorporate your LLC or Delaware C-corp today",
+      "topics": [
+        "Fintech",
+        "Tech"
+      ],
+      "comments": 2,
+      "votes": 63
+    },
+    {
+      "rank": 48,
+      "name": "Tably",
+      "url": "https://www.producthunt.com/products/tably-5",
+      "tagline": "A new way to type: autocomplete that knows your work",
+      "topics": [
+        "Productivity",
+        "Writing",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 61
+    },
+    {
+      "rank": 49,
+      "name": "Arcangel",
+      "url": "https://www.producthunt.com/products/arcangel-ai",
+      "tagline": "Snap a sketch, patent your idea and license it for income",
+      "topics": [
+        "iOS",
+        "Legal",
+        "Artificial Intelligence"
+      ],
+      "comments": 2,
+      "votes": 63
+    },
+    {
+      "rank": 50,
+      "name": "QuickVOC",
+      "url": "https://www.producthunt.com/products/quickvoc",
+      "tagline": "The CRM with an AI agent that answers, follows up and calls",
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence",
+        "CRM"
+      ],
+      "comments": 6,
+      "votes": 61
+    },
+    {
+      "rank": 51,
+      "name": "Wrap",
+      "url": "https://www.producthunt.com/products/wrap-for-mac",
+      "tagline": "The Mac recorder that knows what you did",
+      "topics": [
+        "Mac",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 61
+    },
+    {
+      "rank": 52,
+      "name": "DripRaven",
+      "url": "https://www.producthunt.com/products/dripraven",
+      "tagline": "Run WhatsApp campaigns from the AI you already use",
+      "topics": [
+        "Messaging",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 60
+    },
+    {
+      "rank": 53,
+      "name": "Atlaso Memory Gateway",
+      "url": "https://www.producthunt.com/products/atlaso",
+      "tagline": "One memory API for 300+ AI models",
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 61
+    },
+    {
+      "rank": 54,
+      "name": "Bare Page",
+      "url": "https://www.producthunt.com/products/bare-page",
+      "tagline": "One page for whatever you need to write down right now",
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Notes"
+      ],
+      "comments": 3,
+      "votes": 61
+    },
+    {
+      "rank": 55,
+      "name": "Responsly AI",
+      "url": "https://www.producthunt.com/products/responsly-ai",
+      "tagline": "AI that replies to your Google reviews for you",
+      "topics": [
+        "Customer Communication",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 59
+    },
+    {
+      "rank": 56,
+      "name": "Twinpane",
+      "url": "https://www.producthunt.com/products/deskbeam",
+      "tagline": "Your Mac and PC on iPhone and iPad, nothing to install",
+      "topics": [
+        "Productivity",
+        "Apple",
+        "Remote Work"
+      ],
+      "comments": 3,
+      "votes": 59
+    },
+    {
+      "rank": 57,
+      "name": "Aulopolis 2.0",
+      "url": "https://www.producthunt.com/products/aulopolis-slides",
+      "tagline": "Turn ideas into interactive web presentations with AI",
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Tech"
+      ],
+      "comments": 1,
+      "votes": 59
+    },
+    {
+      "rank": 58,
+      "name": "slsh.it",
+      "url": "https://www.producthunt.com/products/slsh-it",
+      "tagline": "Link shortener with safety checks, private stats and backups",
+      "topics": [
+        "Productivity",
+        "Analytics",
+        "Marketing"
+      ],
+      "comments": 1,
+      "votes": 60
+    },
+    {
+      "rank": 59,
+      "name": "AdLab AI",
+      "url": "https://www.producthunt.com/products/adlab-ai",
+      "tagline": "The ad tracker you run from Claude or ChatGPT",
+      "topics": [
+        "Analytics",
+        "Marketing",
+        "Advertising"
+      ],
+      "comments": 3,
+      "votes": 59
+    },
+    {
+      "rank": 60,
+      "name": "PromptFix 2.1",
+      "url": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
+      "tagline": "Better AI answers in one click, now on iPhone",
+      "topics": [
+        "iOS",
+        "Chrome Extensions",
+        "Productivity"
+      ],
+      "comments": 3,
+      "votes": 59
+    },
+    {
+      "rank": 61,
+      "name": "StandBy Mode Pro 2",
+      "url": "https://www.producthunt.com/products/standby-mode-pro",
+      "tagline": "Your charging Android as a bedside clock, now with alarms",
+      "topics": [
+        "Android",
+        "Productivity",
+        "Home"
+      ],
+      "comments": 1,
+      "votes": 56
+    },
+    {
+      "rank": 62,
+      "name": "Post Once",
+      "url": "https://www.producthunt.com/products/post-once",
+      "tagline": "Automatic cross-posting: post on one app, repost to all",
+      "topics": [
+        "Social Media",
+        "Marketing automation",
+        "Influencer marketing"
+      ],
+      "comments": 7,
+      "votes": 33
+    },
+    {
+      "rank": 63,
+      "name": "aSERP",
+      "url": "https://www.producthunt.com/products/aserp",
+      "tagline": "Brand visibility monitoring & optimization for AI search",
+      "topics": [
+        "Marketing",
+        "SEO",
+        "Artificial Intelligence"
+      ],
+      "comments": 6,
+      "votes": 18
+    },
+    {
+      "rank": 64,
+      "name": "AI Mic Quality Checker by oto",
+      "url": "https://www.producthunt.com/products/ai-mic-quality-checker-by-oto",
+      "tagline": "Score your mic 1 to 5 and hear how you sound on calls",
+      "topics": [
+        "Artificial Intelligence",
+        "Remote Work",
+        "Audio"
+      ],
+      "comments": 3,
+      "votes": 15
+    },
+    {
+      "rank": 65,
+      "name": "Hyvo",
+      "url": "https://www.producthunt.com/products/hyvo",
+      "tagline": "Your AI agent is now your social media manager",
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence",
+        "Social media marketing"
+      ],
+      "comments": 8,
+      "votes": 15
+    },
+    {
+      "rank": 66,
+      "name": "ButterShot",
+      "url": "https://www.producthunt.com/products/buttershot",
+      "tagline": "Ship 10x faster with your AI. Buttery smooth.",
+      "topics": [
+        "Mac",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 15
+    },
+    {
+      "rank": 67,
+      "name": "Hashentic",
+      "url": "https://www.producthunt.com/products/hashentic",
+      "tagline": "Let customers verify your products with one tap",
+      "topics": [
+        "Android",
+        "SaaS",
+        "E-Commerce"
+      ],
+      "comments": 2,
+      "votes": 12
+    },
+    {
+      "rank": 68,
+      "name": "HyperBody",
+      "url": "https://www.producthunt.com/products/hyperbody",
+      "tagline": "AI Physique Analysis and Fitness Coaching",
+      "topics": [
+        "Android",
+        "iOS",
+        "Health & Fitness"
+      ],
+      "comments": 3,
+      "votes": 12
+    },
+    {
+      "rank": 69,
+      "name": "Shortlistd",
+      "url": "https://www.producthunt.com/products/shortlistd-3",
+      "tagline": "AI that tailors your CV to each job in about a minute",
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Career"
+      ],
+      "comments": 1,
+      "votes": 10
+    },
+    {
+      "rank": 70,
+      "name": "RELIABL.IT",
+      "url": "https://www.producthunt.com/products/reliabl-it",
+      "tagline": "The Management Operating System for the AI-Powered Company",
+      "topics": [
+        "SaaS",
+        "Operations"
+      ],
+      "comments": 3,
+      "votes": 8
+    },
+    {
+      "rank": 71,
+      "name": "Daoco",
+      "url": "https://www.producthunt.com/products/daoco",
+      "tagline": "Brand and marketing system for you and your AI agents",
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence",
+        "Social media marketing"
+      ],
+      "comments": 1,
+      "votes": 7
+    },
+    {
+      "rank": 72,
+      "name": "Dinoctor",
+      "url": "https://www.producthunt.com/products/dinoctor",
+      "tagline": "Type an idea. Claude directs the whole animated video.",
+      "topics": [
+        "YouTube",
+        "Animation",
+        "Video"
+      ],
+      "comments": 10,
+      "votes": 6
+    },
+    {
+      "rank": 73,
+      "name": "Jira Governance Suite",
+      "url": "https://www.producthunt.com/products/jira-governance-suite",
+      "tagline": "Enforce software delivery governance in Jira Cloud",
+      "topics": [
+        "Productivity",
+        "SaaS",
+        "Developer Tools"
+      ],
+      "comments": 3,
+      "votes": 5
+    },
+    {
+      "rank": 74,
+      "name": "Talk2Post",
+      "url": "https://www.producthunt.com/products/talk2post",
+      "tagline": "Say it out loud, get a LinkedIn post",
+      "topics": [
+        "Productivity",
+        "Social Media",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 6
+    },
+    {
+      "rank": 75,
+      "name": "Directory Ideas 2.0",
+      "url": "https://www.producthunt.com/products/directoryideas-ai",
+      "tagline": "Find a directory idea worth building, then launch it",
+      "topics": [
+        "SEO",
+        "SaaS",
+        "Maker Tools"
+      ],
+      "comments": 3,
+      "votes": 6
+    },
+    {
+      "rank": 76,
+      "name": "TechBro Jobs",
+      "url": "https://www.producthunt.com/products/techbro-jobs",
+      "tagline": "Every tech job, straight from the company's own board",
+      "topics": [
+        "Browser Extensions",
+        "Hiring",
+        "Career"
+      ],
+      "comments": 3,
+      "votes": 5
+    },
+    {
+      "rank": 77,
+      "name": "Cohulo",
+      "url": "https://www.producthunt.com/products/cohulo",
+      "tagline": "Stop Losing Sales on Your Landing Page | Cohulo",
+      "topics": [
+        "Design Tools",
+        "Marketing",
+        "SEO"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 78,
+      "name": "Jellykit",
+      "url": "https://www.producthunt.com/products/jellykit-2",
+      "tagline": "540+ Free Online Tools, No signup, Privacy first",
+      "topics": [
+        "Productivity",
+        "Privacy",
+        "Developer Tools"
+      ],
+      "comments": 3,
+      "votes": 10
+    },
+    {
+      "rank": 79,
+      "name": "Textile Designer AI",
+      "url": "https://www.producthunt.com/products/textile-designer-ai",
+      "tagline": "Print-ready textile files: repeats, print size, screens",
+      "topics": [
+        "Design Tools",
+        "Fashion",
+        "Artificial Intelligence"
+      ],
+      "comments": 2,
+      "votes": 10
+    },
+    {
+      "rank": 80,
+      "name": "PeTal Memory",
+      "url": "https://www.producthunt.com/products/petal-memory",
+      "tagline": "Never lose your AI prompts again Save your project",
+      "topics": [
+        "Productivity",
+        "Developer Tools"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 81,
+      "name": "SyntaxAI",
+      "url": "https://www.producthunt.com/products/syntaxai",
+      "tagline": "AI developer notebook for Chrome & Firefox",
+      "topics": [
+        "Chrome Extensions",
+        "Productivity",
+        "Developer Tools"
+      ],
+      "comments": 4,
+      "votes": 6
+    },
+    {
+      "rank": 82,
+      "name": "jev-curate",
+      "url": "https://www.producthunt.com/products/jev-curate",
+      "tagline": "Filter LLM training data with typed AI judgments",
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 83,
+      "name": "RushDB",
+      "url": "https://www.producthunt.com/products/rushdb",
+      "tagline": "The database for AI",
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 84,
+      "name": "SliderView",
+      "url": "https://www.producthunt.com/products/sliderview",
+      "tagline": "Play Instagram profiles and Saved collections as slideshows",
+      "topics": [
+        "Chrome Extensions",
+        "Social Media"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 85,
+      "name": "Hiresome",
+      "url": "https://www.producthunt.com/products/hiresome",
+      "tagline": "AI ATS for Staffing & Recruitment Consultancies",
+      "topics": [
+        "Android",
+        "Chrome Extensions",
+        "Hiring"
+      ],
+      "comments": 2,
+      "votes": 6
+    },
+    {
+      "rank": 86,
+      "name": "Living Stones",
+      "url": "https://www.producthunt.com/products/living-stones",
+      "tagline": "Make gratitude journaling seamless, fun, and rewarding",
+      "topics": [
+        "Android",
+        "Health & Fitness",
+        "Writing"
+      ],
+      "comments": 3,
+      "votes": 4
+    },
+    {
+      "rank": 87,
+      "name": "Capsy",
+      "url": "https://www.producthunt.com/products/capsy-2",
+      "tagline": "Take a screenshot or record, mark it up, share everyone",
+      "topics": [
+        "Mac",
+        "Design Tools",
+        "Productivity"
+      ],
+      "comments": 1,
+      "votes": 4
+    },
+    {
+      "rank": 88,
+      "name": "Spaces.fm",
+      "url": "https://www.producthunt.com/products/spaces-fm-beta",
+      "tagline": "Ambient sound with a short practice on top. Free to start.",
+      "topics": [
+        "Productivity",
+        "Music",
+        "Meditation"
+      ],
+      "comments": 1,
+      "votes": 4
+    },
+    {
+      "rank": 91,
+      "name": "bubble",
+      "url": "https://www.producthunt.com/products/bubble-6",
+      "tagline": "Built for seamless collaboration between devs and designers",
+      "topics": [
+        "Design Tools",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 4
+    },
+    {
+      "rank": 93,
+      "name": "MedTech :breach",
+      "url": "https://www.producthunt.com/products/medtech-breach",
+      "tagline": "Advisory for MedTech Founders",
+      "topics": [
+        "Tech",
+        "Medical",
+        "Health"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 94,
+      "name": "Marigold AI",
+      "url": "https://www.producthunt.com/products/marigold-ai",
+      "tagline": "An AI agent for wedding guest coordination on WhatsApp",
+      "topics": [
+        "Messaging",
+        "Events",
+        "Artificial Intelligence"
+      ],
+      "comments": 3,
+      "votes": 4
+    },
+    {
+      "rank": 95,
+      "name": "Riro Feed",
+      "url": "https://www.producthunt.com/products/riro-feed",
+      "tagline": "Surveys, NPS and testimonials, synced to your CRM",
+      "topics": [
+        "Customer Success",
+        "Marketing",
+        "SaaS"
+      ],
+      "comments": 1,
+      "votes": 5
+    },
+    {
+      "rank": 96,
+      "name": "Rift Design System",
+      "url": "https://www.producthunt.com/products/rift-design-system",
+      "tagline": "The open-source, AI-native design system",
+      "topics": [
+        "Design Tools",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "comments": 1,
+      "votes": 3
+    },
+    {
+      "rank": 97,
+      "name": "TinyPivot Studio",
+      "url": "https://www.producthunt.com/products/tinypivot-studio",
+      "tagline": "A new local-first data IDE sidecar for AI agents",
+      "topics": [
+        "Analytics",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "comments": 1,
+      "votes": 3
+    },
+    {
+      "rank": 99,
+      "name": "Anonivo",
+      "url": "https://www.producthunt.com/products/anonivo",
+      "tagline": "Every tab gets its own country, IP, email and phone number",
+      "topics": [
+        "Productivity",
+        "Privacy",
+        "YouTube"
+      ],
+      "comments": 1,
+      "votes": 3
+    },
+    {
+      "rank": 100,
+      "name": "Transvct",
+      "url": "https://www.producthunt.com/products/transvct",
+      "tagline": "Intelligent Payments, Operations and Management",
+      "topics": [
+        "Fintech",
+        "Artificial Intelligence",
+        "Money"
+      ],
+      "comments": 1,
+      "votes": 3
+    }
+  ]
+}

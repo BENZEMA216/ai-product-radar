@@ -1388,14 +1388,15 @@ export function parseYcLaunchesPayload(payload, start, end) {
   for (const hit of launches) {
     const title = hit.title || "";
     const tagline = hit.tagline || "";
-    const company = hit.company?.name || hit.company?.slug || clean(title.split(/\s+[–|-]\s+/)[0]);
+    const launchName = clean(title.split(/\s+[–|-]\s+/)[0]);
+    const company = hit.company?.name || hit.company?.slug || launchName;
     const createdAt = hit.created_at || "";
     const slug = hit.slug || "";
     if (!slug || !withinWindow(createdAt, start, end)) continue;
     if (!isRelevant(`${title} ${tagline} ${company}`)) continue;
     const link = `https://www.ycombinator.com/launches/${slug}`;
     candidates.push({
-      product: clean(company || title),
+      product: clean(launchName || company || title),
       link,
       type: "新产品",
       did: `YC Launch 在 ${createdAt} 发布：${clean(title)}${tagline ? ` — ${clean(tagline)}` : ""}`,

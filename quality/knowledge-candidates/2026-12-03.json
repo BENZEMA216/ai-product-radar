@@ -1,0 +1,415 @@
+{
+  "generatedAt": "2026-12-02T16:12:58.895Z",
+  "date": "2026-12-03",
+  "items": [
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "GLM 5.4 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "author": "Jerilyn Zheng",
+      "summary": "GLM 5.4 from Z.ai is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture. GLM 5.4 is available on AI Gateway with Zero Data Retention . Use the team-wide ZDR setting to route requests only to ZDR providers. The Loop Transformer runs a shared block of layers twice per forward pass, so the model reasons more deeply without adding parameters. Z.ai reports that part of the reasoning moves from visible thinking tokens into that second pass, which shortens the chain of thought. It also notes that on some hard tasks the model can still reason for a long time before answering. Unlike earlier GLM flagship models, GLM 5.4 accepts image input. Z.ai pairs the improved vision with what it calls generalized coding: writing code to produce videos and games, build 3D scenes, and do CAD-style mechanical design, not just conventional software. It keeps a 1M-token context window, with caching and sparse attention designed to keep long-context requests efficient, and supports tool calling, structured outputs, and prompt caching. Use zai/glm-5.4 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select zai/glm-5.4 in the agent. See the coding agents guide for details. Try GLM 5.4 in the model playground . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway. Read more",
+      "evidenceLink": "",
+      "score": 88.12740287698412,
+      "core": "GLM 5.4 from Z.ai is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture. GLM 5.4 is available on AI Gateway with Zero Data Retention . Use the team-wide ZDR setting to route requests only to ZDR providers. The Loop Transformer runs a shared block of layers twice per forward pass, so the model reasons more deeply w…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "author": "Jerilyn Zheng",
+      "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support triage. The model always reasons before it answers, and you can set reasoning effort from low to max. It has a 1M-token context window and supports tool calling, structured outputs, and prompt caching, with text input. It is served through Amazon Bedrock. Use amazon/ergo-1.0 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select amazon/ergo-1.0 in the agent. See the coding agents guide for details. Try Ergo 1.0 in the model playground . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway. Read more",
+      "evidenceLink": "",
+      "score": 88.12740287698412,
+      "core": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structure…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "publishedAt": "2026-12-01T17:52:30.000Z",
+      "author": "mtw14 https://news.ycombinator.com/user?id=mtw14",
+      "summary": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50718402",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 1683,
+        "comments": 657
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 80.5850848229422,
+      "core": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "simon_willison",
+      "source": "Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "author": "",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. And on fears of AI takeover (at 1:04:49 : The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen. And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on. If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening. That's a very optimistic take on all of this. But I do think it's important to remember that stuff does not just happen to people, people happen to everything else . We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) You are only seeing the long-form articles from my blog. Subscribe to /atom/everything/ to get all of my posts, or take a look at my other subscription options .",
+      "evidenceLink": "",
+      "score": 79.41091478174603,
+      "core": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here aro…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "nvidia_developer",
+      "source": "NVIDIA Technical Blog",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "publishedAt": "2026-12-01T19:58:05.000Z",
+      "author": "Seth Weidman",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "evidenceLink": "",
+      "score": 72.45924811507936,
+      "core": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+      "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "author": "Tara Brady President, Google Cloud EMEA",
+      "summary": "At Google Cloud, we are committed to upholding the highest standards of security, compliance, and digital sovereignty to foster trust across regulated customers including defense ministries, public sector institutions, and allied commands. Google Cloud has achieved official security approval for NATO Restricted workloads under the NATO D32 framework. This approval was granted by Spain’s National Security Office (ONS) and the National Cryptologic Center (CCN) to support NATO Unclassified (NU) and NATO Restricted (NR) workloads for in-scope Google Cloud services under the NATO Technical and Implementation Directive for the Protection of NATO Information within Public Cloud-Based Communication and Information Systems (Directive 32 or D32). This milestone means that defense ministries and partners across NATO can leverage the scale and power of Google Cloud to modernize operations, improve logistics, and accelerate secure information sharing across member nations. Deploying workloads in a commercial cloud environment requires aligning with Directive 32, which specifies the baseline security requirements for public cloud services supporting NATO Unclassified (NU), NATO Restricted (NR) and Spain’s national equivalent, Difusión Limitada (DL) classification levels. From platform approval to mission-ready systems: Enforcing compliance in authorized geographic regions Google Cloud is dedicated to streamlining how regulated entities and defense organizations govern, configure, and audit their workloads to satisfy strict regulatory requirements. To help defense organizations address these jurisdictional requirements, Google Cloud implements preventative guardrails via the NATO Data Boundary using Assured Workloads controls at the folder or project level. Organizations can enforce sovereignty and location guardrails across the following key domains for covered services: Data residency at rest: Confine compute, storage, databases, and workloads to a designated national cloud region — such as Madrid for Spain, or other approved regions across NATO member nations — preventing the deployment or storage of in-scope resource data outside the authorized boundary. Data residency for ML processing: Confine ML processing operations to only regions within NATO member countries via a designated cloud jurisdiction — such as the United States or European Union — preventing ML processing operations of in-scope data for select models outside the authorized boundary. Regionalized management and services endpoints: Restrict Google Cloud services usage, and use a regionalized endpoint, so that day-to-day workload management remains anchored within the target region. In-country encryption key control: Enforce in-region customer-managed encryption keys (CMEK) backed by regional cloud KMS/HSM clusters to keep cryptographic keys isolated within approved regions. Localized audit logging: Restrict default and required Cloud Logging buckets to approved NATO regions and disable non-compliant logging features; customers can additionally enable Data Access audit logs and configure locked log buckets with custom multi-year retention policies to meet national audit requirements. NATO-aligned support routing: Support access controls are set to personnel physically located within approved NATO jurisdictions, aligning support operations with national and alliance location requirements. Access transparency: Record the actions that Google personnel take when accessing customer data. Access transparency log entries include details such as the affected resource and action, the time of the action, the reason for the action, and information about the accessor. Accelerating the Future of Collective Security With this approval NATO Data Boundary Google Cloud provides an open, modern, and sovereign digital foundation for NATO member states. Defense leaders can now securely adopt sovereign AI, multi-domain analytics, and collaborative operational systems backed by national and allied security accreditations. To learn more about how Google Cloud supports defense and public sector compliance requirements, connect with your Google Cloud Public Sector representative or explore our Data Boundary documentation.",
+      "evidenceLink": "",
+      "score": 66.84168859126984,
+      "core": "At Google Cloud, we are committed to upholding the highest standards of security, compliance, and digital sovereignty to foster trust across regulated customers including defense ministries, public sector institutions, and allied commands. Google Cloud has achieved official security approval for NATO Restricted workloads under the NATO D32 framework. This approval was granted by Spain’s National Security Office (ONS…",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "microsoft_agent_framework",
+      "source": "Microsoft Agent Framework",
+      "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+      "link": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga",
+      "publishedAt": "2026-12-01T16:49:06.000Z",
+      "author": "Tamir Dresher",
+      "summary": "Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability. The post Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework appeared first on Microsoft Agent Framework .",
+      "evidenceLink": "",
+      "score": 64.19537906746031,
+      "core": "Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability. The post Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of …",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "rerun_agent_engineering",
+      "source": "Rerun Engineering",
+      "title": "The AI Agent Loop Explained: How Agents Think, Act, Observe and Stop",
+      "link": "https://rerun.build/blog/agent-loop",
+      "publishedAt": "2026-12-02T05:05:52.000Z",
+      "author": "",
+      "summary": "How the agent loop works, the five stop conditions every production loop needs, what runaway loops cost, and how to keep a human approval inside the cycle.",
+      "evidenceLink": "",
+      "score": 62.06692668650794,
+      "core": "How the agent loop works, the five stop conditions every production loop needs, what runaway loops cost, and how to keep a human approval inside the cycle.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "red_hat_ai_engineering",
+      "source": "Red Hat Developer · AI",
+      "title": "Securing AI agent tool calls at the gateway with NeMo Guardrails",
+      "link": "https://developers.redhat.com/articles/2026/12/02/securing-ai-agent-tool-calls-at-the-gateway-with-nemo-guardrails",
+      "publishedAt": "2026-12-02T14:32:03.000Z",
+      "author": "David Martin, Christina Xu",
+      "summary": "You've deployed an MCP gateway. OAuth tokens restrict which callers can reach which tools. Authorization policies scope each agent to the servers it needs. Rate limits are in place. Your security checklist says done. Then an agent in your environment opens a provisioning ticket nobody asked it to open. The call was authenticated. The tool was authorized. The post Securing AI agent tool calls at the gateway with NeMo Guardrails appeared first on Red Hat Developer .",
+      "evidenceLink": "",
+      "score": 61.47984335317461,
+      "core": "You've deployed an MCP gateway. OAuth tokens restrict which callers can reach which tools. Authorization policies scope each agent to the servers it needs. Rate limits are in place. Your security checklist says done. Then an agent in your environment opens a provisioning ticket nobody asked it to open. The call was authenticated. The tool was authorized. The post Securing AI agent tool calls at the gateway with NeMo…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "link": "https://caveman.so/news/introducing-caveling-2-mini",
+      "publishedAt": "2026-12-01T21:20:01.000Z",
+      "author": "cobychapple https://news.ycombinator.com/user?id=cobychapple",
+      "summary": "Caveling-2-Mini is Inkling-2-Mini post-trained to reason in fewer tokens. At xhigh effort across 9 text and 1M long-context benchmarks it keeps 100.5% of base accuracy with 43.1% fewer reasoning tokens. Open weights, Apache-2.0.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50721160",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 148,
+        "comments": 18
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 60.34133745269719,
+      "core": "Caveling-2-Mini is Inkling-2-Mini post-trained to reason in fewer tokens. At xhigh effort across 9 text and 1M long-context benchmarks it keeps 100.5% of base accuracy with 43.1% fewer reasoning tokens. Open weights, Apache-2.0.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "red_hat_ai_engineering",
+      "source": "Red Hat Developer · AI",
+      "title": "Testing AI agents for malicious tool call generation with garak",
+      "link": "https://developers.redhat.com/articles/2026/12/02/testing-ai-agents-malicious-tool-call-generation-garak",
+      "publishedAt": "2026-12-02T14:19:50.000Z",
+      "author": "Muneeza Azmat, Alessandro Beltramo, Sai Chandra Pandraju",
+      "summary": "When our customers deploy AI agents in enterprise applications, one of the first questions they ask is how to assess and manage the risks that come with giving an agent access to their data and tools. Reviewing user prompts and model responses helps identify some of those risks, but you also need to examine what happens inside the agentic loop. What data did the agent retrieve? Which tools did it call, with what arguments, and what changed as a result? The post Testing AI agents for malicious tool call generation with garak appeared first on Red Hat Developer .",
+      "evidenceLink": "",
+      "score": 60.01529970238095,
+      "core": "When our customers deploy AI agents in enterprise applications, one of the first questions they ask is how to assess and manage the risks that come with giving an agent access to their data and tools. Reviewing user prompts and model responses helps identify some of those risks, but you also need to examine what happens inside the agentic loop. What data did the agent retrieve? Which tools did it call, with what arg…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "nvidia_developer",
+      "source": "NVIDIA Technical Blog",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+      "publishedAt": "2026-12-02T15:10:00.000Z",
+      "author": "Shane Caldwell",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "evidenceLink": "",
+      "score": 51.82502192460317,
+      "core": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "why": "它把技术变化落到产品入口、工作流或采用行为上，适合提炼可以用于定位、交互和商业化判断的原则。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "cloudflare_ai",
+      "source": "Cloudflare",
+      "title": "Varlock is joining Cloudflare",
+      "link": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "author": "Theo Ephraim",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "evidenceLink": "",
+      "score": 49.13613303571429,
+      "core": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "github_ai_engineering",
+      "source": "GitHub Blog",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "author": "Alejandro Carderera de Diego",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "evidenceLink": "",
+      "score": 46.79089494047619,
+      "core": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "arize_ai_engineering",
+      "source": "Arize AI Engineering",
+      "title": "How decision models cut the cost of LLM evaluation",
+      "link": "https://arize.com/blog/decision-models-cut-llm-evaluation-costs",
+      "publishedAt": "2026-12-01T17:03:14.000Z",
+      "author": "Jim Bennett",
+      "summary": "Decision models return a probability for each answer you define instead of generating text, so you only pay for input. Here's how they work as eval judges and how much they cut the cost of LLM evaluation. The post How decision models cut the cost of LLM evaluation appeared first on Arize AI .",
+      "evidenceLink": "",
+      "score": 45.973315575396825,
+      "core": "Decision models return a probability for each answer you define instead of generating text, so you only pay for input. Here's how they work as eval judges and how much they cut the cost of LLM evaluation. The post How decision models cut the cost of LLM evaluation appeared first on Arize AI .",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "techradar_pro_ai",
+      "source": "TechRadar Pro",
+      "title": "‘We're building the foundation for the agentic era’: AWS CEO Matt Garman explains how your business can cope with a technology AI landscape “changing faster than we've ever seen before”",
+      "link": "https://www.techradar.com/pro/were-building-the-foundation-for-the-agentic-era-aws-ceo-matt-garman-explains-how-your-business-can-cope-with-a-technology-ai-landscape-changing-faster-than-weve-ever-seen-before",
+      "publishedAt": "2026-12-01T21:12:30.000Z",
+      "author": "Mike Moore",
+      "summary": "AWS CEO Matt Garman lays out its plans for the agentic era - from hardware to security and everything in between.",
+      "evidenceLink": "",
+      "score": 45.27006160714286,
+      "core": "AWS CEO Matt Garman lays out its plans for the agentic era - from hardware to security and everything in between.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "itpro_ai",
+      "source": "ITPro",
+      "title": "Trust and security top of mind as AWS CEO Matt Garman outlines new agentic AI strategy",
+      "link": "https://www.itpro.com/artificial-intelligence/agentic-ai/trust-and-security-top-of-mind-as-aws-ceo-matt-garman-outlines-new-agentic-ai-strategy",
+      "publishedAt": "2026-12-01T22:27:14.000Z",
+      "author": "Ross Kelly",
+      "summary": "Governance, observability, and security are a key focus for AWS’ new agentic AI strategy",
+      "evidenceLink": "",
+      "score": 45.22014097222222,
+      "core": "Governance, observability, and security are a key focus for AWS’ new agentic AI strategy",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "detent_agent_engineering",
+      "source": "DETENT Agent Engineering",
+      "title": "SLSA Levels: What They Prove About Agent-Written Builds",
+      "link": "https://detent-ai.com/en/blog/slsa-levels-what-they-prove-about-agent-written-builds",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "author": "",
+      "summary": "SLSA is a framework that attests how a software artifact was built. For agent-written code, build provenance is necessary but not enough: it does not say who decided what went into the change. What each level proves and what to add.",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "sitemap_live_http"
+      },
+      "score": 41.130577480158735,
+      "core": "SLSA is a framework that attests how a software artifact was built. For agent-written code, build provenance is necessary but not enough: it does not say who decided what went into the change. What each level proves and what to add.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "github_copilot_changelog",
+      "source": "GitHub Copilot Changelog",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "author": "",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
+      "evidenceLink": "",
+      "score": 37.561271924603176,
+      "core": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "figma_ai_design",
+      "source": "Figma Blog",
+      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+      "link": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "author": "",
+      "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
+      "evidenceLink": "",
+      "score": 37.098831448412696,
+      "core": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
+      "why": "它把技术变化落到产品入口、工作流或采用行为上，适合提炼可以用于定位、交互和商业化判断的原则。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-02T16:12:58.895Z",
+        "evidence": "live_http"
+      }
+    }
+  ]
+}

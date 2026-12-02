@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T16:22:59.061Z",
+  "reportPath": "reports/2026-12-03-0022-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 109,
+    "top20Sources": [
+      "Product Hunt",
+      "HN Algolia",
+      "YC Launch"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "ok",
+      "rawCount": 96,
+      "keptCount": 41,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-12-01；官方日榜页面的可审计快照已启用，原始覆盖 96 条，AI 相关候选 53 条，候选带 rank/votes/comments。；历史去重移除 1 条已报道或已处理日榜 Product Hunt 信号，最终发布 40 条。"
+    },
+    "yc_launch": {
+      "status": "ok",
+      "rawCount": 1,
+      "keptCount": 1,
+      "note": "YC Launch 正常返回窗口内候选。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 35,
+      "keptCount": 25,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 33,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 19,
+      "keptCount": 19,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 24,
+      "keptCount": 24,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Hexby.ai",
+      "productKey": "https://www.producthunt.com/products/hexby-ai",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Hexby.ai 让团队和 agent 直接在代码库里做设计，值得看它能否把视觉决策、实现和评审收拢到同一工作流。"
+    },
+    {
+      "rank": 2,
+      "product": "RELAI Agent Eval Loop",
+      "productKey": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "RELAI 把“编码 agent 是否变好”落到特定代码库的可测循环，关键在评测能否持续反映真实工程质量。"
+    },
+    {
+      "rank": 3,
+      "product": "Nexus – Local runtime for AI agents with checkpoint rollback",
+      "productKey": "https://github.com/ysunyang4/nexus",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Nexus 为本地 agent runtime 加入 checkpoint rollback，直接回应长任务出错后的恢复与可逆性问题。"
+    },
+    {
+      "rank": 4,
+      "product": "Precedent – evidence for system design, for coding agents",
+      "productKey": "https://precedents.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Precedent 为编码 agent 提供系统设计证据，价值在于把架构判断从生成式猜测拉回可追溯依据。"
+    },
+    {
+      "rank": 5,
+      "product": "Inba : Slack for Agents & Humans",
+      "productKey": "https://www.producthunt.com/products/inba",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Inba 让 agent 在群聊里共享上下文，适合观察人和多个 agent 的协作是否能摆脱分散会话。"
+    },
+    {
+      "rank": 6,
+      "product": "Qualia: real, creative autoresearch agents and 50 free GPU-hours",
+      "productKey": "https://news.ycombinator.com/item?id=50718595",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Qualia 同时提供自动研究 agent 和 50 小时免费 GPU，值得验证开放算力是否真能产出可复查的研究结果。"
+    },
+    {
+      "rank": 7,
+      "product": "ExCode – a Mac workspace for directing coding agents on Xcode projects",
+      "productKey": "https://excode.acgao.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "ExCode 用 Mac 工作区调度 Xcode 项目的编码 agent，切中了原生开发中任务分配、状态和审阅的断点。"
+    },
+    {
+      "rank": 8,
+      "product": "One",
+      "productKey": "https://www.producthunt.com/products/one-11",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "One 只以“agent 信任层”定义产品，真正值得追问的是它把身份、授权或审计中的哪一项做成了可用能力。"
+    },
+    {
+      "rank": 9,
+      "product": "Besydr",
+      "productKey": "https://www.producthunt.com/products/besydr",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Besydr 让监督器从编码 agent 的表现中持续学习，重点是反馈能否跨任务积累而不放大错误偏好。"
+    },
+    {
+      "rank": 10,
+      "product": "Velorn – Open-source video editor with AI generation built in",
+      "productKey": "https://github.com/velornlabs/velorn",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Velorn 把 AI 生成嵌进开源视频编辑器，观察点是生成素材能否进入时间线、修改和导出的完整闭环。"
+    },
+    {
+      "rank": 11,
+      "product": "Dial AI Coding Agent",
+      "productKey": "https://dial.rootatlas.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Dial 目前只有“AI Coding Agent”的发布信号，信息不足以判断差异化，需先看任务范围和可运行性。"
+    },
+    {
+      "rank": 12,
+      "product": "Jinko",
+      "productKey": "https://www.producthunt.com/products/jinko",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Jinko 面向 agent 提供旅行搜索与预订基础设施，展示了从信息检索走向真实交易所需的垂直接口。"
+    },
+    {
+      "rank": 13,
+      "product": "Orthogonal",
+      "productKey": "https://www.producthunt.com/products/orthogonal",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Orthogonal 把数据供给做成 agent marketplace，值得看数据质量、授权和按任务发现是否能形成可信交易层。"
+    },
+    {
+      "rank": 14,
+      "product": "VideoGen ChatGPT Plugin",
+      "productKey": "https://www.producthunt.com/products/videogen",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "VideoGen 直接在 ChatGPT 内生成并编辑视频，产品价值取决于对话入口能否覆盖修改、版本和交付。"
+    },
+    {
+      "rank": 15,
+      "product": "Browser Layer",
+      "productKey": "https://www.producthunt.com/products/browser-layer",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Browser Layer 把浏览器做成 agent 可用的终端界面，重点看页面状态、操作反馈和失败恢复是否足够稳定。"
+    },
+    {
+      "rank": 16,
+      "product": "VisualCI – Visual regression and snapshot testing for AI agents",
+      "productKey": "https://visualci.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "VisualCI 用视觉回归和快照测试审查 agent 产物，补上了生成界面之后可重复验证的工程环节。"
+    },
+    {
+      "rank": 17,
+      "product": "GitDB – Git service for agents 65% of token saving",
+      "productKey": "https://gitdb.net",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "GitDB 声称为 agent 的 Git 操作节省 65% token；值得看这一数字的任务口径以及是否牺牲上下文完整性。"
+    },
+    {
+      "rank": 18,
+      "product": "Xiaomi-Lens-0",
+      "productKey": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Xiaomi-Lens-0 用 4B 开放模型做像素级指向，适合观察小模型能否为桌面或视觉 agent 提供精细定位。"
+    },
+    {
+      "rank": 19,
+      "product": "Timbre – Make your AI agents sound like you",
+      "productKey": "https://www.timbreai.net",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Timbre 让 agent 采用用户的表达风格，关键在个性一致性能否建立于可控样本而非表面模仿。"
+    },
+    {
+      "rank": 20,
+      "product": "Jet",
+      "productKey": "https://www.ycombinator.com/launches/ydp-jet-a-computer-use-agent-that-s-up-to-24-faster-than-standard-ones",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Jet 的 YC 发布强调 computer-use agent 最快提升 24 倍；核心要验证速度、成功率和动作安全是否同时成立。"
+    }
+  ]
+}
