@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T16:01:12.775Z",
+  "reportPath": "reports/2026-12-04-0001-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 91,
+    "top20Sources": [
+      "Product Hunt",
+      "YC Launch",
+      "HN Algolia"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 43,
+      "keptCount": 24,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-12-02；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 43 条，AI 相关候选 24 条；实际 fallback：hunted_space。；历史去重移除 2 条已报道或已处理日榜 Product Hunt 信号，最终发布 22 条。"
+    },
+    "yc_launch": {
+      "status": "ok",
+      "rawCount": 2,
+      "keptCount": 2,
+      "note": "YC Launch 正常返回窗口内候选。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 30,
+      "keptCount": 18,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 18,
+      "keptCount": 0,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 20,
+      "keptCount": 20,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 29,
+      "keptCount": 29,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Software Factory Security",
+      "productKey": "https://www.producthunt.com/products/permit-io",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把多 coding agent 的访问控制单独产品化，值得看权限边界能否跟上软件工厂的并行规模。"
+    },
+    {
+      "rank": 2,
+      "product": "Cruise: the open-source software factory Synder's engineers ship with every day",
+      "productKey": "https://www.ycombinator.com/launches/ya6-cruise-the-open-source-software-factory-synder-s-engineers-ship-with-every-day",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "从工单直接交付已审查 PR，Cruise 的价值在于把 coding agent 从个人终端推进到团队级生产流程。"
+    },
+    {
+      "rank": 3,
+      "product": "Landbase",
+      "productKey": "https://www.producthunt.com/products/landbase",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Landbase 为 agent 提供超越网页搜索的企业数据层，关键看数据覆盖、更新频率和可追溯性。"
+    },
+    {
+      "rank": 4,
+      "product": "HeyAtom turning coding agent into a voice AI Assistant",
+      "productKey": "https://heyatom.ai",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "HeyAtom 用语音驱动 coding agent，值得验证免手操作是否真能缩短开发闭环，而不只是换输入方式。"
+    },
+    {
+      "rank": 5,
+      "product": "Next Gen Zaps by Zapier",
+      "productKey": "https://www.producthunt.com/products/zapier",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Zapier 让 agent 负责搭流程、平台负责持续运行，清楚划分了生成与可靠执行两层责任。"
+    },
+    {
+      "rank": 6,
+      "product": "Pump Up – Build agentic workflows to grow your startup",
+      "productKey": "https://pumpup.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Pump Up 把增长任务编排成 agent 工作流，判断重点是能否交付可量化结果，而非只展示自动化画布。"
+    },
+    {
+      "rank": 7,
+      "product": "CodeSearch",
+      "productKey": "https://www.producthunt.com/products/codesearch-2",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "CodeSearch 专门优化 Mac 上 agent 的代码检索速度，直接触及长任务中最常见的上下文获取瓶颈。"
+    },
+    {
+      "rank": 8,
+      "product": "Nova – coding agents that switch subscriptions when one hits its limit",
+      "productKey": "https://novaagents.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Nova 在订阅额度耗尽时切换 coding agent，暴露了多模型编程用户真实存在的成本与连续性痛点。"
+    },
+    {
+      "rank": 9,
+      "product": "Tierwyn – A meta-harness for your coding agents",
+      "productKey": "https://tierwyn.dev",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Tierwyn 作为 agent 上层 harness，值得看它能否统一不同 coding agent 的任务、上下文和质量控制。"
+    },
+    {
+      "rank": 10,
+      "product": "Atelier Social MCP",
+      "productKey": "https://www.producthunt.com/products/atelier-social-mcp",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Atelier Social MCP 让 agent 直接运营社媒，重点应审视审批、品牌安全和误发后的可恢复性。"
+    },
+    {
+      "rank": 11,
+      "product": "Amazon Ergo",
+      "productKey": "https://www.producthunt.com/products/amazon-ergo",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Amazon Ergo 以开放权重和每秒 400+ token 切入编码，产品判断应同时看速度、代码质量与部署门槛。"
+    },
+    {
+      "rank": 12,
+      "product": "Sisoco One – UK company checks for AI agents, no API key to try",
+      "productKey": "https://api.sisoco.co.uk",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Sisoco One 让 agent 无 API key 试查英国公司，低摩擦体验有价值，但数据新鲜度和调用边界更关键。"
+    },
+    {
+      "rank": 13,
+      "product": "PiPiTi. Pi coding agent in your PowerPoint task-pane",
+      "productKey": "https://codefloe.com/yeikoff/pipiti",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "PiPiTi 把 coding agent 放进 PowerPoint 任务窗格，值得观察“在文档里编程”是否能覆盖真实演示制作。"
+    },
+    {
+      "rank": 14,
+      "product": "HappyCAD: AI hardware teammate for 3D to 2D drawings — for every part, from your existing CAD files",
+      "productKey": "https://www.ycombinator.com/launches/ybh-happycad-ai-hardware-teammate-for-3d-to-2d-drawings-for-every-part-from-your-existing-cad-files",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "HappyCAD 把现有 STEP 文件转成可交付 PDF 图纸，任务边界清晰，适合验证工程场景的结果可靠性。"
+    },
+    {
+      "rank": 15,
+      "product": "A local SQL workspace for CSVs and databases, for you and your AI agent",
+      "productKey": "https://news.ycombinator.com/item?id=50740545",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "本地 SQL 工作区同时服务人和 agent，价值在于让 CSV 与数据库分析共享可检查、可复现的执行环境。"
+    },
+    {
+      "rank": 16,
+      "product": "Keynod",
+      "productKey": "https://www.producthunt.com/products/keynod",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Keynod 让 agent 使用而非看到 API key，切中了工具调用扩大后最实际的密钥泄露风险。"
+    },
+    {
+      "rank": 17,
+      "product": "AgentProof – A flight recorder for Claude Code and MCP agents",
+      "productKey": "https://agentproofchain.com/claude",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "AgentProof 为 Claude Code 与 MCP agent 提供飞行记录，值得看它能否支撑事故复盘和合规审计。"
+    },
+    {
+      "rank": 18,
+      "product": "Pine – AI agents that react to events, not just chat",
+      "productKey": "https://pine.pmnd.re",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Pine 从聊天触发转向事件触发，代表 agent 产品从被动问答迈向持续运行，但误触发治理是核心门槛。"
+    },
+    {
+      "rank": 19,
+      "product": "SoKal: Shared Calendar",
+      "productKey": "https://www.producthunt.com/products/sokal",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "SoKal 让亲友通过主流助手共同排日程，关键不是对话入口，而是多人冲突、权限和确认机制。"
+    },
+    {
+      "rank": 20,
+      "product": "HRun",
+      "productKey": "https://www.producthunt.com/products/hrun",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "HRun 一键跨 Mac 与 SSH 主机启动编码会话，击中多环境切换成本，需看状态同步和失败恢复。"
+    }
+  ]
+}

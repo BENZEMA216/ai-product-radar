@@ -1,0 +1,154 @@
+{
+  "generatedAt": "2026-12-03T16:12:19.475Z",
+  "report": "2026-12-04.md",
+  "health": "quality/knowledge-source-health/2026-12-04.json",
+  "candidates": "quality/knowledge-candidates/2026-12-04.json",
+  "site": "docs/index.html",
+  "ok": true,
+  "date": "2026-12-04",
+  "rows": 20,
+  "blogCount": 20,
+  "paperCount": 0,
+  "blogAccessVerifiedCount": 20,
+  "topConferencePaperCount": 0,
+  "sourceCount": 91,
+  "candidatePool": {
+    "historicalLinkCount": 2067,
+    "blogFetchedCount": 324,
+    "blogAccessCheckedCount": 139,
+    "blogAccessVerifiedCount": 122,
+    "blogAccessRejectedCount": 17,
+    "blogAccessRejected": [
+      {
+        "sourceId": "interconnects",
+        "title": "How big is the open model economy today?",
+        "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "lennys_newsletter",
+        "title": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
+        "link": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "lennys_newsletter",
+        "title": "🧠 Community Wisdom: When you become the bottleneck for your AI agents, the PULL framework for PMs, product growth vs. growth marketing, boosting feedback response rates, and more",
+        "link": "https://www.lennysnewsletter.com/p/community-wisdom-when-you-become",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "lennys_newsletter",
+        "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+        "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "lennys_newsletter",
+        "title": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
+        "link": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "lennys_newsletter",
+        "title": "State of the tech job market: late 2026",
+        "link": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "lennys_newsletter",
+        "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
+        "link": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "pragmatic_engineer",
+        "title": "The Pulse: What can we learn from the Railway hack?",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "pragmatic_engineer",
+        "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "pragmatic_engineer",
+        "title": "Software correctness & supply chain security, with Sean Allen",
+        "link": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "pragmatic_engineer",
+        "title": "Inside Ramp's AI Transformation",
+        "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "pragmatic_engineer",
+        "title": "Inference engineering for software engineers",
+        "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "pragmatic_engineer",
+        "title": "The Pragmatic Summit 2027",
+        "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      },
+      {
+        "sourceId": "netflix_technology",
+        "title": "Engineering AI Discover",
+        "link": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38",
+        "reason": "HTTP 403"
+      },
+      {
+        "sourceId": "netflix_technology",
+        "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+        "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+        "reason": "HTTP 403"
+      },
+      {
+        "sourceId": "netflix_technology",
+        "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
+        "link": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808",
+        "reason": "HTTP 403"
+      },
+      {
+        "sourceId": "docker_ai_engineering",
+        "title": "Prove your AI agent guardrails work",
+        "link": "https://www.docker.com/blog/prove-your-ai-agent-guardrails-work",
+        "reason": "页面返回登录、付费墙或反爬拦截内容"
+      }
+    ],
+    "blogCanonicalRedirectHistoricalDedupCount": 1,
+    "paperFetchedCount": 0,
+    "paperTopConferenceVerifiedCount": 0,
+    "blogAfterHistoricalDedupCount": 121,
+    "paperAfterHistoricalDedupCount": 0,
+    "eligibleAfterHistoricalDedupCount": 121,
+    "maxPerBlogSource": 2,
+    "selectedBlogSourceCounts": {
+      "anthropic": 1,
+      "databricks_engineering": 1,
+      "detent_agent_engineering": 1,
+      "funeral_ai": 1,
+      "github_ai_engineering": 1,
+      "google_cloud_ai": 1,
+      "hcker_news_ai_blogs": 2,
+      "langchain_engineering": 1,
+      "microsoft_industry_ai": 1,
+      "n8n_ai_engineering": 1,
+      "nvidia_developer": 2,
+      "openai_news": 2,
+      "pragmatic_engineer": 1,
+      "qdrant_retrieval_engineering": 1,
+      "salesforce_engineering": 1,
+      "vercel_ai": 2
+    },
+    "sourceCapRelaxed": false,
+    "shortfallReason": "顶会元数据核验后论文仅 0 篇，空缺优先用已验证可访问的 Blog 补位，不用普通 arXiv 论文凑数；未用旧文或低质量内容补位。"
+  },
+  "failures": []
+}
