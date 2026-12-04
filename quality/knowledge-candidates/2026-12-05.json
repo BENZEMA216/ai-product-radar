@@ -1,0 +1,415 @@
+{
+  "generatedAt": "2026-12-04T16:06:33.894Z",
+  "date": "2026-12-05",
+  "items": [
+    {
+      "kind": "blog",
+      "sourceId": "gitlab_ai_engineering",
+      "source": "GitLab Blog",
+      "title": "GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026",
+      "link": "https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "author": "Anand Ahire https://about.gitlab.com/blog/authors/anand-ahire/",
+      "summary": "GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe critical to scaling AI-assisted software delivery, including security capabilities, policy and governance, deployment capabilities, and source control, build automation and CI. “GitLab is a smart choice for enterprises focusing on consolidation, especially when agentic development is central and the platform team owns most application build and deploy processes.” - Forrester Wave™: DevOps Platforms, Q4 2026 Download the report GitLab also received the highest score in the Strategy category of the ten vendors Forrester evaluated. Within that category, GitLab received the highest possible marks in the vision, innovation, and roadmap criteria. We believe this recognition reflects the work GitLab is already doing with customers: AI has made code creation fast , and GitLab is the platform teams use to validate, secure, and deploy the code those agents write. The shift to the AI-driven software development lifecycle This Forrester report writes that DevOps platforms are in transition as the traditional SDLC \"evolves into an AI-enabled development lifecycle,\" and that \"those using this evaluation to inform a DevOps platform purchase decision should consider source control, build automation, and CI capabilities... security capabilities... and deployment capabilities.\" In other words, the fundamentals did not change, but the work running through them did. That shift is playing out on GitLab.com. Over the past year , code pushes rose 50% and CI/CD pipelines rose 40%. But every change still has to be tested, secured, reviewed, and deployed, and the same models that help agents write code help attackers find weaknesses faster. The 2026 Verizon Data Breach Investigations Report puts the median time to remediate a known-exploited vulnerability at 43 days, up from 32 a year earlier. When code was scarce, producing it was the hard part. Now the hard part is trusting the code. If you run a fragmented toolchain, you likely can’t say where AI-generated work came from, what it was meant to do, or who owns it once it ships. Adding agents amplifies the problem. GitLab gives agents and people one platform for the whole software lifecycle, with shared context, shared policy, and a shared audit trail. The governed software factory GitLab's answer is the governed software factory , where people and agents build software, with shared context, pipelines, and policies that govern every change from development through production. Build and run agents you own. GitLab Duo Agent Platform lets teams create and operate agents on the models and infrastructure they choose, and the MCP server puts external coding agents under the same policy. Increase agent accuracy and reduce token cost. GitLab Orbit , now generally available, is a context graph across code, work items, pipelines, deployments, and production signals that any agent, including third-party agents, can query in one call. Because the graph inherits the nested groups, roles, and security-domain access you already set in GitLab, there is no second permission model to build or keep in sync. In our internal testing, agents pointed at Orbit completed the same tasks with the same model with up to 45x fewer hallucinations and up to 4.5x fewer tokens, meaning teams can answer questions accurately the first time. Keep Git stable when agents flood it. People clone once and work for hours; agents clone per task, per session, and per retry, and at thousands of concurrent agents the Git backend is what breaks first. Next-gen source code management keeps the Git protocol and rebuilds the backend so agents read only what a task needs, server side: up to 50x faster and up to 1,000x less network traffic in early tests. Govern agents without slowing them down. Every agent runs under a composite identity scoped to the requesting user's permissions, in a sandbox destroyed when the task ends, with every action recorded. Dependency Firewall blocks risky packages before the build and Secrets Manager scopes each secret to its job. On a recent release, agentic security review covered 97% of GitLab’s eligible merge requests. GitLab runs the same way on GitLab.com, Dedicated, and Self-Managed, including air-gapped environments, and works with the agents teams already use. Customers running it at scale include: Intuitive Machines deploys mission-critical software 4x faster on a self-managed, on-prem GitLab instance, which its software lead calls the only way they could adopt AI while keeping IP fully contained. Southwest reports 30% faster development with GitLab and is building agentic workflows on Duo Agent Platform that it expects to automate roughly 90% of pipeline component upgrades. Barclays PLC rolled GitLab out to 19,000 developers and saves an estimated 1 million developer hours a year with GitLab Duo. Choosing your enterprise platform If you're consolidating onto one platform, agentic development is central to your plans, and your platform team owns build and deploy, we believe GitLab is the right foundation to meet your needs. For a CIO, that means one place where people and agents build software together, where every change is tested against the same code, pipelines, and policies before production, and where your context and controls outlast whichever model or cloud you choose next. Software engineering spent 60 years protecting a scarce resource: code. The next decade is about governing an abundant one. Talk to our team about where you are today and what you want your agents to do next. Download The Forrester Wave™: DevOps Platforms, Q4 2026 report. Forrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. This report is part of a broader collection of Forrester resources, including interactive models, frameworks, tools, data, and access to analyst guidance. For more information, read about Forrester’s objectivity here .",
+      "evidenceLink": "",
+      "score": 106.1350417857143,
+      "core": "GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe critical to scaling AI-assisted software delivery, including security capabilities, policy and governance, deployment capabilities, and source control, build automation and CI. “GitLab is a smart choice for enterprises focusing on consolidation, especially when agentic de…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "AI SDK 7.1",
+      "link": "https://vercel.com/blog/ai-sdk-7-1",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "author": "Gregor Martynus",
+      "summary": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1 adds control and durability across 9 categories: Harnesses and tools with five new harness adapters (Cline, Cursor, fx, GitHub Copilot, and Grok Build), mid-turn steering for Codex, and provider-independent bash and web fetch tools. Typed decisions with experimental_decide for choice, score, boolean, and bounding-box questions. Batch processing with background text and image generation. Steering with corrections and queued follow-ups for running agents. Realtime and streaming audio with streaming speech, transcription, and translation, continuous realtime sessions, and a WebSocket transport for useChat . Code mode and tool search with sandboxed tool orchestration and on-demand tool discovery. Async video generation with start and status functions, frame images, and reference inputs. Agent and streaming controls with tool call concurrency, per-step call settings, step error callbacks, a first-content timeout, stream retries, and low-memory streaming. Durable agents with WorkflowAgent.generate() and one OpenTelemetry trace per durable run. AI SDK also moves to a fixed release cadence : monthly minor releases and one major release per year. Release cadence AI SDK now follows a fixed release schedule: Monthly minors with new features, on the Monday closest to the 1st of each month, except January. One major per year , published in June in place of that month's minor release. One year of full support for prior majors , with all applicable bug fixes backported. After that, only critical security fixes are backported for another six months. AI SDK 5 support ends at the end of 2026. AI SDK 6 support ends on June 1, 2027. Harnesses and tools AI SDK 7 introduced HarnessAgent , one API to run established agent harnesses such as Claude Code, Codex, and Pi. It gains five more harnesses and steering for Codex, alongside the first provider-independent tools. New harness adapters Teams standardize on different coding agents, and each agent has its own sessions, events, and tool formats. Five more runtimes plug into HarnessAgent : Cline, Cursor, fx, GitHub Copilot, and Grok Build. Like the existing adapters, each new adapter normalizes the runtime's sessions, stream events, tools, and usage into the harness contract, so you can swap harnesses without changing your integration layer. Learn more about harness adapters . Codex steering The Codex adapter now connects to the Codex app-server, which lets you steer a turn: you can send another user message while the turn is still running instead of waiting for it to finish. To steer generateText , streamText , and ToolLoopAgent , see Steering . Learn more about the Codex harness adapter . First-party tools AI SDK 7.1 includes first-party tools for running shell commands, reading web content, and discovering tools on demand. They work with any model that supports tool calling. @ai-sdk/tool-bash runs commands in the sandbox session you pass as experimental_sandbox . @ai-sdk/tool-web-fetch reads web pages and documents by URL, with domain allowlists or blocklists. For agents with many tools, toolSearch() lets the model find the tools it needs without loading every definition up front. Mark tools with deferLoading: true ; matching tools become available on the next step after a search. Learn more about tools . Typed decisions Agents answer many small classification questions: which team owns a ticket, how severe it is, and whether the customer wants a refund. Writing a structured output call for each one is repetitive, and the answers have to be validated before you can branch on them. experimental_decide answers a set of named choice, score, boolean, and bounding-box questions about one shared state in a single call. The state can be text, JSON, or a combination of text, files, and JSON. Answers are typed: a choice answer is a union of the option keys you defined. Boolean answers include a probability , the model's estimate that the answer is true, so you can route on a threshold. Native decision models can also return probability distributions for choice and score answers. Use a native decision model where a provider offers one, and a language model adapter where it does not. Learn more about decisions . Batch processing Jobs like classifying a backlog, summarizing support tickets, or generating images for a catalog can now run in the background instead of keeping a request open. experimental_startBatch submits text or image requests and returns a serializable batch reference. experimental_getBatchStatus and experimental_getBatchResults retrieve the status and results later. Where the provider supports them, you can also cancel a batch with experimental_cancelBatch , list batches with experimental_listBatches , and pass a webhookUrl to be notified on completion. Text requests can use different models and include tool definitions. Client tools are not executed in a batch: tool calls are returned to your application. Batch processing is available for AI Gateway, Anthropic, Google, OpenAI, and xAI. Learn more about batch processing . Steering Previously, users who noticed a problem in the middle of a run had to wait until the end of the turn or abort the job and start over. Experimental steering lets you correct generateText , streamText , and ToolLoopAgent while they run. Create a steering object with experimental_createSteering() and pass it as experimental_steering . steer() adds a user message at the next step boundary without interrupting running tools. queue() holds a follow-up until the agent has finished its current task. steer() and queue() resolve with an outcome that tells you whether the message was delivered. Pass an id to make retries safe: sending a message again with the same id returns the outcome of the first message. Steering messages are streamed as steering-message parts, added to the assistant message by useChat , and listed on each step so you can save the full conversation. Learn more about steering . Realtime and streaming audio Experimental realtime support in AI SDK 7 covered direct, turn-based browser sessions. In 7.1, speech, transcription, and translation can stream as well, and realtime sessions can run continuously, connect through your server, or use provider-managed transports. Streaming speech Spoken responses feel slow when listeners have to wait for the full text before any audio starts to play. To make speech experiences feel naturally realtime, experimental_streamSpeech turns text into audio as it arrives. It accepts a complete string or a stream of text, including the textStream of streamText , so playback can start before the model has finished writing. Learn more about streaming speech . Streaming transcription and translation For live audio input, streamTranscription produces transcript updates before the audio stream is complete, and streamSpeechTranslation translates live speech into audio and text in the target language. transcribe now also returns separate word timings in words , and accepts timestampGranularities to request word or segment timestamps. Learn more about transcription , word and segment timings , and translation . Realtime connections In AI SDK 7, realtime sessions were turn-based and connected the browser directly to the provider with a short-lived token. In 7.1, three more connection types are available: Continuous OpenAI Live conversations through an application-owned WebSocket relay or browser WebRTC. Server-owned connections , where a trusted server opens the WebSocket instead of creating a browser token. Provider-managed transports , where the provider handles the audio transport and your server creates and closes the sessions. Learn more about realtime and continuous conversations . WebSocket chat transport WebSocketChatTransport is a chat transport for useChat that sends chat requests and receives UI message streams over one persistent WebSocket connection. It supports cancellation and sequence-based resume. Learn more about WebSocketChatTransport . Code mode Agents with many tools run into two problems: The model orchestrates tools one step at a time and passes every intermediate result through its context. Every tool definition takes up room in the prompt whether the model needs it or not. Code mode and tool search address these problems by moving multi-tool orchestration into code outside the context window and loading tool definitions on demand instead of up front. With @ai-sdk/code-mode , the model writes JavaScript or TypeScript that calls your tools inside an isolated QuickJS sandbox. That code can call tools concurrently, combine their results, and filter large responses before anything returns to the model's context. Use experimental_toolCallers with generateText , streamText , or ToolLoopAgent to choose which tools code mode can call and which the model can still call directly. Learn more about code mode . Async video generation Generating a video can take several minutes, and AI SDK 7's experimental_generateVideo keeps the call open until it finishes. 7.1 lets you start a video generation and check its status later, or get notified via webhook, and adds first/last frame and reference inputs. Start and status experimental_startVideo starts a video generation and returns a serializable operation reference immediately. Store the operation and check it later with experimental_getVideoStatus , or pass a webhookUrl to get notified where the provider supports it. Frame images and reference inputs Pass first and last frame images through frameImages , and reference images or videos through inputReferences , to anchor a video to existing assets. Learn more about video generation . Agent and streaming controls Agents in production need limits and recovery: bounded tool execution, different settings per step, and a way to survive a provider error in the middle of a stream. AI SDK 7.1 introduces tool concurrency limits, per-step model settings, step error hooks, first-content timeouts, mid-stream retries, and low-memory streaming so long runs stay bounded and recoverable. Tool call concurrency By default, AI SDK runs multiple tool calls in a step concurrently. When later calls depend on side effects from earlier ones, you can now use toolCallConcurrency in generateText , streamText , or ToolLoopAgent to cap parallel execution. Setting it to 1 runs calls sequentially in the order the model generated them. Learn more about tool call concurrency . Per-step call settings prepareStep can now override model call settings such as temperature , maxOutputTokens , and reasoning for an individual step. This is useful when tool-calling steps need more deterministic sampling than the final response. Learn more about loop control . Step errors and first-content timeout onStepError now runs instead of onStepEnd when a step fails without producing a result. For example, it runs if a provider request throws an error or a stream closes without output. Also, the firstChunkMs timeout aborts a step when its stream opens but no content arrives within the limit. Learn more about lifecycle callbacks and timeouts . Stream retries maxRetries only catches failures before a response starts streaming. To recover from provider errors that arrive mid-stream, streamText now adds an opt-in streamRetries option. Each retry reruns only the failed model step, preserving earlier completed steps, their tool results, and any output already emitted to the stream. Learn more about stream retries . Low-memory streaming By default, streamText buffers a copy of the stream for replay and retains the final output. That overhead isn't necessary for long, single-pass streams. The new experimental_streamTextLowMemory function accepts the same options without the replay buffer, and for plain text streaming, skips holding the full generated text in memory. Learn more about low-memory streaming . Durable agents AI SDK 7.1 extends WorkflowAgent with two new features: Non-streaming execution via generate() . A durable OpenTelemetry bridge that stitches runs that suspend and resume across processes into a single trace. WorkflowAgent.generate() WorkflowAgent previously only supported streaming. Use generate() for durable execution when you need the completed result without a stream. It uses the same durable tool loop as stream() . Learn more about WorkflowAgent . Durable tracing Because a WorkflowAgent run can suspend and resume across different processes, it's hard to view the full execution as a single trace. The new durable OpenTelemetry bridge stitches those steps into one agent operation, preserving the original timestamps on every model and tool span. Learn more about durable tracing . Get started Install AI SDK 7.1 with one command. Read more",
+      "evidenceLink": "",
+      "score": 101.1350417857143,
+      "core": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1 adds control and d…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "gitlab_ai_engineering",
+      "source": "GitLab Blog",
+      "title": "How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock",
+      "link": "https://about.gitlab.com/blog/deploy-ai-gateway-duo-agent-platform",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "author": "James Nyika https://about.gitlab.com/blog/authors/james-nyika/",
+      "summary": "Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to infrastructure they do not control. Running models through Amazon Bedrock lets them use approved AWS-hosted models while maintaining control over their inference data, security policies, and compliance requirements. For an AWS-hosted GitLab Self-Managed instance, the AI Gateway provides the connection between GitLab, Amazon Bedrock, and your AWS environment. It must be configured before administrators can enable and manage these capabilities in GitLab. The gateway runs on AWS EC2, routes model requests to Bedrock, and verifies tokens issued by your GitLab instance. This setup spans four configuration surfaces, each dependent on the others: your GitLab instance, the AWS EC2 host, AWS IAM, and GitLab admin settings. This guide walks through each surface in order, with a verification check at each step so failures stay locatable. Confirm two prerequisites on your GitLab instance Test HTTPS reachability from outside your network. A curl to /users/sign_in should return 200. A certificate error at this point surfaces as a 401 error later. A runner is registered with the tag gitlab--duo. GitLab Duo Agent Platform flows run as CI/CD pipelines. Without a runner carrying that exact tag, flows queue with no error and no indication that a runner is the problem. Check Admin > CI/CD > Runners and confirm the tag. Register one if it's absent. Build the gateway on EC2 with bidirectional TLS The gateway calls back to your GitLab instance at startup to fetch the OpenID Connect (OIDC) discovery document and JSON Web Key Set, and during operation to reach the API. Network rules must allow traffic in both directions to set up the gateway successfully. Launch an AWS EC2 instance with Ubuntu Server 24.04 LTS. A t3.small handles GitLab Duo Chat and Code Suggestions. If you plan to run concurrent GitLab Duo Agent Platform workflows, use t3.medium. Multiple workflows can exhaust a 2 GB RAM without warning. Install Docker and add 2 GB swap to protect against out-of-memory kills on a small instance. Build a TLS bundle that merges public CA certificates with your GitLab instance's root CA. Set both REQUESTS_CA_BUNDLE and SSL_CERT_FILE to point to this bundle inside the container. The gateway uses two HTTP client libraries that each read a different variable. Setting only one produces TLS failures that don't point back at the missing variable. Generate four RSA signing keys for JWT authentication. Start the container and check the logs. Grep for CERTIFICATE_VERIFY_FAILED . The health check endpoint returns {} whether TLS trust succeeded or failed, so the log check is the real test. Grant and verify Amazon Bedrock access Anthropic Claude models on Bedrock use inference profile IDs, not foundation model IDs. An IAM policy scoped only to foundation-model/* will fail when the gateway resolves a Claude model. Create a policy that covers both foundation-model/* and inference-profile/* in the resource block for InvokeModel. Attach the policy to an IAM role with EC2 as the trusted entity, then assign that role to your instance. Confirm the role is active with aws sts get-caller-identity from the EC2 shell. Before configuring GitLab, make a direct Bedrock API call using aws bedrock-runtime converse with the inference profile ID you plan to use. A successful call here means any failure in the next step points to GitLab configuration, not AWS. Pass AWS_REGION as an explicit environment variable to the gateway container. The gateway does not read it from instance metadata. Connect GitLab to the AI gateway Next, add your gateway IP on Ports 5052 and 50052. Go to Admin > Settings > Network > Outbound requests to make this change. In Admin > GitLab Duo , set the Local AI Gateway URL and raise the request timeout to 300 seconds. Two timeouts are in play. The one in GitLab admin controls how long GitLab waits for the gateway to respond. The timeout you set on the container controls how long the gateway waits for Bedrock. Both default to values too low for Bedrock on complex prompts, and both need to be raised. Register the model in Admin > GitLab Duo Self-Hosted using bedrock/ followed by your inference profile ID. Run the connection test. A 400 response at this step almost always means the us. regional prefix is missing from the model identifier. For more details on any of the above steps, read the GitLab Duo Self-Hosted: AWS Bedrock BYOM Deployment Guide . Three common setup errors Image tag version mismatch. If your instance is at 19.2.4, the tag self-hosted-v19.2.4-ee may not exist. Check published tags in the ai-assist repository before you start, and use the highest published patch within your minor version. Re-derive the tag after any GitLab upgrade. Missing or misspelled gitlab--duo runner tag. The tag requires two hyphens, not one. A wrong tag produces no error message and no timeout warning. Flows queue indefinitely with nothing pointing to a missing or misspelled runner tag. The admin configuration makes flows available, but running them requires the correct gitlab--duo tag. Note: The runner authentication token is single use. If a registration fails, create a new runner. Setting only one CA bundle variable. The gateway uses two HTTP client libraries internally. One reads REQUESTS_CA_BUNDLE . The other reads SSL_CERT_FILE . Setting only one leaves some code paths without a trusted CA, producing intermittent TLS failures that do not follow a predictable pattern. Both variables must reference the same bundle file. Confirm with sudo docker exec ai-gateway printenv REQUESTS_CA_BUNDLE SSL_CERT_FILE . A blank line in the output means that variable is absent. With the gateway running, Amazon Bedrock verified, and the common errors listed above ruled out, the infrastructure is ready for use with GitLab Duo Agent Platform . For feature assignment and end-to-end testing, read Own your AI: Self-Hosted GitLab Duo models with AWS Bedrock .",
+      "evidenceLink": "",
+      "score": 85.8493275,
+      "core": "Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to infrastructure they do not control. Running models through Amazon Bedrock lets them use approved AWS-hosted models while maintaining control over their inference data, security policies, and compliance requirements. For an AWS-hosted GitLab Self-Managed instance, the AI G…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "vercel_ai",
+      "source": "Vercel",
+      "title": "Qwen4-35B-A3B now available on AI Gateway",
+      "link": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "author": "Jerilyn Zheng",
+      "summary": "Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The model takes text, image, and video input with a 1M-token context window. Its hybrid of linear and sparse attention keeps long inputs fast to process and their cache small, which suits long documents, large codebases, and long-running agent sessions. Compared with prior Qwen open models, it is stronger on long, multi-step agent tasks and professional knowledge work, and on coding for visual output such as frontend development, 3D modeling, and games. Thinking is more concise than in earlier Qwen models, so tasks finish in fewer tokens. Use alibaba/qwen4-35b-a3b as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select alibaba/qwen4-35b-a3b in the agent. See the coding agents guide for details. Try Qwen4-35B-A3B in the model playground . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway. Read more",
+      "evidenceLink": "",
+      "score": 84.1350417857143,
+      "core": "Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The model takes text, image, and video input with a 1M-token context window. Its hybrid of linear and sparse attention keeps …",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "google_cloud_ai",
+      "source": "Google Cloud AI & Machine Learning",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+      "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "author": "Everton Rodrigues Head of Technology, Myralis",
+      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center prompted Myralis to become the first Brazilian pharmaceutical enterprise to move its SAP system to Google Cloud, to bring resilience and savings to their operations, strategic initiatives, and supply chain. The success of that first project inspired an ambitious data and artificial intelligence modernization journey. This work could not have come at a more opportune time, given an upcoming reorganization of the Brazilian tax code that will require new processes and data architectures — all of which will be deployed more efficiently and effectively with the help of AI. Healing our fragmented data architecture Before adopting modern data solutions, Myralis operated on a fragmented architecture. We maintained distinct environments for our core SAP ERP data and legacy marketing and sales data. This separation divided technology resources and required teams to manually compile spreadsheets to correlate internal transaction data with external market sell-out metrics. To solve this fragmentation, Myralis partnered closely with Google Cloud in 2022 to implement Cortex Framework . As one of the earliest adopters of Cortex Framework in Latin America, Myralis co-developed a specialized Aecorsoft integration alongside Google Cloud and platform partners in about one month. Centralizing SAP and commercial data into BigQuery established a unified data foundation via Cortex Framework. Field sales teams gained complete visibility across internal performance data and market trends in a single location, allowing them to optimize engagement strategies with medical professionals and target key sales channels effectively. Accelerating AI innovation with Cortex Framework 7 and Gemini Upgrading to Cortex Framework 7 expanded our capability to deploy enterprise AI solutions by simplifying data product creation and streamlining connections to the Gemini platform and partner AI solutions. This architectural evolution positively impacted our operational metrics across key business functions: Supply Chain Velocity: Procurement and supply chain teams reduced information processing cycles from one full week down to a single day using Cortex Framework data products. In pilot evaluations, non-technical business users leveraged AI agents to query complex operational risks, including production rupture risks and potential lost sales stemming from unapproved orders. Commercial Performance: When launching a new pharmaceutical product, Myralis deployed a Gemini-powered agent to assist field sales representatives. By analyzing doctor prescribing patterns within BigQuery, the AI tool recommended tailored approach strategies for individual physicians. This initiative directly drove a 1% increase in sales for the new medicine, leading Myralis to begin expanding the tool across its entire product portfolio. Financial Processes: The finance department integrated Gemini and Luria to accelerate verification, adjustments, and monthly accounting closes. We have also seen success in our sales department. When we launched a new medicine, we built an AI agent using Gemini Enterprise to help our sales team. Agents use the tool to analyze doctors' habits in BigQuery and determine the best sales approach for each doctor. The AI integration successfully increased the sales of the new product, and we are expanding the approach to our entire portfolio. Navigating Brazil's historic tax transformation Today, we are facing the biggest tax transformation in Brazil in 30 years. The government is proposing a simplification that will make companies calculate and pay taxes at the exact moment of a sale, which will in turn require a complete refactoring of how ERPs operate within the country. Although the final details have not been released, we have already started to prepare. Because final regulatory rules and calculation values remain unfinalized by government authorities, Myralis chose not to modify its underlying ERP code directly. Instead, we’re using Cortex Framework 7 data products to build dynamic models capable of simulating five to six distinct potential tax scenarios. Performing these complex transformations outside the ERP ensures that Myralis retains a clean core within SAP while maintaining operational readiness for rapid compliance execution. Using Cortex Framework 7 data products is proving to be a unique way to respond rapidly to this regulatory shift without causing severe monetary or operational impacts. Executing these transformations outside of SAP guarantees that we maintain a clean core in our ERP while staying fully prepared for whatever rules the government finalizes. Eradicating shadow IT through co-creation Today, our entire data and AI architecture runs on Google Cloud services like BigQuery, Cortex Framework and Gemini. Because all our systems are unified, our technology team can deliver AI solutions so quickly that our business areas see immediate value. The speed has effectively eliminated \"shadow IT\" because our internal teams don't need to look outside our architecture to find fast, effective tools. Google Cloud is more than just a vendor to us. They are a true partner that doesn’t just sell us solutions. They sit with us every day to understand our challenges and create solutions collaboratively. Pharmaceutical companies in Brazil haven't historically been the fastest to adopt new technology, but I am excited to continue using AI and Cortex Framework to transform technology impacts not just within Myralis but across our entire industry.",
+      "evidenceLink": "",
+      "score": 78.3493275,
+      "core": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center prompted Myralis to become the first Brazilian pharmaceutical…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "openai_news",
+      "source": "OpenAI",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "author": "",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "evidenceLink": "",
+      "score": 61.98107353174603,
+      "core": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "redis_ai_engineering",
+      "source": "Redis Blog",
+      "title": "Redis vs Mem0 for production-grade agent memory",
+      "link": "https://redis.io/blog/redis-vs-mem0-for-production-grade-agent-memory",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "author": "Bhavana Giri",
+      "summary": "Agent memory is a critical AI primitive that you’ll quickly encounter if you’re building agentic systems. This article will help you compare two AI agent memory platforms: Redis Agent Memory, and Mem0. For simple use cases, Mem0’s small API and basic ...",
+      "evidenceLink": "",
+      "score": 56.83186718253968,
+      "core": "Agent memory is a critical AI primitive that you’ll quickly encounter if you’re building agentic systems. This article will help you compare two AI agent memory platforms: Redis Agent Memory, and Mem0. For simple use cases, Mem0’s small API and basic ...",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "n8n_ai_engineering",
+      "source": "n8n Blog",
+      "title": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+      "link": "https://blog.n8n.io/llm-evaluation",
+      "publishedAt": "2026-12-03T21:46:10.000Z",
+      "author": "n8n team",
+      "summary": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+      "evidenceLink": "",
+      "score": 55.44555765873016,
+      "core": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "How we secure Figma's multiplayer agent platform",
+      "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform",
+      "publishedAt": "2026-12-02T20:11:39.000Z",
+      "author": "paulproteus https://news.ycombinator.com/user?id=paulproteus",
+      "summary": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50735274",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 22,
+        "comments": 1
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 53.31278460792387,
+      "core": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "hcker_news_ai_blogs",
+      "source": "Hacker News · hcker.news",
+      "title": "A Visual Guide to Agent Harnesses",
+      "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "publishedAt": "2026-11-30T16:45:17.000Z",
+      "author": "mariuz https://news.ycombinator.com/user?id=mariuz",
+      "summary": "Exploring Pi, OpenCode, Hermes, and OpenClaw.",
+      "evidenceLink": "https://news.ycombinator.com/item?id=50702171",
+      "origin": "hcker_news",
+      "hnMetrics": {
+        "points": 456,
+        "comments": 81
+      },
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "hcker_news_feed_and_live_article"
+      },
+      "score": 51.566159220989704,
+      "core": "Exploring Pi, OpenCode, Hermes, and OpenClaw.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "salesforce_engineering",
+      "source": "Salesforce Engineering",
+      "title": "Embracing AI: How Writing Less Code Accelerated Engineering by 10x",
+      "link": "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x",
+      "publishedAt": "2026-12-03T20:39:58.000Z",
+      "author": "Joe Chrzanowski",
+      "summary": "What happens when AI agents become so complex that the engineers building them can no longer keep up? That is the engineering enigma we confronted while developing Salesforce’s Agentforce Voice platform. We needed to build, test, and improve increasingly sophisticated voice agents without overwhelming the engineers responsible for them. Our agents could handle sophisticated customer […] The post Embracing AI: How Writing Less Code Accelerated Engineering by 10x appeared first on Salesforce Engineering Blog .",
+      "evidenceLink": "",
+      "score": 47.46119257936508,
+      "core": "What happens when AI agents become so complex that the engineers building them can no longer keep up? That is the engineering enigma we confronted while developing Salesforce’s Agentforce Voice platform. We needed to build, test, and improve increasingly sophisticated voice agents without overwhelming the engineers responsible for them. Our agents could handle sophisticated customer […] The post Embracing AI: How Wr…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "meta_engineering",
+      "source": "Meta Engineering",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+      "publishedAt": "2026-12-02T18:00:15.000Z",
+      "author": "",
+      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly [...] Read More... The post Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L appeared first on Engineering at Meta .",
+      "evidenceLink": "",
+      "score": 45.262323531746034,
+      "core": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly [...] Read More... The post Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128…",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "anthropic",
+      "source": "Anthropic Research & Engineering",
+      "title": "Containing AI agents with honeytokens",
+      "link": "https://www.anthropic.com/research/honeytokens",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "author": "",
+      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "sitemap_live_http"
+      },
+      "score": 43.87393067460317,
+      "core": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。"
+    },
+    {
+      "kind": "blog",
+      "sourceId": "zapier_ai_automation",
+      "source": "Zapier Blog",
+      "title": "You can hand AI the work. You can't hand it the blame.",
+      "link": "https://zapier.com/blog/ai-accountability",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "author": "Emily Mabie",
+      "summary": "I once invited a sales prospect's entire team over to my house to look at my leftovers. I was asleep at the time. Early in the days of AI agents, I built one for a client demo. I could snap a photo of the inside of my fridge, email it to myself with \"meal plan\" in the message, and an agent would reply with a menu to use up what I had. It logged in as me so the demo felt real. It was charming. Then I forgot to turn it off. That night, a sales rep looped me into an email thread with a new prospect",
+      "evidenceLink": "",
+      "score": 41.984248134920634,
+      "core": "I once invited a sales prospect's entire team over to my house to look at my leftovers. I was asleep at the time. Early in the days of AI agents, I built one for a client demo. I could snap a photo of the inside of my fridge, email it to myself with \"meal plan\" in the message, and an agent would reply with a menu to use up what I had. It logged in as me so the demo felt real. It was charming. Then I forgot to turn i…",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "microsoft_industry_ai",
+      "source": "Microsoft Industry Blog",
+      "title": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+      "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "author": "Kalees Meckling",
+      "summary": "Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions. The post How do you scale employee-built AI agents across the business? Lessons from BDO USA appeared first on The Microsoft Cloud Blog .",
+      "evidenceLink": "",
+      "score": 40.77789892857143,
+      "core": "Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions. The post How do you scale employee-built AI agents across the business? Lessons from BDO USA appeared first on The Microsoft Cloud Blog .",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "itpro_ai",
+      "source": "ITPro",
+      "title": "The hidden cost of data poisoning in machine learning",
+      "link": "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning",
+      "publishedAt": "2026-12-04T12:22:18.000Z",
+      "author": "Praharsha Anand",
+      "summary": "It takes fewer than 300 poisoned files to mislead a LLM – here’s why that matters for enterprise security",
+      "evidenceLink": "",
+      "score": 40.31635130952381,
+      "core": "It takes fewer than 300 poisoned files to mislead a LLM – here’s why that matters for enterprise security",
+      "why": "它揭示了 AI 产品进入真实环境后的安全边界，适合判断权限、数据、提示注入和人工审批应该落在哪一层。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "github_copilot_changelog",
+      "source": "GitHub Copilot Changelog",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "author": "",
+      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
+      "evidenceLink": "",
+      "score": 39.7281767063492,
+      "core": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "funeral_ai",
+      "source": "葬AI",
+      "title": "Agent大评测指南",
+      "link": "https://funeralai.substack.com/p/agent-542",
+      "publishedAt": "2026-11-22T18:56:29.000Z",
+      "author": "沐秋",
+      "summary": "评测也是测",
+      "evidenceLink": "",
+      "score": 35.02777777777778,
+      "core": "评测也是测",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http_curl_fallback"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "fiddler_ai_evaluation",
+      "source": "Fiddler AI Blog",
+      "title": "In-Environment vs External Judge APIs: Where Should Scoring Run?",
+      "link": "https://www.fiddler.ai/blog/in-environment-llm-evaluation-vs-external-judges",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "author": "",
+      "summary": "Compare in-environment LLM evaluation with external judge APIs on data exposure, latency, cost, and coverage, then use a checklist to decide where your scoring should run.",
+      "evidenceLink": "",
+      "score": 34.95,
+      "core": "Compare in-environment LLM evaluation with external judge APIs on data exposure, latency, cost, and coverage, then use a checklist to decide where your scoring should run.",
+      "why": "它提供了评测或基准证据，可用于区分演示效果与真实能力；重点看任务定义、对照组和指标是否支持作者结论。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    },
+    {
+      "kind": "blog",
+      "sourceId": "github_ai_engineering",
+      "source": "GitHub Blog",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+      "publishedAt": "2026-11-17T18:20:40.000Z",
+      "author": "Connor Peet",
+      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
+      "evidenceLink": "",
+      "score": 34.41111111111111,
+      "core": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
+      "why": "它讨论的是 Agent 如何真正完成长任务，而不只是模型能力展示；重点看执行架构、工具边界和失败恢复是否可迁移到产品设计。",
+      "access": {
+        "verified": true,
+        "mode": "public",
+        "checkedAt": "2026-12-04T16:06:33.894Z",
+        "evidence": "live_http"
+      }
+    }
+  ]
+}

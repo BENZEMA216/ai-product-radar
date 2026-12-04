@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T16:00:23.728Z",
+  "reportPath": "reports/2026-12-05-0000-cst.md",
+  "ok": true,
+  "failures": [],
+  "metrics": {
+    "rows": 79,
+    "top20Sources": [
+      "Product Hunt",
+      "HN Algolia",
+      "YC Launch"
+    ],
+    "top10ModelInfra": 0,
+    "genericHfSpaceTop20": 0,
+    "precisionAt10": 1,
+    "badTop10Count": 0
+  },
+  "sourceHealth": {
+    "producthunt": {
+      "status": "fallback",
+      "rawCount": 31,
+      "keptCount": 18,
+      "note": "Product Hunt 按 Pacific 完成日抓取 2026-12-03；PH official API unavailable：官方 API token 未配置，当前使用 Jina/OrangeBot/Hunted.Space fallback；原始覆盖 31 条，AI 相关候选 18 条；实际 fallback：hunted_space。；历史去重移除 2 条已报道或已处理日榜 Product Hunt 信号，最终发布 16 条。"
+    },
+    "yc_launch": {
+      "status": "ok",
+      "rawCount": 3,
+      "keptCount": 3,
+      "note": "YC Launch 正常返回窗口内候选。"
+    },
+    "hackernews": {
+      "status": "ok",
+      "rawCount": 27,
+      "keptCount": 20,
+      "note": "HN 保留 Launch HN 和严格过滤后的 Show HN；普通 story 不进入默认产品视图。"
+    },
+    "github": {
+      "status": "ok",
+      "rawCount": 20,
+      "keptCount": 1,
+      "note": "GitHub 默认只收固定 watchlist 的 Release。"
+    },
+    "huggingface": {
+      "status": "fallback",
+      "rawCount": 20,
+      "keptCount": 20,
+      "note": "Hugging Face Models 归入 Models & Infra，Spaces 可进入产品信号。传输：Space:curl, Model:curl；API 已读取，候选按时间窗口过滤"
+    },
+    "aihot": {
+      "status": "ok",
+      "rawCount": 19,
+      "keptCount": 19,
+      "note": "AIHOT 作为聚合发现源；如指向官方/社媒原帖，应优先看 evidence。"
+    },
+    "xhs_dealflow": {
+      "status": "unavailable",
+      "rawCount": 0,
+      "keptCount": 0,
+      "note": "XHS 默认尝试，但 Dealflow bridge、扩展或登录态可能不可用；按 best-effort 0 条处理。"
+    }
+  },
+  "feedback": {
+    "status": "ok",
+    "count": 45,
+    "error": "",
+    "policyGeneratedAt": "2026-10-27T16:05:37.511Z",
+    "policyIssueCount": 45,
+    "policyRuleCount": 15
+  },
+  "top20Sample": [
+    {
+      "rank": 1,
+      "product": "Dark Studio",
+      "productKey": "https://www.producthunt.com/products/dark-studio",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把 agent 放进视频剪辑这一高操作密度流程；值得看的是自动执行能否覆盖素材选择、节奏和成片交付，而不只是生成单个片段。"
+    },
+    {
+      "rank": 2,
+      "product": "Orc – Compose coding agents into inspectable workflows",
+      "productKey": "https://synapse.github.io/orc",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Orc 把多个 coding agent 组合成可检查的流程，产品判断点在于可观测性是否真的降低多 agent 协作的调试成本。"
+    },
+    {
+      "rank": 3,
+      "product": "Rook for Agent Assurance",
+      "productKey": "https://www.producthunt.com/products/lambdatest",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Rook 直接测试 agent 的工作流、工具与动作，切中上线前最难验证的行为边界；可关注它如何把不可控失败变成可复现用例。"
+    },
+    {
+      "rank": 4,
+      "product": "athletedata MCP",
+      "productKey": "https://www.producthunt.com/products/athletedata-mcp",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它把 Garmin、WHOOP 等四十多个健康数据入口接入 Claude 和 ChatGPT，值得观察跨设备数据能否形成连续问答，而非一次性导入。"
+    },
+    {
+      "rank": 5,
+      "product": "SocialTap",
+      "productKey": "https://www.producthunt.com/products/socialtap",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "SocialTap 提供面向开发者和 agent 的社交数据 API，关键价值是把零散平台数据变成可执行输入，同时要警惕数据质量与合规边界。"
+    },
+    {
+      "rank": 6,
+      "product": "AltaSec",
+      "productKey": "https://www.producthunt.com/products/altasec",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "AltaSec 将 AI 聊天和语音 agent 的质量、安全测试产品化，适合观察多轮对话、工具调用和语音链路能否用同一套门禁验收。"
+    },
+    {
+      "rank": 7,
+      "product": "Firmable for Developers",
+      "productKey": "https://www.producthunt.com/products/firmable",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "它强调让 agent 直接使用可信 B2B 数据，真正的产品门槛在于数据新鲜度、实体匹配和动作结果，而不只是多一个查询 API。"
+    },
+    {
+      "rank": 8,
+      "product": "Wiro AI",
+      "productKey": "https://www.producthunt.com/products/wiro-ai",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Wiro 给 agent 独立电脑去承接外包式任务，重点不是“有电脑”，而是任务交付、权限隔离和失败恢复能否形成可靠服务。"
+    },
+    {
+      "rank": 9,
+      "product": "CreateOS Sandbox OSS",
+      "productKey": "https://www.producthunt.com/products/createos",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "CreateOS 把 agent 沙箱开源，切中执行隔离这一基础设施缺口；值得比较启动速度、安全边界和与现有 agent 栈的接入成本。"
+    },
+    {
+      "rank": 10,
+      "product": "OneCLI: the vault for agents",
+      "productKey": "https://www.ycombinator.com/launches/ynx-onecli-the-vault-for-agents",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "OneCLI 将密钥留在沙箱之外，针对 agent 执行环境最直接的凭据风险；产品价值取决于授权粒度、审计和轮换是否足够顺手。"
+    },
+    {
+      "rank": 11,
+      "product": "Aera",
+      "productKey": "https://www.producthunt.com/products/aera-browser",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Aera 主张为用户配置一支能完成实际工作的 agent 团队，值得验证它如何定义职责、交接和结果验收，避免只停留在多角色聊天。"
+    },
+    {
+      "rank": 12,
+      "product": "VoxFusion Command Mode",
+      "productKey": "https://www.producthunt.com/products/voxfusion",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "VoxFusion 让语音命令直接驱动本地 AI CLI，适合观察免手操作能否覆盖上下文确认、危险动作授权和跨应用反馈。"
+    },
+    {
+      "rank": 13,
+      "product": "pagent",
+      "productKey": "https://www.producthunt.com/products/pagent",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "pagent 把 A/B 测试定位成 AI 实验工程师，值得看它能否从假设、分流到显著性判断形成闭环，而非只自动生成实验文案。"
+    },
+    {
+      "rank": 14,
+      "product": "siliXon",
+      "productKey": "https://www.producthunt.com/products/silixon",
+      "source": "Product Hunt",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "siliXon 让用户从 ChatGPT 或 Claude 设计并下单电路板，把生成能力接到实体制造；关键是设计校验、报价与生产责任如何闭环。"
+    },
+    {
+      "rank": 15,
+      "product": "PlugVet, A to D grades for 16,000 MCP servers and AI plugins",
+      "productKey": "https://plugvet.com",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "PlugVet 为大量 MCP server 和 AI 插件分级，切中 agent 选工具的信任问题；评级依据是否透明、可复核会决定其分发价值。"
+    },
+    {
+      "rank": 16,
+      "product": "Padar.ai – A multiplayer workspace for agentic product development",
+      "productKey": "https://www.padar.ai",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Padar 把 agentic 产品开发做成多人协作工作区，值得看人和 agent 的任务归属、版本同步与决策记录是否真正统一。"
+    },
+    {
+      "rank": 17,
+      "product": "Formal – agentic property checker for code, backed by Lean 4",
+      "productKey": "https://yamafaktory.github.io/formal",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Formal 用 Lean 4 支撑 agentic 代码属性检查，值得看形式化验证能否被包装成开发者可接受的反馈循环，而非专家专用工具。"
+    },
+    {
+      "rank": 18,
+      "product": "Adalat AI: Timely Justice for All",
+      "productKey": "https://www.ycombinator.com/launches/yet-adalat-ai-timely-justice-for-all",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Adalat AI 面向法院积案与及时审理，问题真实且责任重大；应重点观察它如何辅助流程而不替代司法判断，并保留可审计证据。"
+    },
+    {
+      "rank": 19,
+      "product": "Yogurt: Free, private, open-source alternative to Granola",
+      "productKey": "https://www.ycombinator.com/launches/ymv-yogurt-free-private-open-source-alternative-to-granola",
+      "source": "YC Launch",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Yogurt 用跨平台、无机器人、无需账户和开源隐私叙事切入会议纪要，值得比较本地处理体验与准确性之间的取舍。"
+    },
+    {
+      "rank": 20,
+      "product": "Everglow – a private AI journal for iPhone that cites your own entries",
+      "productKey": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+      "source": "HN Algolia",
+      "category": "product",
+      "qualityLabel": "keep",
+      "pmScore": 5,
+      "rankingIssue": null,
+      "reason": "Everglow 在私密日记中要求回答引用用户原文，这种可追溯设计有助于限制幻觉；重点看引用是否真的支持长期自我回顾。"
+    }
+  ]
+}
